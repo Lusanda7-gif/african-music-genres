@@ -2510,10 +2510,6 @@ const countries = [
       ]
     },
 
-    
-  ]
-},
-
 {
   name: "Singeli",
   type: "modern",
@@ -2737,7 +2733,6 @@ const countries = [
         "Academic research discussing Baikoko's origins in Tanga and its relationship with Kangamoko dance."
     }
   ]
-}
-
+}, ]}
 
 ];
