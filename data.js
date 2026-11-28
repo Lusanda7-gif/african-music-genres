@@ -1706,7 +1706,243 @@ const countries = [
 },
 
   ] },
-  { name: "Zimbabwe", genres: [
+  { 
+    name: "Zimbabwe",
+    genres: [
+
+      // 1. Chimurenga
+
+      {
+        name: "Chimurenga",
+        type: "modern",
+        classification: "urban_popular",
+        originStatus: "strong",
+
+        description:
+          "Chimurenga is a Zimbabwean popular-music genre associated with political resistance, cultural identity and social commentary. The name Chimurenga comes from the Shona language and is commonly translated as struggle or liberation. The genre is particularly associated with musician Thomas Mapfumo, who helped popularise it during the 1970s. Chimurenga combines traditional Shona musical elements, particularly mbira-inspired melodies and rhythmic patterns, with modern electric guitars, bass, drums and contemporary popular-music arrangements. Its musical characteristics include repetitive melodic patterns, interlocking rhythms, guitar arrangements influenced by traditional mbira music and lyrics addressing political, social and cultural issues. The genre became especially significant during Zimbabwe's liberation struggle, when musicians used songs to communicate messages of resistance, solidarity and national identity. Its distinctive identity comes from adapting indigenous Shona musical traditions into modern popular music.",
+
+        origin:
+          "Chimurenga music developed in Zimbabwe during the struggle against colonial rule, particularly during the 1960s and 1970s. Its musical development was closely connected to the political experiences of Zimbabweans during the liberation struggle. Traditional Shona musical practices, particularly mbira melodies, rhythms and musical structures, provided important foundations for the genre. These indigenous elements were adapted to modern instruments and popular-music arrangements, allowing musicians to communicate political messages to wider audiences. Thomas Mapfumo became one of the most influential figures in the development and popularisation of Chimurenga through his adaptation of traditional Shona musical elements into electric popular music. Chimurenga subsequently developed beyond its original association with the independence movement and became an important form of Zimbabwean social and political commentary. Its originality lies in combining traditional Shona musical knowledge with contemporary popular music and using indigenous cultural expression to communicate ideas about freedom, identity and national consciousness.",
+
+        classificationDescription:
+          "Zimbabwean-developed modern popular-music genre combining traditional Shona musical elements with electric instrumentation and socially and politically conscious lyrics. Historically associated with the liberation struggle and Zimbabwean cultural identity.",
+
+        references: [
+          {
+            text:
+              "Vambe, M.T. (2011). Rethinking the notion of chimurenga in the context of political change in Zimbabwe. Muziki, 8(2), 1–28.",
+            url:
+              "https://doi.org/10.1080/18125980.2011.631290",
+            kind: "scholarly",
+            verified: true,
+            note:
+              "Academic article examining Chimurenga music, its relationship with Zimbabwe's liberation struggle and its political and cultural significance."
+          },
+          {
+            text:
+              "Chikowero, M. (2015). African Music, Power, and Being in Colonial Zimbabwe. Bloomington: Indiana University Press.",
+            url:
+              "https://muse.jhu.edu/book/42581",
+            kind: "scholarly",
+            verified: true,
+            note:
+              "Scholarly historical study examining Zimbabwean music, colonialism, cultural resistance and the historical foundations of Chimurenga."
+          },
+          {
+            text:
+              "Muranda, R., Chimbudzi, W. and Maguraushe, W. (2022). Thomas 'Mukanya' Mapfumo and Songs of Protest in Colonial and Post-Independence Zimbabwe. Oxford Bibliographies.",
+            url:
+              "https://doi.org/10.1093/obo/9780199757824-0308",
+            kind: "scholarly",
+            verified: true,
+            note:
+              "Academic bibliography examining Thomas Mapfumo's protest music and its relationship with Zimbabwean political history."
+          }
+        ]
+      },
+
+      // 2. Jit (Jiti)
+
+      {
+        name: "Jit (Jiti)",
+        type: "modern",
+        classification: "urban_popular",
+        originStatus: "strong",
+
+        description:
+          "Jit, also commonly known as Jiti, is a Zimbabwean popular-music style characterised by energetic guitar playing, lively dance rhythms, repetitive melodic patterns and strong percussion. Its musical arrangements commonly feature electric lead and rhythm guitars, bass guitar, drums and vocals. The style combines Zimbabwean traditional musical influences with elements of South African pennywhistle music, township dance music and other regional African popular styles. Its rhythmic character is particularly important, with energetic percussion, repetitive guitar patterns and vocal arrangements contributing to its dance-oriented sound. Jit became particularly prominent in Zimbabwean popular music during the 1980s and gained international attention through musicians and bands such as the Bhundu Boys. The style is associated with Zimbabwean social and dance culture and has developed through the adaptation of traditional musical practices to electric popular-music performance.",
+
+        origin:
+          "Jit developed within Zimbabwe's popular-music culture through the adaptation of local musical traditions and international musical influences. Its historical development is connected to the circulation of South African pennywhistle music, particularly Kwela, into Zimbabwe during the 1950s. Zimbabwean musicians adapted these influences by combining them with local drumming, singing, dance rhythms and existing traditional musical practices. Over time, the style developed into a recognisable form of Zimbabwean popular music. Its development also involved the adoption of electric guitars, bass and drum kits, allowing musicians to adapt traditional rhythmic and melodic structures to contemporary band performances. During the 1980s, Jit gained considerable popularity through Zimbabwean bands, particularly the Bhundu Boys, whose energetic guitar-based performances helped introduce the style to international audiences. Its originality lies in transforming local Zimbabwean musical practices and external influences into a distinctive popular-music style.",
+
+        classificationDescription:
+          "Zimbabwean-developed urban popular-music style characterised by energetic electric-guitar arrangements, lively percussion, dance rhythms and a combination of local musical traditions with regional popular-music influences.",
+
+        references: [
+          {
+            text:
+              "Chamisa, V. and Machafa, I. (2021). The Adaptation and Development of Jiti for Popular Music Performance in Zimbabwe. Muziki, 18(1), 3–13.",
+            url:
+              "https://doi.org/10.1080/18125980.2021.1963314",
+            kind: "scholarly",
+            verified: true,
+            note:
+              "Academic article examining Jiti's historical development, musical characteristics and adaptation into contemporary Zimbabwean popular music."
+          },
+          {
+            text:
+              "Turino, T. (2000). Nationalists, Cosmopolitans, and Popular Music in Zimbabwe. Chicago: University of Chicago Press.",
+            url:
+              "https://press.uchicago.edu/ucp/books/book/chicago/N/bo3684046.html",
+            kind: "scholarly",
+            verified: true,
+            note:
+              "Ethnomusicological study examining Zimbabwean popular music, musical identity and the development of local musical styles."
+          }
+        ]
+      },
+
+      // 3. Sungura
+
+      {
+        name: "Sungura",
+        type: "modern",
+        classification: "urban_popular",
+        originStatus: "strong",
+
+        description:
+          "Sungura is a Zimbabwean popular-music genre that became particularly prominent during the 1980s and developed into one of the country's most commercially successful musical styles. It is characterised by fast-paced guitar arrangements, intricate lead-guitar melodies, interlocking rhythm guitars, prominent bass lines, energetic percussion and melodic vocals. Its instrumentation commonly includes electric lead guitar, rhythm guitar, bass guitar, drums and vocals. The genre incorporates influences from Congolese rumba, Kenyan benga, East African kanindo and South African township music, which were adapted into a distinctive Zimbabwean guitar-based sound. Sungura lyrics frequently explore love, family relationships, social difficulties, everyday experiences and the challenges of ordinary Zimbabweans. Important musicians associated with its development include Ephraim Joe and the Sungura Boys, John Chibadura, Leonard Dembo, System Tazvida, Nicholas Zakaria and later Alick Macheso. Its distinctive identity comes from combining regional African guitar traditions with Zimbabwean musical expression and lyrical storytelling.",
+
+        origin:
+          "Sungura developed in Zimbabwe through the adaptation of regional African guitar-based musical styles, particularly Congolese rumba, Kenyan benga and East African kanindo. Its historical foundations can be traced to the movement of musicians and musical influences between Central, Eastern and Southern Africa during the twentieth century. Zimbabwean musicians adapted these influences into a distinctive local style, characterised by interlocking electric guitars, fast melodic lead-guitar passages, prominent bass lines and energetic dance rhythms. The genre became increasingly established during the 1970s and 1980s, when local bands began developing a recognisable Zimbabwean guitar-based sound. Ephraim Joe and his band, the Sungura Boys, were important contributors to its early popularisation. Other musicians, including John Chibadura, Leonard Dembo and Nicholas Zakaria, helped establish Sungura as a major component of Zimbabwean popular music. During subsequent decades, musicians such as Alick Macheso and Tongai Moyo further developed the genre through distinctive guitar techniques, vocal arrangements and rhythmic variations. Although Sungura incorporates musical influences from other African countries, its development as a recognisable popular-music genre took place in Zimbabwe.",
+
+        classificationDescription:
+          "Zimbabwean-developed urban popular-music genre influenced by Congolese rumba, Kenyan benga and other regional African guitar traditions, characterised by interlocking electric guitars, melodic bass lines, energetic percussion and lyrical storytelling.",
+
+        references: [
+          {
+            text:
+              "Perman, T. (2012). Sungura in Zimbabwe and the Limits of Cosmopolitanism. Ethnomusicology Forum, 21(3), 374–401.",
+            url:
+              "https://doi.org/10.1080/17411912.2012.709815",
+            kind: "scholarly",
+            verified: true,
+            note:
+              "Academic research examining Sungura's historical emergence, Zimbabwean musical identity and its influences from Congolese rumba, Kenyan benga and South African township music."
+          },
+          {
+            text:
+              "Freemuse. (2004). Music in Zimbabwe. Sounds of Change: Social and Political Features of Music in Africa.",
+            url:
+              "https://www.freemuse.org/wp-content/uploads/2024/01/Zimbabwe-rapport-sats.1.pdf",
+            kind: "specialist",
+            verified: true,
+            note:
+              "Historical overview identifying Sungura as a major Zimbabwean popular-music genre and explaining its adaptation of regional African guitar styles."
+          },
+          {
+            text:
+              "Zindi, F. (2022). In the groove: Sungura music: The past, present and future. The Standard, 4 September 2022.",
+            url:
+              "https://www.newsday.co.zw/thestandard/amp/standard-style/article/200000056/in-the-groove-sungura-music-the-past-present-and-future",
+            kind: "specialist",
+            verified: true,
+            note:
+              "Specialist discussion of Sungura's history, development, musicians and importance in Zimbabwean popular music."
+          }
+        ]
+      },
+// 4. Mbira dzavadzimu
+
+      {
+        name: "Mbira dzavadzimu",
+        type: "traditional",
+        classification: "traditional",
+        originStatus: "strong",
+
+        description:
+          "Mbira dzavadzimu is a traditional Shona musical instrument and associated musical tradition originating among the Shona-speaking peoples of Zimbabwe. Its name is commonly translated as 'mbira of the ancestral spirits'. The instrument is a lamellophone consisting of metal keys attached to a wooden soundboard, which is commonly placed inside a large resonating gourd known as a deze. It is played by plucking the metal keys with the thumbs and forefinger, producing interlocking melodic patterns, repeating rhythmic cycles and complex harmonic textures. Mbira dzavadzimu music is particularly associated with traditional spiritual ceremonies known as bira, during which music is performed to communicate with ancestral spirits through spirit mediums. Performances commonly involve two or more mbira players producing complementary musical patterns, accompanied by hosho rattles and singing. Its musical repertoire includes traditional compositions that have been transmitted across generations. Mbira dzavadzimu has also become important in contemporary Zimbabwean music, influencing modern musicians and popular-music arrangements. Its cultural significance extends beyond entertainment because it forms part of Shona spiritual knowledge, ancestral practices, community identity and traditional musical heritage.",
+
+        origin:
+          "Mbira dzavadzimu developed within the traditional musical and spiritual practices of the Shona-speaking peoples of Zimbabwe. Its historical origins extend back several centuries, with documentary accounts of mbira instruments appearing in early European descriptions of the region. The instrument is particularly associated with the Zezuru Shona community, although related forms of mbira are played by other Shona-speaking communities. Historically, mbira dzavadzimu was closely connected to ancestral spirit ceremonies, particularly bira gatherings, where musicians performed specific musical compositions to facilitate communication with ancestral spirits through spirit mediums. The instrument's musical practices developed through generations of Shona musicians who preserved and transmitted traditional compositions, tuning systems, playing techniques and ceremonial knowledge. Andrew Tracey's 1963 research identifies mbira dzavadzimu as an important historical form of mbira played by the Shona people of Southern Rhodesia and documents its historical association with ancestral worship. During the twentieth century, mbira music also gained wider recognition through ethnomusicological recordings, research and performances. Its originality lies in its distinctive interlocking musical structures, specialised instrument construction and close relationship with Shona spirituality and ancestral knowledge. Mbira dzavadzimu is therefore best understood as an indigenous Zimbabwean musical tradition rather than simply a commercial music genre.",
+
+        classificationDescription:
+          "Traditional Zimbabwean Shona musical tradition centred on the mbira of the ancestral spirits, a lamellophone associated with spiritual ceremonies, ancestral communication, interlocking melodies and the transmission of indigenous musical knowledge.",
+
+        references: [
+          {
+            text:
+              "Tracey, A. (1963). Three Tunes for 'Mbira dza Vadzimu'. African Music, 3(2), 23–26.",
+            url:
+              "https://doi.org/10.21504/amj.v3i2.828",
+            kind: "scholarly",
+            verified: true,
+            note:
+              "Early ethnomusicological research documenting the instrument, its historical significance and its association with the Shona people and ancestral ceremonies."
+          },
+          {
+            text:
+              "Matiure, P. (2011). Mbira dzavadzimu and its space within the Shona cosmology: Tracing mbira from bira to the spiritual world. Muziki, 8(2), 29–49.",
+            url:
+              "https://doi.org/10.1080/18125980.2011.631291",
+            kind: "scholarly",
+            verified: true,
+            note:
+              "Academic study examining the relationship between mbira dzavadzimu, Shona spirituality, ancestral spirits and traditional ceremonies."
+          },
+          {
+            text:
+              "Berliner, P.F. (1978). The Soul of Mbira: Music and Traditions of the Shona People of Zimbabwe. University of California Press.",
+            url:
+              "https://www.ucpress.edu/books/the-soul-of-mbira/paper",
+            kind: "scholarly",
+            verified: true,
+            note:
+              "Foundational ethnomusicological research examining Shona mbira music, traditional compositions, musical structures and spiritual significance."
+          }
+        ]
+      },
+
+      // 5. Jerusarema-Mbende
+
+      {
+        name: "Jerusarema-Mbende",
+        type: "traditional",
+        classification: "traditional",
+        originStatus: "strong",
+
+        description:
+          "Jerusarema-Mbende is a traditional Zimbabwean music and dance practice associated with the Zezuru Shona people of eastern Zimbabwe, particularly communities in the Murewa and Uzumba-Maramba-Pfungwe districts. The tradition is characterised by energetic and acrobatic dance movements accompanied by distinctive percussion, handclapping, yodelling and whistling. Its musical arrangements are primarily rhythm-based and are driven by a master drummer performing complex polyrhythmic patterns. Men traditionally accompany the performance with woodblock clappers, while women contribute handclapping, vocal expressions and whistles. Unlike many other traditional African dance practices, Jerusarema-Mbende does not depend on elaborate singing or lyrical performances. Its movements are strongly associated with the imitation of a burrowing mole, which is reflected in the traditional name Mbende, meaning mole in Shona. Historically, the dance was associated with fertility, sexuality, family and community celebrations. The name Jerusarema became established during the colonial period under the influence of Christian missionaries, who disapproved of some of the dance's traditional meanings and movements. Today, the tradition remains an important expression of Zimbabwean cultural identity and intangible cultural heritage.",
+
+        origin:
+          "Jerusarema-Mbende originated among the Zezuru Shona communities of eastern Zimbabwe and has a long history within their traditional cultural and ceremonial practices. Before the influence of colonial Christianity, the dance was known as Mbende, a Shona word meaning mole. The mole was traditionally associated with fertility, sexuality and family, and its movements influenced the distinctive choreography of the dance. The performance developed as a community-based musical and dance tradition involving men and women, with percussion, handclapping, woodblock clappers, yodelling and whistles providing its rhythmic foundation. During the colonial period, Christian missionaries disapproved of the dance's associations with fertility and sexuality. Consequently, the name Jerusarema, derived from the Shona adaptation of Jerusalem, became increasingly used to give the practice a more acceptable religious association. Both names are still used today. Despite historical attempts to discourage the practice, Jerusarema-Mbende remained important within Zezuru communities and became a symbol of cultural identity and resistance to colonial cultural suppression. Its cultural significance was internationally recognised when UNESCO inscribed the Mbende-Jerusarema Dance on the Representative List of the Intangible Cultural Heritage of Humanity in 2008. The tradition is therefore an established indigenous Zimbabwean music and dance practice with documented historical roots among the Zezuru Shona people.",
+
+        classificationDescription:
+          "Traditional Zimbabwean Zezuru Shona music and dance practice originating in eastern Zimbabwe, characterised by polyrhythmic drumming, handclapping, woodblock percussion, yodelling and distinctive acrobatic movements. Recognised by UNESCO as intangible cultural heritage.",
+
+        references: [
+          {
+            text:
+              "UNESCO. (2008). Mbende Jerusarema Dance. Representative List of the Intangible Cultural Heritage of Humanity.",
+            url:
+              "https://ich.unesco.org/en/RL/mbende-jerusarema-dance-00169",
+            kind: "international_heritage",
+            verified: true,
+            note:
+              "Primary international heritage source documenting the dance's Zimbabwean origin, Zezuru Shona cultural association, musical characteristics, traditional meanings and historical development."
+          },
+          {
+            text:
+              "UNESCO. (2006–2009). Safeguarding the Mbende Jerusarema Dance.",
+            url:
+              "https://ich.unesco.org/en/projects/safeguarding-the-mbende-jerusarema-dance-00044",
+            kind: "international_heritage",
+            verified: true,
+            note:
+              "Documents the cultural communities, geographical location, performance practices and safeguarding of the Zimbabwean dance tradition."
+          }
+        ]
+      }
 
   ] },
   { name: "Zambia", genres: [
