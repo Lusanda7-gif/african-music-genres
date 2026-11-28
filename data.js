@@ -2197,6 +2197,547 @@ const countries = [
   ]
 },
 
-  ] }
+  ] }, 
+   {
+    name: "Uganda",
+    genres: [
+
+      // 1. Kadongo Kamu
+
+      {
+        name: "Kadongo Kamu",
+        type: "modern",
+        classification: "urban_popular",
+        originStatus: "strong",
+
+        description:
+          "Kadongo Kamu is a Ugandan popular-music genre that developed in the Buganda region, particularly in Kampala, during the 1940s and 1950s. Its name comes from Luganda and means 'one guitar', referring to its original instrumentation, which commonly featured a single acoustic guitar accompanying a vocalist. The genre is characterised by narrative singing, expressive vocal delivery, melodic guitar playing and lyrics that communicate social experiences, personal relationships, political issues and everyday life. Its musical foundations are closely connected to traditional Ganda music, particularly the vocal and instrumental practices associated with the ndongo lyre. Kadongo Kamu musicians adapted traditional Ganda musical structures to the acoustic guitar, creating a distinctive form of modern popular music. Its performances often emphasise storytelling, with singers using proverbs, metaphors, humour and social commentary. Important musicians associated with its development include Fred Masagazi, Elly Wamala, Christopher Ssebadduka and later Paul Kafeero. Kadongo Kamu became one of the most influential musical styles in Uganda and contributed significantly to the development of the country's modern popular-music industry.",
+
+        origin:
+          "Kadongo Kamu originated in Kampala, Uganda, during the 1940s and 1950s, within the cultural and musical environment of the Buganda Kingdom. Its development was influenced by the interaction of traditional Ganda music, urbanisation, colonial-era musical changes and the introduction of Western musical instruments, particularly the guitar. Musicians adapted traditional Ganda vocal styles, storytelling practices and instrumental arrangements to the guitar, producing a new form of urban popular music. The genre also developed within a period of growing Buganda cultural and political consciousness, when music became an important medium for expressing cultural identity and social experiences. Early performers helped establish its distinctive one-guitar approach, with musicians such as Fred Masagazi, Elly Wamala and Christopher Ssebadduka contributing to its development and popularisation. During subsequent decades, artists including Paul Kafeero and Herman Basudde expanded its musical and lyrical possibilities. Kadongo Kamu's originality lies in its transformation of indigenous Ganda musical traditions into a modern guitar-based popular genre. Although it incorporated Western instruments, its musical identity, language, storytelling techniques and historical development are firmly rooted in Uganda.",
+
+        classificationDescription:
+          "Ugandan-developed urban popular-music genre originating in Kampala and the Buganda region, characterised by narrative Luganda lyrics, acoustic guitar accompaniment, expressive singing and traditional Ganda musical influences.",
+
+        references: [
+          {
+            text:
+              "Pier, D. (2016). Language ideology and kadongo kamu flow. Popular Music.",
+            url:
+              "https://www.cambridge.org/core/journals/popular-music/article/abs/language-ideology-and-kadongo-kamu-flow/A78ED1875595CE095EA93DF54A5D94AF",
+            kind: "scholarly",
+            verified: true,
+            note:
+              "Academic article examining Kadongo Kamu's Ugandan musical identity, Luganda storytelling, lyrical structures and musical characteristics."
+          },
+          {
+            text:
+              "Ssewakiryanga, R. and Isabirye, J. (2006). From war cacophonies to rhythms of peace: Popular cultural music in post-1986 Uganda. Current Writing, 18(2), 53–73.",
+            url:
+              "https://www.africabib.org/rec.php?RID=301421862",
+            kind: "scholarly",
+            verified: true,
+            note:
+              "Research examining the development of Ugandan popular music, including Kadongo Kamu and its cultural significance."
+          },
+          {
+            text:
+              "Culture and Customs of Uganda. Chapter: Music, Dance, and Drama.",
+            url:
+              "https://rwiyemeza.com/books/Culture%20and%20Customs%20of%20Uganda.pdf",
+            kind: "scholarly",
+            verified: true,
+            note:
+              "Documents Kadongo Kamu's emergence in Kampala during the 1940s and 1950s and its relationship with Buganda musical traditions."
+          }
+        ]
+      },
+
+      // 2. Kidandali
+
+      {
+        name: "Kidandali",
+        type: "modern",
+        classification: "urban_popular",
+        originStatus: "strong",
+
+        description:
+          "Kidandali is a Ugandan urban popular-music style that developed from the country's modern band-music tradition, particularly in Kampala. It is characterised by lively dance rhythms, electronic keyboards, electric guitars, bass lines, percussion and melodic vocals. The style combines elements of traditional Ugandan music with influences from Congolese soukous, African dance music and contemporary electronic production. Its arrangements commonly feature repetitive rhythmic patterns, synthesised melodies, energetic percussion and accessible vocal choruses designed for dancing. Kidandali is closely associated with the development of Uganda's contemporary popular-music industry and the evolution of local live-band music into electronically produced dance music. Afrigo Band and musicians such as Jose Chameleone, Bobi Wine and other Ugandan popular artists are associated with musical developments that contributed to its wider popularity. Although its musical influences are international, Kidandali developed within Uganda's own popular-music environment and has become an important expression of contemporary Ugandan urban musical identity.",
+
+        origin:
+          "Kidandali developed in Uganda through the evolution of urban band music, particularly in Kampala, during the late twentieth century. Its musical foundations are connected to the country's earlier live-band tradition, which developed after independence in 1962. Ugandan musicians incorporated local musical styles and performance practices with influences from Congolese soukous and other African popular-music traditions. During the 1990s and subsequent decades, technological developments, particularly synthesised keyboards, electronic production equipment and improved recording facilities, helped transform the country's band music into more contemporary dance-oriented arrangements. The style became associated with Kampala's growing popular-music industry and the performances of established bands, including Afrigo Band. Younger Ugandan musicians subsequently contributed to its development through electronic arrangements, contemporary vocals and dance-oriented production. Kidandali is sometimes described as a modern development of Ugandan band music rather than a completely separate historical musical tradition. Its originality lies in the adaptation of local Ugandan popular-music practices and regional African influences into a recognisable contemporary Ugandan sound.",
+
+        classificationDescription:
+          "Ugandan-developed modern urban popular-music style emerging from Kampala's band-music tradition, combining local musical influences with Congolese soukous, electronic instrumentation and contemporary African dance rhythms.",
+
+        references: [
+          {
+            text:
+              "Cimardi, L. (2017). 'Reviving' Tradition Through Digital Technologies: Traditional Repertoires and Neo-Traditional Songs in Western Uganda.",
+            url:
+              "https://www.academia.edu/33791291/Reviving_Tradition_Through_Digital_Technologies_Traditional_Repertoires_and_Neo_Traditional_Songs_in_Western_Uganda",
+            kind: "scholarly",
+            verified: true,
+            note:
+              "Academic research discussing Kidandali as Ugandan band music and its development through synthesised instrumentation and contemporary production."
+          },
+          {
+            text:
+              "Music in Africa. (2015). Popular Music in Uganda.",
+            url:
+              "https://musicinafrica.net/node/13627",
+            kind: "specialist",
+            verified: true,
+            note:
+              "Documents Kidandali's Ugandan popular-music identity, historical development, relationship with band music and Congolese musical influences."
+          },
+          {
+            text:
+              "Ssewakiryanga, R. and Isabirye, J. (2006). From war cacophonies to rhythms of peace: Popular cultural music in post-1986 Uganda. Current Writing, 18(2), 53–73.",
+            url:
+              "https://www.africabib.org/rec.php?RID=301421862",
+            kind: "scholarly",
+            verified: true,
+            note:
+              "Provides historical context for the development of modern Ugandan popular music and the country's evolving musical industry."
+          }
+        ]
+      },
+
+      // 3. Bakisimba
+
+      {
+        name: "Bakisimba",
+        type: "traditional",
+        classification: "traditional",
+        originStatus: "strong",
+
+        description:
+          "Bakisimba is a traditional Baganda dance and musical practice originating in the Buganda Kingdom of central Uganda. It is one of the most recognised traditional dances of the Baganda people and has historically been associated with royal entertainment, celebrations and cultural ceremonies. The dance is characterised by rhythmic hip movements, controlled body movements, expressive footwork and coordinated performances by male and female dancers. Its musical accompaniment is primarily percussion-based, with traditional drums providing interlocking rhythmic patterns that guide the dancers' movements. Important instruments include the bakisimba drum, engalabi and other traditional Baganda percussion instruments. Handclapping, singing and additional traditional instruments may also accompany performances. The name Bakisimba is associated with the Luganda expression abaakisiimba, referring to people who planted banana trees. According to a popular cultural account, the dance developed after a Kabaka, or king of Buganda, praised people who had prepared banana beer. The movements of the king were subsequently imitated by musicians and dancers, becoming part of a traditional royal dance. Bakisimba remains an important expression of Baganda cultural identity and traditional performing arts.",
+
+        origin:
+          "Bakisimba originated within the cultural and royal traditions of the Baganda people in the Buganda Kingdom of central Uganda. It is traditionally associated with the royal palace and the cultural activities surrounding the Kabaka. According to a commonly documented oral account, the dance developed during the reign of a Buganda king who praised people known as abaakisiimba, meaning those who planted banana trees, after enjoying beer prepared from bananas. The king's movements and excitement were imitated by musicians and dancers, eventually developing into a traditional performance. Although this account is widely repeated, the exact historical date and circumstances of the dance's origin have not been conclusively established. Over generations, Bakisimba became an important part of Baganda royal entertainment, celebrations and community ceremonies. Its development involved the preservation of traditional drumming patterns, dance movements and cultural practices passed down within Baganda communities. The dance is particularly important because it expresses the cultural identity and historical traditions of the Buganda Kingdom. Its originality lies in its distinctive movements, percussion-based musical accompaniment and close relationship with Baganda royal and community life.",
+
+        classificationDescription:
+          "Traditional Ugandan Baganda dance and musical practice originating in the Buganda Kingdom, characterised by rhythmic hip movements, coordinated dance performances and traditional percussion accompaniment.",
+
+        references: [
+          {
+            text:
+              "Embodying Tradition, Imagining Home: Baakisimba Dance and the Ugandan Diaspora. (2024). Dance Research Journal.",
+            url:
+              "https://doi.org/10.1080/01472526.2024.2380972",
+            kind: "scholarly",
+            verified: true,
+            note:
+              "Academic research examining Baakisimba as a traditional dance originating among the Baganda people and its cultural significance."
+          },
+          {
+            text:
+              "Daily Monitor. (2015, updated 2021). Why We Dance the Way We Do.",
+            url:
+              "https://www.monitor.co.ug/uganda/lifestyle/entertainment/why-we-dance-the-way-we-do--1608312",
+            kind: "specialist",
+            verified: true,
+            note:
+              "Describes Bakisimba's association with the Buganda royal palace, its traditional origin story and its three principal dance movements."
+          },
+          {
+            text:
+              "Music in Africa. (2015). Traditional Music in Uganda.",
+            url:
+              "https://musicinafrica.net/node/13555",
+            kind: "specialist",
+            verified: true,
+            note:
+              "Documents Bakisimba as a traditional musical and dance practice of the Baganda people in central Uganda."
+          }
+        ]
+      },
+{
+        name: "Baakisimba-Nankasa-Muwogola",
+        type: "traditional",
+        classification: "traditional",
+        originStatus: "strong",
+
+        description:
+          "Baakisimba-Nankasa-Muwogola is a traditional Baganda dance and musical performance tradition originating in the Buganda Kingdom of central Uganda. It brings together three closely related traditional dance forms: Baakisimba, Nankasa and Muwogola. The dances are characterised by coordinated body movements, rhythmic hip movements, expressive footwork and energetic percussion-based musical accompaniment. Each dance has distinctive movements and rhythmic characteristics, although they are frequently performed together as part of traditional cultural celebrations and performances. The musical accompaniment involves traditional Baganda drums, including the baakisimba and nankasa drums, as well as other percussion instruments. Performances may also incorporate amadinda xylophones, traditional string instruments, flutes, singing and handclapping. The tradition is associated with Baganda royal culture, community celebrations, weddings and other important social occasions. Its cultural significance lies in the preservation of traditional dance movements, instrumental techniques, rhythmic patterns and community performance practices passed down through generations.",
+
+        origin:
+          "Baakisimba-Nankasa-Muwogola developed within the traditional musical and dance culture of the Baganda people in the Buganda Kingdom of central Uganda. Its historical foundations are connected to the development of individual Baganda dance traditions, particularly Bakisimba, which is associated with royal entertainment and traditional celebrations. Nankasa and Muwogola developed as related dance forms with distinctive rhythmic patterns and movements. Over time, the three dances became closely associated with one another and were performed together in traditional Baganda musical and cultural presentations. Their development involved the use of specialised drums, including the baakisimba and nankasa drums, alongside other traditional instruments and coordinated dance performances. The combined tradition has been documented in recordings of Baganda traditional dance ensembles, including performances from central Uganda. Its originality lies in the preservation and combination of indigenous Baganda dance forms, percussion techniques and performance practices. It is therefore best understood as a traditional Ugandan musical and dance sequence rather than an entirely separate commercial music genre.",
+
+        classificationDescription:
+          "Traditional Ugandan Baganda dance and musical performance tradition combining Baakisimba, Nankasa and Muwogola, characterised by distinctive dance movements, traditional percussion and coordinated cultural performances.",
+
+        references: [
+          {
+            text:
+              "Vanderbilt University. (2008). Nankasa + Bakisimba + Muwogola. Digital Collection of East African Recordings.",
+            url:
+              "https://diglib.library.vanderbilt.edu/gma-permalink.pl?RC=1744",
+            kind: "scholarly_collection",
+            verified: true,
+            note:
+              "Documented traditional dance recording from central Uganda, identifying the Baganda cultural association, instruments, performance context and combined dance forms."
+          },
+          {
+            text:
+              "Vanderbilt University. (2009). Nankasa Baakisimba Muwogola. Digital Collection of East African Recordings.",
+            url:
+              "https://diglib.library.vanderbilt.edu/gma-permalink.pl?RC=1829",
+            kind: "scholarly_collection",
+            verified: true,
+            note:
+              "Documents a Baganda traditional folk-dance performance from Uganda, including its instrumentation and social dance context."
+          },
+          {
+            text:
+              "Music in Africa. (2015). Traditional Music in Uganda.",
+            url:
+              "https://musicinafrica.net/node/13555",
+            kind: "specialist",
+            verified: true,
+            note:
+              "Provides historical and cultural context for the traditional Baganda dances, including Bakisimba and Nankasa."
+          }
+        ]
+      },
+
+      // 5. Amadinda music
+
+      {
+        name: "Amadinda music",
+        type: "traditional",
+        classification: "traditional",
+        originStatus: "strong",
+
+        description:
+          "Amadinda music is a traditional Ugandan xylophone musical practice associated with the Baganda people of the Buganda Kingdom in central Uganda. It takes its name from the amadinda, a traditional wooden xylophone consisting of twelve wooden keys arranged across supporting wooden bars. The instrument is traditionally played by three musicians who produce interlocking melodic and rhythmic patterns. Each performer contributes a different part of the musical arrangement, creating complex rhythmic structures and continuous melodic sequences. Amadinda music forms an important part of traditional Kiganda instrumental music and has historically been associated with royal court performances and ceremonial occasions in the Buganda Kingdom. Its repertoire includes traditional compositions that are transmitted through generations of musicians. The musical tradition is characterised by interlocking rhythms, repeated melodic patterns, complex timing relationships and highly coordinated ensemble performance. Amadinda compositions are also historically connected to traditional Kiganda vocal and harp music, with instrumental arrangements reproducing melodies associated with earlier musical practices. Its cultural significance lies in the preservation of traditional Ugandan instrumental knowledge, musical composition techniques and the historical musical heritage of Buganda.",
+
+        origin:
+          "Amadinda music developed within the traditional musical culture of the Buganda Kingdom in central Uganda. The amadinda xylophone became an important instrument within Kiganda musical traditions and was historically associated with the royal court of the Kabaka. Its development formed part of a broader tradition of royal instrumental music that included xylophones, harps, drums and other traditional instruments. The amadinda is traditionally constructed with twelve wooden keys and is played by three musicians using interlocking rhythmic and melodic patterns. Its musical repertoire developed through the transmission of traditional compositions and performance techniques among generations of Baganda musicians. Ethnomusicologist Gerhard Kubik documented the structure and composition techniques of Kiganda xylophone music in important studies published during the 1960s. His research established the distinctive musical characteristics of amadinda and its relationship with other traditional Buganda instruments. Amadinda music is therefore an indigenous Ugandan musical tradition with historical roots in the Buganda Kingdom. Its originality lies in its distinctive xylophone construction, interlocking performance techniques, traditional compositions and association with the historical musical practices of the Baganda people.",
+
+        classificationDescription:
+          "Traditional Ugandan Baganda xylophone music originating in the Buganda Kingdom, characterised by a twelve-key wooden amadinda instrument, interlocking rhythmic patterns, coordinated ensemble performance and historical royal court associations.",
+
+        references: [
+          {
+            text:
+              "Kubik, G. (1960). The Structure of Kiganda Xylophone Music. African Music, 2(3).",
+            url:
+              "https://doi.org/10.21504/amj.v2i3.606",
+            kind: "scholarly",
+            verified: true,
+            note:
+              "Foundational ethnomusicological research documenting the amadinda and akadinda xylophones, their construction and their place within traditional Buganda music."
+          },
+          {
+            text:
+              "Kubik, G. (1966). Ennanga Music. African Music, 4(1), 21–24.",
+            url:
+              "https://doi.org/10.21504/amj.v4i1.754",
+            kind: "scholarly",
+            verified: true,
+            note:
+              "Examines the relationship between amadinda xylophone music, traditional Buganda harp music and the royal instrumental repertoire."
+          },
+          {
+            text:
+              "Kubik, G. (1969). Composition Techniques in Kiganda Xylophone Music: With an Introduction into Some Kiganda Musical Concepts. African Music, 4(3).",
+            url:
+              "https://doi.org/10.21504/amj.v4i3.1437",
+            kind: "scholarly",
+            verified: true,
+            note:
+              "Academic research examining the compositional structures, interlocking patterns and musical principles of traditional Kiganda xylophone music."
+          },
+          {
+            text:
+              "Micklem, J., Cooke, A. and Stone, M. (1999). Xylophone Music of Uganda: The Embaire of Nakibembe, Busoga. African Music, 7(4), 29–46.",
+            url:
+              "https://doi.org/10.21504/amj.v7i4.1996",
+            kind: "scholarly",
+            verified: true,
+            note:
+              "Provides additional documentation of Ugandan xylophone traditions and discusses the historical royal musical tradition of amadinda and akadinda in Buganda."
+          }
+        ]
+      },
+]}, 
+
+{
+  name: "Tanzania",
+  genres: [
+
+    // 1. Bongo flava
+
+    {
+      name: "Bongo flava",
+      type: "modern",
+      classification: "urban_popular",
+      originStatus: "strong",
+
+      description:
+        "Bongo flava is a Tanzanian urban popular-music genre that emerged during the early 1990s, particularly in Dar es Salaam. Its name combines 'Bongo', a popular nickname for Dar es Salaam, and 'flava', referring to flavour or style. The genre combines hip-hop, rap, R&B, reggae and dancehall with Tanzanian languages, rhythms and cultural expressions. Its musical characteristics include rhythmic rapping, melodic singing, electronic beats, synthesised arrangements and prominent basslines. Lyrics are commonly performed in Kiswahili and explore themes such as love, relationships, urban life, social issues and youth identity. Important early contributors include Saleh J and Mr II (Sugu). Bongo flava has developed into one of Tanzania's most influential modern musical styles.",
+
+      origin:
+        "Bongo flava originated in Tanzania during the early 1990s, particularly in Dar es Salaam. Its development was closely connected to the emergence of Tanzanian hip-hop and the growing influence of American rap, R&B and other international popular-music styles. Young Tanzanian musicians adapted these influences by incorporating Kiswahili lyrics, local expressions and Tanzanian experiences. The expansion of private broadcasting, recording studios and independent music distribution helped the genre reach wider audiences. Artists such as Saleh J and Mr II contributed to its early development. Its originality lies in transforming international hip-hop and popular-music influences into a distinctive Tanzanian urban sound rooted in local language, culture and contemporary youth experiences.",
+
+      classificationDescription:
+        "Tanzanian-developed urban popular-music genre originating in Dar es Salaam during the early 1990s, combining hip-hop, rap, R&B and international influences with Kiswahili lyrics and Tanzanian cultural expression.",
+
+      references: [
+        {
+          text:
+            "Suriano, M. (2011). Hip-Hop and Bongo Flavour Music in Contemporary Tanzania: Youths' Experiences, Agency, Aspirations and Contradictions. Africa Development, 36(3-4), 113-126.",
+          url:
+            "https://doi.org/10.4314/ad.v36i3-4",
+          kind: "scholarly",
+          verified: true,
+          note:
+            "Academic research examining Tanzanian hip-hop, Bongo flava and youth identity."
+        },
+        {
+          text:
+            "Reuster-Jahn, U. and Hacke, G. (2011). The Bongo Flava Industry in Tanzania and Artists' Strategies for Success.",
+          url:
+            "https://www.ifeas.uni-mainz.de/wp-content/uploads/sites/396/2025/04/AP_127.pdf",
+          kind: "scholarly",
+          verified: true,
+          note:
+            "Research examining Bongo flava's development and Tanzania's popular-music industry."
+        }
+      ]
+    },
+
+    
+  ]
+},
+
+{
+  name: "Singeli",
+  type: "modern",
+  classification: "electronic_dance",
+  originStatus: "strong",
+
+  description:
+    "Singeli is a Tanzanian electronic dance-music genre that emerged in Dar es Salaam during the early 2000s. It is characterised by extremely fast tempos, repetitive electronic rhythms, rapid vocal delivery, energetic percussion and synthesised melodies. Its production often combines sped-up taarab samples, electronic keyboard patterns and fast-paced vocals. Singeli developed through Tanzania's informal urban entertainment culture, particularly neighbourhood dance gatherings known as vigodoro. Its lyrics often address everyday experiences, relationships, poverty and urban youth culture. Msaga Sumu is widely recognised as one of the pioneers of the genre, alongside later artists such as Dullah Makabila.",
+
+  origin:
+    "Singeli originated in Dar es Salaam, Tanzania, during the early 2000s, particularly within working-class urban neighbourhoods. Its development is closely associated with vigodoro gatherings, where local performers entertained audiences using traditional and popular musical influences. Early musicians experimented with speeding up taarab recordings and combining them with electronic beats, keyboard arrangements and rapid vocal performances. The genre also incorporated influences from Mchiriku and other Tanzanian coastal musical traditions. Singeli's originality lies in transforming existing Tanzanian musical traditions into an extremely fast-paced electronic dance style reflecting the creativity of urban Tanzanian communities.",
+
+  classificationDescription:
+    "Tanzanian-developed electronic dance-music genre originating in Dar es Salaam, characterised by extremely fast rhythms, electronic production, rapid vocals and influences from local taarab and Mchiriku traditions.",
+
+  references: [
+    {
+      text:
+        "An Overview of Singeli Music. (2024). UMMA, 11(1), 152-178.",
+      url:
+        "https://journals.udsm.ac.tz/index.php/umma/issue/download/640/67",
+      kind: "scholarly",
+      verified: true,
+      note:
+        "Academic research examining Singeli's origins in Dar es Salaam, vigodoro gatherings and musical characteristics."
+    },
+    {
+      text:
+        "Afropop Worldwide. (2023). Taking the Pulse in Dar es Salaam.",
+      url:
+        "https://old.afropop.org/audio-programs/taking-the-pulse-in-dar-es-salaam-2023",
+      kind: "specialist",
+      verified: true,
+      note:
+        "Documents Singeli's Tanzanian origins and its relationship with taarab and Mchiriku."
+    }
+  ]
+},
+
+{
+  name: "Mchiriku",
+  type: "modern",
+  classification: "urban_popular",
+  originStatus: "strong",
+
+  description:
+    "Mchiriku is a Tanzanian urban popular-music style that developed in Dar es Salaam during the 1990s. It is characterised by fast, energetic rhythms, distorted electronic keyboard sounds, repetitive melodies and lively percussion. Its instrumentation commonly includes electronic keyboards, traditional drums, shakers, tambourines and whistles. Mchiriku performances often feature energetic singing, chanting and call-and-response vocals. The style is closely associated with informal neighbourhood celebrations, weddings and street performances. Its musical foundations are connected to Zaramo wedding music and traditional ngoma practices. Jagwa Music is among the best-known groups associated with the genre.",
+
+  origin:
+    "Mchiriku originated in Tanzania through the transformation of traditional Zaramo wedding music and local street-performance traditions, particularly in Dar es Salaam during the 1990s. Its development was influenced by affordable electronic keyboards and amplification equipment, which allowed musicians to experiment with distorted electronic sounds and energetic rhythmic arrangements. Performers adapted traditional percussion patterns and wedding-music practices to create a distinctive urban musical style. Groups such as Jagwa Music helped popularise the genre. Its originality lies in combining indigenous Tanzanian musical practices with electronic technology, creating a recognisable sound rooted in Dar es Salaam's urban communities.",
+
+  classificationDescription:
+    "Tanzanian-developed urban popular-music style originating in Dar es Salaam, combining Zaramo wedding-music influences, electronic keyboards, distorted sounds and energetic traditional percussion.",
+
+  references: [
+    {
+      text:
+        "Music in Africa. (2015). Popular Music in Tanzania.",
+      url:
+        "https://musicinafrica.net/magazine/popular-music-tanzania/",
+      kind: "specialist",
+      verified: true,
+      note:
+        "Provides information about Mchiriku's relationship with Zaramo wedding music and Dar es Salaam's urban music scene."
+    },
+    {
+      text:
+        "Music in Africa. Tanzania's Jagwa Music Throws Out the Rule Book.",
+      url:
+        "https://musicinafrica.net/node/16554",
+      kind: "specialist",
+      verified: true,
+      note:
+        "Examines Mchiriku's electronic instrumentation, development and the musical activities of Jagwa Music."
+    }
+  ]
+},
+
+{
+  name: "Kidumbak",
+  type: "traditional",
+  classification: "traditional",
+  originStatus: "strong",
+
+  description:
+    "Kidumbak is a traditional Zanzibari musical style that developed within African communities in Zanzibar as a distinctive form of taarab performance. Its name comes from the small dumbak drums that are central to its instrumentation. The style is characterised by lively percussion, rhythmic singing, call-and-response vocals and dance-oriented performances. Its instruments commonly include small clay dumbak drums, violin, sanduku (a box bass instrument), coconut-shell rattles and wooden sticks. Unlike orchestral taarab, Kidumbak uses smaller ensembles and places greater emphasis on rhythmic energy and audience participation. Its songs are commonly performed in Kiswahili and explore love, relationships and everyday experiences. It is particularly associated with weddings and community celebrations.",
+
+  origin:
+    "Kidumbak developed in Zanzibar during the twentieth century, particularly among African communities who created alternative forms of taarab performance. Its development was influenced by the growth of Swahili-language taarab and the musical activities of community-based groups, including women's associations. These musicians adapted taarab songs to smaller ensembles using dumbak drums and other accessible instruments. By the 1950s, Kidumbak had become recognised as a more popular and dance-oriented form of Zanzibari taarab. Its originality lies in its distinctive percussion, community-based performance practices and adaptation of taarab to the musical experiences of ordinary Zanzibari communities.",
+
+  classificationDescription:
+    "Traditional Zanzibari musical style developed among African communities in Zanzibar, characterised by small instrumental ensembles, dumbak percussion, rhythmic singing and dance-oriented taarab arrangements.",
+
+  references: [
+    {
+      text:
+        "Fargion, J.T. (1995). 'Nyota Alfajiri': The Zanzibari 'Chakacha'. Afrikanistische Arbeitspapiere, 42, 125-131.",
+      url:
+        "https://ul.qucosa.de/api/qucosa%3A11621/attachment/ATT-0/",
+      kind: "scholarly",
+      verified: true,
+      note:
+        "Ethnomusicological research examining Zanzibari musical traditions and their relationship with Kidumbak."
+    },
+    {
+      text:
+        "Fargion, J.T. (2014). Taarab Music in Zanzibar in the Twentieth Century: A Story of 'Old is Gold' and Flying Spirits. Ashgate.",
+      url:
+        "https://www.routledge.com/link/link/p/book/9781138247246",
+      kind: "scholarly",
+      verified: true,
+      note:
+        "Scholarly book documenting Kidumbak's development, instrumentation and historical relationship with Zanzibar taarab."
+    },
+    {
+      text:
+        "Graebner, W. (2023). Kidumbak: A Zanzibari Wedding Entertainment. Phonothèque Historique de l'Océan Indien.",
+      url:
+        "https://www.phoi.io/index.php/Articles/Display/Details/id/550?lang=en_US",
+      kind: "specialist",
+      verified: true,
+      note:
+        "Documents Kidumbak's instruments, wedding performances and musical practices in Zanzibar."
+    }
+  ]
+},
+
+{
+  name: "Mdundiko",
+  type: "traditional",
+  classification: "traditional",
+  originStatus: "strong",
+
+  description:
+    "Mdundiko is a traditional Tanzanian ngoma music and dance practice associated particularly with Zaramo communities in the coastal region around Dar es Salaam and Bagamoyo. It is performed during community celebrations, weddings and important social occasions. The tradition is characterised by energetic drumming, rhythmic singing, coordinated dancing and repetitive musical patterns. Performances involve traditional percussion, whistles and other locally used instruments. Mdundiko also provides opportunities for community participation, social interaction and the transmission of cultural knowledge between generations. It remains an important expression of coastal Tanzanian musical and dance heritage.",
+
+  origin:
+    "Mdundiko originated within the traditional musical and dance practices of coastal Tanzanian communities, particularly among the Zaramo people. It developed as part of the wider ngoma tradition, in which music, dance and communal participation were connected to weddings, rites of passage and community celebrations. The tradition has been transmitted across generations through local performers and gatherings. Research conducted in Bagamoyo documents Mdundiko as a traditional Zaramo performance involving groups of singers, dancers and drummers moving through community streets. Its originality lies in its indigenous coastal Tanzanian roots and the preservation of traditional musical, ceremonial and dance practices.",
+
+  classificationDescription:
+    "Traditional Tanzanian coastal ngoma music and dance practice associated particularly with Zaramo communities, characterised by traditional percussion, communal singing and coordinated ceremonial dancing.",
+
+  references: [
+    {
+      text:
+        "Mwasuni, K.S. (2024). PhD thesis, University of Roehampton.",
+      url:
+        "https://pure.roehampton.ac.uk/portal/files/26967359/Kisiaya_Saruni_Mwasuni_Ph.D._Thesis_Final_1_.pdf",
+      kind: "scholarly",
+      verified: true,
+      note:
+        "Doctoral research documenting Mdundiko ngoma among Zaramo communities in Bagamoyo, including its performance practices and cultural transmission."
+    },
+    {
+      text:
+        "National Examinations Council of Tanzania. (2018). Theatre Arts: Chief Examiners' Report.",
+      url:
+        "https://onlinesys.necta.go.tz/cira/ftna/2018/019_THEATRE_ARTS.pdf",
+      kind: "official",
+      verified: true,
+      note:
+        "Official Tanzanian educational source documenting traditional Tanzanian dance practices."
+    },
+    {
+      text:
+        "Sunseri, T. (1997). Famine and Wild Pigs: Gender Struggles and the Outbreak of the Maji Maji War in Uzaramo. Journal of African History, 38, 235-259.",
+      url:
+        "https://doi.org/10.1017/S002185370003064X",
+      kind: "scholarly",
+      verified: true,
+      note:
+        "Provides historical context for traditional Zaramo ngoma practices."
+    }
+  ]
+},
+
+{
+  name: "Baikoko",
+  type: "traditional",
+  classification: "traditional",
+  originStatus: "strong",
+
+  description:
+    "Baikoko is a traditional Tanzanian dance and musical practice that originated among the Digo people in the Tanga region of northeastern Tanzania during the early 1990s. It developed from older Digo ngoma traditions, particularly Gita, Chera and Mdundiko. Its musical characteristics include energetic drumming, rhythmic dancing, traditional singing and repetitive percussion patterns. Instruments commonly include the msondo drum, shakers, mabuyu (traditional gourd instruments) and dogole drums. Baikoko was traditionally associated with women's performances and community celebrations. It later developed into a popular form of entertainment performed at weddings, social gatherings and entertainment venues. Its musical identity reflects the cultural heritage of the Digo people and the wider coastal Tanzanian region.",
+
+  origin:
+    "Baikoko originated in Digo villages around Tanga, Tanzania, during the early 1990s. Its development is connected to older Digo musical and dance traditions, particularly Gita, Chera and Mdundiko. The style developed as a distinctive form of ngoma performance, combining traditional percussion, singing and dance. Early performances were associated with women's cultural and initiation practices. During the 1990s, groups such as Bazoka helped establish Baikoko as a recognisable performance tradition in Tanga. In 2009, musician Juma Hussein, popularly known as Maya, helped popularise the style in Dar es Salaam through Dogo Dogo Stars. Baikoko subsequently spread to other urban centres while maintaining its roots in Digo cultural traditions. Its originality lies in its development from indigenous Digo ngoma practices into a distinctive Tanzanian dance and musical performance tradition.",
+
+  classificationDescription:
+    "Traditional Tanzanian Digo musical and dance tradition originating in the Tanga region during the early 1990s, characterised by traditional percussion, communal dancing and influences from older Digo ngoma practices.",
+
+  references: [
+    {
+      text:
+        "Graebner, W. (2013). Mambo Moto Moto: Baikoko and Alternative Musical Expression in Dar es Salaam.",
+      url:
+        "https://jahazi-media.com/baikoko.html",
+      kind: "specialist",
+      verified: true,
+      note:
+        "Documents Baikoko's origins in Digo villages around Tanga, its musical instruments and its development from older Digo ngoma traditions."
+    },
+    {
+      text:
+        "Sauti za Busara. Super Maya Baikoko: Artist Profile.",
+      url:
+        "https://busaramusic.net/artists/?langpref=Eng&q_clickYears=0&q_display=biog&q_itemStart=56&q_tag=Name&q_value=S",
+      kind: "specialist",
+      verified: true,
+      note:
+        "Provides historical information about Baikoko's origins, traditional instruments, early performers and development in Tanga and Dar es Salaam."
+    },
+    {
+      text:
+        "Sanga, D.N. Moral Panic: Hidden Stories of Kangamoko Dancers in Dar es Salaam, Tanzania.",
+      url:
+        "https://journals.udsm.ac.tz/index.php/kcl/article/download/2421/2495",
+      kind: "scholarly",
+      verified: true,
+      note:
+        "Academic research discussing Baikoko's origins in Tanga and its relationship with Kangamoko dance."
+    }
+  ]
+}
+
 
 ];
