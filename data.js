@@ -2733,6 +2733,170 @@ const countries = [
         "Academic research discussing Baikoko's origins in Tanga and its relationship with Kangamoko dance."
     }
   ]
-}, ]}
+}, ]},
+{
+  name: "Burkina Faso",
+  genres: [
+
+    // 1. Warba
+    {
+      name: "Warba",
+      type: "traditional",
+      classification: "traditional_dance_music",
+      originStatus: "strong",
+
+      description:
+        "Warba is a traditional musical and dance form of the Mossi (Moaga) people of Burkina Faso. It originated on the central Mossi Plateau, and the name belongs to both the dance and its rhythm. The music is characterised by interlocking rhythmic patterns, energetic percussion and coordinated body movements. Its rhythm combines different subdivisions played at the same time, so it is neither simply binary nor simply ternary: dancers move the feet, hips and upper body to different subdivisions, and percussionists play several interlocking parts. Instruments heard with Warba in recordings and performances include the bendré (calabash drum), the lunga (armpit drum) and metal castanets known as kema. Warba is danced at celebrations, social gatherings and funerals.",
+
+      origin:
+        "Warba originated among the Mossi people of the central plateau of present-day Burkina Faso and is part of Moaga cultural heritage. The dance and its rhythm developed together, with the movements of the dancers helping to shape the rhythmic patterns, and musicians traditionally learn to dance and play at the same time. Warba has also influenced modern Burkinabè popular music: Jean-Claude Bamogo (known as Man) and Floby have both used it in recordings, and the group Burkina Electric has built pieces on Mossi rhythms including Waraba. Its originality lies in the way body movement, not a counted beat, organises the rhythm. An important qualification is that the sources describe where it is practised (the Mossi Plateau) rather than giving a documented date or place of invention.",
+
+      classificationDescription:
+        "Traditional Burkinabè dance music originating among the Mossi people. It combines interlocking rhythms, percussion and coordinated dancing.",
+
+      references: [
+        {
+          text:
+            "Yaogo, G. & Lougue, D. (2023). Les Éléments de L'identité Culturelle Africaine dans la Musique Moderne Africaine : cas du Burkina Faso. International Journal of Humanities Social Sciences and Education, 10(2), 9–19.",
+          url:
+            "https://doi.org/10.20431/2349-0381.1002002",
+          kind: "scholarly",
+          verified: true,
+          note:
+            "Full text read. Describes Warba as a genre and dance from the Mossi plateau, shows it in songs by Jean-Claude Bamogo and Floby, and names the kema, bendré and lunga used in them. Published in a smaller open-access journal, so use it alongside the thesis below."
+        },
+        {
+          text:
+            "Zabsonré, W. (2019). Enseignement musical et éducation : entre tradition et modernité. Vers une école adaptée aux réalités burkinabé. Diplôme d'État de professeur de musique, CEFEDEM Auvergne Rhône-Alpes.",
+          url:
+            "https://cefedem-aura.org/sites/default/files/recherche/memoire/cefedem-memoires-2019/cefedem-memoire-2019-zabsonre-wendlavim.pdf",
+          kind: "scholarly",
+          verified: true,
+          note:
+            "Full text read (pp. 24–25). Describes the warba as a Moaga dance of the central plateau, the three body parts moving to different subdivisions, and the rhythm made of several interlocking parts. It is a professional-diploma thesis, not a peer-reviewed article, and the author is a Burkinabè musician writing from his own experience."
+        },
+        {
+          text:
+            "World Music Central. Artist Profiles: Burkina Electric.",
+          url:
+            "https://worldmusiccentral.org/?p=62298",
+          kind: "specialist",
+          verified: true,
+          note:
+            "Music press (text checked). States that Burkina Electric built songs on ancient Sahel rhythms such as the Mossi peoples' Waraba and Wennenga. Use it for the point that Warba influences modern music."
+        }
+      ]
+    },
+
+    // 2. Bendré music
+    {
+      name: "Bendré music",
+      type: "traditional",
+      classification: "traditional_royal_drumming",
+      originStatus: "strong",
+
+      description:
+        "Bendré music is a traditional drumming practice of the Mossi (Moaga) people of Burkina Faso. Its central instrument, the bendré, is a large hollowed-out calabash covered with animal skin and played with the fingers of both hands. The drum can reproduce spoken phrases, so it is used to recite the long dynastic history of the Mossi kings and to deliver ceremonial messages. It has been associated with royal courts, traditional authorities, funerals, the installation of chiefs and other important occasions. Playing it is the work of a specialised hereditary corporation, the bènda, and its repertoire includes royal praises and reminders of the virtues of the Mossi people.",
+
+      origin:
+        "The bendré tradition developed within the Mossi kingdoms of present-day Burkina Faso and is closely tied to the court of the Mogho Naaba in Ouagadougou. Knowledge of the drum language is passed from father to son within the bènda, and only initiated members may play it. Traditional accounts link the drum to the time of Naaba Oubri, the founder of Ouagadougou, in a legend about a spirit who owned the drum, but one Burkinabè source states plainly that the exact history of the bendré does not exist and is told as a legend. An important qualification is therefore that its Mossi origin is well documented, while the date of its origin has not been established.",
+
+      classificationDescription:
+        "Traditional Mossi royal and ceremonial drumming tradition built around a talking calabash drum, played by a hereditary specialist group to recite dynastic history and deliver messages.",
+
+      references: [
+        {
+          text:
+            "Kawada, J. (2014). Notes on the Drum Language of the Ancient Mossi Kingdoms (Burkina Faso). Japanese Review of Cultural Anthropology, 15, 199–215.",
+          url:
+            "https://doi.org/10.14890/jrca.15.0_199",
+          kind: "scholarly",
+          verified: true,
+          note:
+            "Abstract checked on J-STAGE (citation details match). It covers a gourd drum beaten with the fingers of both hands to relate the monarch's dynastic history among the Mossi and Gurmantche. Full text not read, so the finer points of construction and the Mogho Naaba's court still need the PDF."
+        },
+        {
+          text:
+            "Zabsonré, W. (2019). Enseignement musical et éducation : entre tradition et modernité. Vers une école adaptée aux réalités burkinabé. Diplôme d'État de professeur de musique, CEFEDEM Auvergne Rhône-Alpes.",
+          url:
+            "https://cefedem-aura.org/sites/default/files/recherche/memoire/cefedem-memoires-2019/cefedem-memoire-2019-zabsonre-wendlavim.pdf",
+          kind: "scholarly",
+          verified: true,
+          note:
+            "Full text read (pp. 11–14). Covers the construction, the royal court of the Mogho Naaba, the bènda corporation, inheritance from father to son, funeral and enthronement use, and states that the drum's exact history is a legend. It is a professional-diploma thesis, not a peer-reviewed article."
+        },
+        {
+          text:
+            "Yaogo, G. & Lougue, D. (2023). Les Éléments de L'identité Culturelle Africaine dans la Musique Moderne Africaine : cas du Burkina Faso. International Journal of Humanities Social Sciences and Education, 10(2), 9–19.",
+          url:
+            "https://doi.org/10.20431/2349-0381.1002002",
+          kind: "scholarly",
+          verified: true,
+          note:
+            "Full text read. Describes the bendre as a sacred instrument of the Moose, present at royal courts, played only by a specialised clan of initiates."
+        },
+        {
+          text:
+            "Canadian Museum of History. Bendre, Burkina Faso, Mossi. Resonance (online exhibition).",
+          url:
+            "https://historymuseum.ca/cmc/exhibitions/arts/resonance/res4116e.html",
+          kind: "specialist",
+          verified: true,
+          note:
+            "Museum page (text checked in search results). Describes the calabash and skin construction, the drum's role at court, and its exclusive use by the benda guild. It replaces the Smithsonian reference from your draft."
+        }
+      ]
+    },
+
+    // 3. Balafon music (Burkina Faso)
+    {
+      name: "Balafon music (Burkina Faso)",
+      type: "traditional",
+      classification: "traditional_instrumental_music",
+      originStatus: "shared",
+
+      description:
+        "Balafon music is a traditional West African practice built around a wooden xylophone: wooden keys arranged on a frame, with hollow calabash resonators beneath them. The Senufo balafon, known locally as the ncegele, is a pentatonic instrument with eleven to twenty-one keys, played with wooden sticks that have rubber beaters. It is played solo or in an ensemble and produces multiple interlocking rhythmic melodies. It accompanies festivities, funerals, prayers and sacred woods, encourages people at work, and is used to teach values, traditions and customary law. Players learn on a children's balafon before moving to a full-size one under a teacher.",
+
+      origin:
+        "The balafon tradition documented in Burkina Faso is that of the Senufo communities, whose cultural territory crosses Burkina Faso, Mali and Côte d'Ivoire. It is a shared heritage, not a tradition that can be attributed only to Burkina Faso. UNESCO inscribed the Senufo balafon in 2011 for Mali and Burkina Faso, and a 2012 decision covers Mali, Burkina Faso and Côte d'Ivoire. In 2024 the element was joined with the Indonesian kolintang xylophone, which UNESCO describes as sharing similarities with the West African instrument. Because of this, a single geographical point of origin cannot be established from the available evidence.",
+
+      classificationDescription:
+        "Traditional West African instrumental music based on a wooden xylophone. The Senufo balafon is shared by Burkina Faso, Mali and Côte d'Ivoire and is recognised by UNESCO as multinational intangible cultural heritage.",
+
+      references: [
+        {
+          text:
+            "UNESCO (2012). Decision of the Intergovernmental Committee: 7.COM 11.21. Cultural practices and expressions linked to the balafon of the Senufo communities of Mali, Burkina Faso and Côte d'Ivoire. Representative List of the Intangible Cultural Heritage of Humanity.",
+          url:
+            "https://ich.unesco.org/en/decisions/7.COM/11.21",
+          kind: "specialist",
+          verified: true,
+          note:
+            "Official decision (full text read). Gives the instrument description, the cultural functions and the three-country inscription. Your draft cited this correctly."
+        },
+        {
+          text:
+            "UNESCO (2012). Representative List of the Intangible Cultural Heritage of Humanity 2010–2011 (publication), item 3, p. 24: Cultural practices and expressions linked to the balafon of the Senufo communities of Mali and Burkina Faso (inscribed 2011).",
+          url:
+            "https://ich.unesco.org/doc/src/17331-EN.pdf",
+          kind: "specialist",
+          verified: true,
+          note:
+            "UNESCO booklet (text read). The document is a 2010–2011 list publication, not a standalone balafon file, and it names only Mali and Burkina Faso, which is the original 2011 inscription. Your draft gave 2012 and described it as a detailed technical file. Check the booklet's publication year on its cover before citing."
+        },
+        {
+          text:
+            "UNESCO (2024). Cultural practices and expressions linked to Balafon and Kolintang in Mali, Burkina Faso, Côte d'Ivoire and Indonesia. Representative List of the Intangible Cultural Heritage of Humanity (inscribed 2024, 19.COM).",
+          url:
+            "https://ich.unesco.org/en/RL/cultural-practices-and-expressions-linked-to-balafon-and-kolintang-in-mali-burkina-faso-cote-d-ivoire-and-indonesia-02131",
+          kind: "specialist",
+          verified: true,
+          note:
+            "Official UNESCO page (full text read). It confirms the 2024 inscription (decision 19.COM 7.b.58) and adds Indonesia, so it is a change to the element, not just a repeat of the 2012 one."
+        }
+      ]
+    }
+,]}
 
 ];
