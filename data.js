@@ -4601,5 +4601,318 @@ const countries = [
   ]
 },
 
+{
+  name: "Egypt",
+  genres: [
+
+    // 1. Egyptian Shaabi
+
+    {
+      name: "Shaabi (Egyptian)",
+      type: "modern",
+      classification: "urban_popular",
+      originStatus: "strong",
+
+      description:
+        "Egyptian Shaabi is a modern urban popular-music genre that emerged in Cairo during the late 1960s. The word shaabi means 'of the people' or 'popular'. The genre is associated particularly with working-class communities and everyday urban life. It is characterised by colloquial Egyptian Arabic lyrics, expressive singing, rhythmic percussion and melodic instrumental arrangements. Traditional and modern instruments include the accordion, violin, tabla, keyboards and electronic instruments. Its lyrics frequently address love, relationships, poverty, social inequality and everyday experiences. Shaabi is particularly popular at weddings, street celebrations and other social gatherings. Important musicians associated with its development include Ahmed Adaweya, Hassan El Asmar and Hakim.",
+
+      origin:
+        "Egyptian urban Shaabi originated in Cairo during the late 1960s. It developed within working-class neighbourhoods and the musical communities associated with Muhammad Ali Street, an important centre of professional musicians and popular entertainment. The genre emerged through the combination of Egyptian popular and folk musical traditions with urban performance practices and modern instruments. Ahmed Adaweya became one of its most influential early performers during the 1970s, introducing a distinctive vocal style and lyrics reflecting working-class Egyptian experiences. Shaabi subsequently became an important part of Egyptian popular culture, spreading through wedding performances, recordings, radio and television. It should be distinguished from the much older rural folk traditions that are also sometimes described using the broad Arabic term shaabi.",
+
+      classificationDescription:
+        "Egyptian-developed modern urban popular-music genre originating in late-1960s Cairo, characterised by working-class cultural expression, colloquial Arabic lyrics, rhythmic percussion and traditional as well as modern instrumentation.",
+
+      references: [
+        {
+          text:
+            "Frankford, S. (2024). Cleaning up shaʿbi: Music and class-cultural divides in Cairo. Ethnography, 27(3).",
+
+          url:
+            "https://doi.org/10.1177/14661381241302530",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Peer-reviewed academic research based on 21 months of ethnographic fieldwork with Cairo musicians and producers. Explicitly identifies Egyptian urban shaabi as emerging in late-1960s Cairo and examines its musical identity, working-class associations, performance venues and commercial development."
+        },
+        {
+          text:
+            "Puig, N. (2009). Egypt's Pop-music Clashes and the 'World-crossing' Destinies of Muhammad Ali Street Musicians. In Cairo Cosmopolitan: Politics, Culture, and Urban Space in the New Globalized Middle East, pp. 513–536. American University in Cairo Press.",
+
+          url:
+            "https://doi.org/10.5743/cairo/9789774162893.003.0020",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic research examining the popular-class musical culture of Cairo, Muhammad Ali Street musicians, wedding music, professional musical communities and the social context of Egyptian shaabi."
+        }
+      ]
+    },
+
+    // 2. Mahraganat
+
+    {
+      name: "Mahraganat",
+      type: "modern",
+      classification: "electronic_urban_popular",
+      originStatus: "strong",
+
+      description:
+        "Mahraganat, also known as electro-shaabi, is a modern Egyptian electronic popular-music genre that emerged during the late 2000s. The name mahraganat means 'festivals'. It combines Egyptian shaabi influences with electronic dance music, techno, hip-hop and rap. Its characteristics include fast electronic beats, synthesizers, computer-generated percussion, Auto-Tuned vocals, rhythmic chanting and colloquial Egyptian Arabic lyrics. Its lyrics frequently discuss everyday life, relationships, social frustrations, poverty and the experiences of marginalised urban communities. Important early musicians and performers associated with the genre include DJ Figo, Sadat, Alaa Fifty and Amr Haha.",
+
+      origin:
+        "Mahraganat originated in the working-class and economically marginalised neighbourhoods of Cairo and Alexandria, Egypt, during the late 2000s. It developed through the use of inexpensive computers, electronic music software and digital recording technology, allowing young musicians and independent producers to create and distribute music outside established recording industries. Its musical foundations combine Egyptian shaabi and folk influences with electronic dance music, hip-hop and international popular-music styles. Early performers circulated their recordings through online platforms, local celebrations and street parties. The genre subsequently gained popularity throughout Egypt and internationally. Mahraganat became particularly important as a musical expression of marginalised urban youth and their social experiences.",
+
+      classificationDescription:
+        "Egyptian-developed modern electronic urban popular-music genre originating in the working-class neighbourhoods of Cairo and Alexandria during the late 2000s, characterised by electronic dance beats, Auto-Tuned vocals, rap influences and colloquial Egyptian Arabic lyrics.",
+
+      references: [
+        {
+          text:
+            "Soliman, M. (2025). Mahraganat Music: Protest on the Margin. In The Oxford Handbook of Protest Music. Oxford University Press.",
+
+          url:
+            "https://doi.org/10.1093/oxfordhb/9780190653866.013.0004",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic Oxford Handbook chapter explicitly identifies Mahraganat as originating in impoverished neighbourhoods of Cairo, Egypt. Examines its relationship with shaabi, electronic music, marginalised communities, social protest and the Egyptian music industry."
+        },
+        {
+          text:
+            "Benchouia, T. A. (2015). Festivals: The Culture and Politics of Mahraganat Music in Egypt. Master's thesis, University of Texas at Austin.",
+
+          url:
+            "https://doi.org/10.15781/t2f02v",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "University research examining the emergence of Mahraganat in the peripheral neighbourhoods of Cairo and Alexandria. Discusses its musical influences, electronic production, performance culture and relationship with Egyptian youth and society."
+        }
+      ]
+    },
+
+    // 3. Egyptian Baladi
+
+    {
+      name: "Baladi",
+      type: "traditional",
+      classification: "traditional_dance",
+      originStatus: "strong",
+
+      description:
+        "Baladi is an Egyptian local musical and dance tradition associated with the country's urban and rural cultural life. The Arabic word baladi means 'local', 'native' or 'of the country'. Egyptian baladi dance is characterised by improvised movements, expressive hip and torso movements, rhythmic interpretation and close interaction with Arabic music. Its musical accompaniment can include the accordion, oud, nay, qanun, tabla, riqq and other percussion instruments. Baladi performances are associated with weddings, family celebrations and social gatherings. During the twentieth century, migration from rural areas to Egyptian cities and developments in Cairo's entertainment industry influenced the modern forms of baladi music and dance.",
+
+      origin:
+        "Baladi is rooted in Egyptian local musical, dance and cultural practices. Its development is particularly associated with Cairo, where rural migration, urban entertainment and changing performance traditions contributed to the development of modern baladi dance and music. During the nineteenth and early twentieth centuries, different groups of Egyptian performers, including ghawazi and awalim, participated in public and private musical entertainment. During the twentieth century, Cairo's music halls, nightclubs and wedding celebrations influenced the development of contemporary baladi performance. The musical accompaniment gradually incorporated instruments such as the accordion alongside traditional Arabic instruments. Baladi should not be assigned a single precise invention date because it represents a broad and evolving Egyptian cultural tradition rather than one fixed musical composition or historically defined genre.",
+
+      classificationDescription:
+        "Egyptian traditional local musical and dance heritage, particularly associated with Cairo and wider Egyptian social life, characterised by improvised dance movements, Arabic musical accompaniment and evolving traditional and urban performance practices.",
+
+      references: [
+        {
+          text:
+            "Roushdy, N. (2013). Femininity and Dance in Egypt: Embodiment and Meaning in al-Raqs al-Baladi. Cairo Papers in Social Science, 32(3). American University in Cairo Press.",
+
+          url:
+            "https://www.academia.edu/6296247/Femininity_and_Dance_in_Egypt_Embodiment_and_Meaning_in_al_Raqs_al_Baladi",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic monograph published by the American University in Cairo Press. Provides detailed research on the history and development of Egyptian baladi dance, its performance characteristics, musical accompaniment, social functions and transformation during the nineteenth and twentieth centuries."
+        },
+        {
+          text:
+            "Johnstone, J. M., & Tassie, G. J. (2009). Egyptian Baladi Dance: A Contested Tradition. In Managing Egypt's Cultural Heritage: Proceedings of the First Egyptian Cultural Heritage Organisation Conference, pp. 105–122. Golden House and ECHO Publications.",
+
+          url:
+            "https://www.academia.edu/2143892/Johnstone_J_and_Tassie_G_J_2009_Egyptian_baladi_dance_a_contested_tradition",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Research chapter discussing Egyptian baladi dance, its historical development, cultural influences, traditional performance practices and transformations into modern Oriental dance."
+        }
+      ]
+    },
+ // 4. Saidi Music
+
+    {
+      name: "Saidi music",
+      type: "traditional",
+      classification: "traditional_folk_music",
+      originStatus: "strong",
+
+      description:
+        "Saidi music is a traditional regional musical style associated with Upper Egypt, particularly the Nile Valley communities of Asyut, Sohag, Qena, Luxor and Aswan. It is characterised by energetic rhythms, melodic improvisation, expressive singing and the use of traditional Egyptian instruments. Important instruments include the mizmar, rababa, arghul, tabla baladi and darabuka. Saidi music is closely connected with traditional dances, weddings, celebrations and the tahtib stick-fighting tradition. Its rhythmic patterns and instrumental arrangements provide accompaniment for communal performances and traditional dance. The music reflects the cultural identity and regional heritage of the people of Upper Egypt.",
+
+      origin:
+        "Saidi music developed within the cultural communities of Upper Egypt, a region historically known in Arabic as al-Sa'id. The term Saidi refers to the people and cultural traditions of this southern Egyptian region. Its musical traditions developed through generations of local performance practices associated with rural communities, celebrations, weddings and social gatherings. The mizmar and tabla baladi became particularly important in traditional outdoor performances and the accompaniment of tahtib, a traditional stick-fighting practice. Other instruments, including the rababa and arghul, contribute to the region's distinctive musical sound. Saidi music has maintained a strong regional identity and continues to be performed by traditional musicians throughout Upper Egypt.",
+
+      classificationDescription:
+        "Egyptian traditional regional folk music originating in Upper Egypt, characterised by mizmar and rababa melodies, percussion, improvisation and musical accompaniment for traditional dances and community celebrations.",
+
+      references: [
+        {
+          text:
+            "Madrigal Limón, A. L. (2010). Mizmar, darbuka y rababah. Instrumentos tradicionales del folclore egipcio en la región de Sa'id. Antropología. Revista Interdisciplinaria del INAH, 90, 104–107.",
+
+          url:
+            "https://revistas.inah.gob.mx/index.php/antropologia/article/view/2773",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic article published by Mexico's National Institute of Anthropology and History (INAH). Specifically examines traditional Upper Egyptian folk music, Saidi regional identity and the mizmar, darbuka and rababa."
+        },
+        {
+          text:
+            "Smithsonian Folkways Recordings. (1979). Music of Upper Egypt. Folkways Records, FW 8512.",
+
+          url:
+            "https://folkways.si.edu/music-of-upper-egypt/islamica-world/album/smithsonian",
+
+          kind: "institutional",
+          verified: true,
+
+          note:
+            "Documented musical recordings featuring Upper Egyptian performers and traditional instruments, including mizmar sa'idi, rababa, arghul and tabla baladi. Provides direct audio evidence of the region's musical practices."
+        },
+        {
+          text:
+            "Smithsonian Folkways Recordings. (1988). The Music of Upper and Lower Egypt. Mickey Hart Collection, HRT15004.",
+
+          url:
+            "https://folkways.si.edu/the-music-of-upper-and-lower-egypt/world/music/album/smithsonian",
+
+          kind: "institutional",
+          verified: true,
+
+          note:
+            "Collection of Egyptian musical performances recorded during the 1978 Grateful Dead tour of Egypt. Documents Upper Egyptian musical ensembles, including Sa'ed Oena-style performances and their traditional instrumentation."
+        }
+      ]
+    },
+
+    // 5. Egyptian Zar Music
+
+    {
+      name: "Egyptian zar music",
+      type: "traditional",
+      classification: "ritual_music",
+      originStatus: "shared",
+
+      description:
+        "Egyptian zar music is a traditional ceremonial musical practice associated with zar spirit-possession and healing rituals. It forms part of a wider tradition found across Ethiopia, Egypt and the Red Sea region. Egyptian zar performances involve specialised songs, rhythmic percussion, repetitive musical patterns and dancing intended to accompany ritual ceremonies. Instruments used in Egyptian zar ensembles include the tanbura, a lyre-like string instrument, drums, frame drums and rattles. The music is performed by specialised musicians and singers who lead ceremonial songs associated with particular spirits. Zar ceremonies have historically provided participating communities, particularly women, with opportunities for collective expression, social support and spiritual reconciliation.",
+
+      origin:
+        "Zar has historical origins in the wider Ethiopian and Red Sea cultural region and spread into Egypt through historical migration and population movements, particularly during the eighteenth and nineteenth centuries. The movement of enslaved people from Abyssinia, the historical name for the Ethiopian region, contributed to its introduction into Egyptian society. After becoming established in Egypt, zar underwent significant cultural adaptation. Egyptian practices incorporated elements of local religious traditions, including popular Islamic Sufi practices and devotion to Muslim and Christian saints. Zar became established particularly in Cairo, where specialised ritual communities, musicians and ceremonial leaders maintained the tradition. Egyptian zar developed distinctive musical repertoires and performance practices, including songs dedicated to individual spirits, ritual drumming, dancing and trance. Because its historical development involved movement between Ethiopia, Egypt and the wider Red Sea region, it should be classified as shared cultural heritage rather than an exclusively Egyptian invention.",
+
+      classificationDescription:
+        "Traditional Egyptian ceremonial and ritual music belonging to the wider Ethiopian and Red Sea zar tradition, characterised by spirit-associated songs, specialised percussion, dancing and ceremonial performances.",
+
+      references: [
+        {
+          text:
+            "El Hadidi, H. (2016). Zar: Spirit Possession, Music, and Healing Rituals in Egypt. American University in Cairo Press.",
+
+          url:
+            "https://doi.org/10.5743/cairo/9789774166976.001.0001",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Major academic ethnographic study based on two years of fieldwork in Egypt and the collection and analysis of more than 300 zar songs. Examines the historical movement of zar from Ethiopia into Egypt, its ritual development, specialised musicians, songs, instruments and ceremonial practices."
+        },
+        {
+          text:
+            "El Hadidi, H. (2016). From Abyssinia to Cairo: The Zar Ritual Complex. In Zar: Spirit Possession, Music, and Healing Rituals in Egypt, pp. 35–58. American University in Cairo Press.",
+
+          url:
+            "https://doi.org/10.5743/cairo/9789774166976.003.0002",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Specific academic chapter tracing zar's historical origins and migration from Abyssinia into Egypt during the eighteenth and nineteenth centuries. Examines its development as a transnational ritual tradition and the musical practices associated with Egyptian zar."
+        },
+        {
+          text:
+            "El Hadidi, H. (2016). Saints and Spirits: Transformation of Traditions. In Zar: Spirit Possession, Music, and Healing Rituals in Egypt, pp. 127–152. American University in Cairo Press.",
+
+          url:
+            "https://doi.org/10.5743/cairo/9789774166976.003.0006",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Examines Egyptian zar songs, ritual musicians, spirit traditions and the transformation of local ceremonial practices through interactions with Islamic and Christian religious traditions."
+        }
+      ]
+    },
+
+    // 6. Nubian Music (Egypt)
+
+    {
+      name: "Nubian music (Egypt)",
+      type: "traditional",
+      classification: "traditional_vocal_music",
+      originStatus: "shared",
+
+      description:
+        "Nubian music is a traditional musical heritage belonging to the Nubian people of southern Egypt and northern Sudan. Egyptian Nubian musical traditions are characterised by expressive singing, rhythmic percussion, group performances and lyrics in Nubian languages. Music is closely connected with community celebrations, weddings, social gatherings, cultural memory and the preservation of Nubian identity. Traditional instruments and performance practices vary between Nubian communities and include hand percussion, frame drums, clapping and stringed instruments. Modern Nubian musicians have also incorporated guitars, keyboards and other contemporary instruments into traditional musical arrangements. Nubian songs frequently explore themes of homeland, displacement, family, love, identity and cultural continuity.",
+
+      origin:
+        "Nubian music developed within the historical Nubian cultural region along the Nile Valley, extending across present-day southern Egypt and northern Sudan. Nubian musical traditions existed long before the establishment of modern national borders and were transmitted orally across generations. The musical heritage includes different traditions associated with Nubian communities such as the Fadija and Kenuz. During the twentieth century, major dam construction projects in southern Egypt, particularly the construction of the Aswan High Dam and the resulting displacement of Nubian communities in the 1960s, profoundly influenced Nubian musical expression. Music became an important means of preserving memories of ancestral villages, cultural identity and connections with the homeland. Egyptian Nubian musicians continue to maintain traditional songs while adapting their music to modern performance and recording practices. Because Nubian musical traditions are shared across southern Egypt and northern Sudan, they cannot accurately be classified as exclusively Egyptian in origin.",
+
+      classificationDescription:
+        "Traditional Nubian vocal and instrumental musical heritage shared between southern Egypt and northern Sudan, characterised by Nubian-language singing, communal performance, rhythmic accompaniment and the preservation of cultural memory and identity.",
+
+      references: [
+        {
+          text:
+            "Kaddal, F. (2021). On Displacement and Music: Embodiments of Contemporary Nubian Music in the Nubian Resettlements. Master's thesis, American University in Cairo.",
+
+          url:
+            "https://fount.aucegypt.edu/etds/1591/",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "University master's thesis based on research into Nubian music and the experiences of displaced Nubian communities in Egypt. Examines musical practices, weddings, concerts, recordings, displacement, collective memory and the relationship between music and Nubian cultural identity."
+        },
+        {
+          text:
+            "Kaddal, F. (2021). Lamenting Old Nubia Through Music: Between Past and Present, Egypt and the Diaspora. Égypte/Monde arabe, 23, 173–185.",
+
+          url:
+            "https://doi.org/10.4000/ema.14794",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic journal article examining Nubian music as a means of remembering ancestral communities and expressing the historical experience of displacement. Discusses the relationship between Nubian music, southern Egypt, Sudan and the diaspora."
+        }
+      ]
+    },
+
+  ]
+},
 
 ];
