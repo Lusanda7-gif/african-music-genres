@@ -4009,6 +4009,249 @@ const countries = [
     },
 
   ]
-}
+},
+
+{
+  name: "Côte d’Ivoire",
+  genres: [
+
+    // 1. Zouglou
+
+    {
+      name: "Zouglou",
+      type: "modern",
+      classification: "urban_popular",
+      originStatus: "strong",
+
+      description:
+        "Zouglou is a modern Ivorian urban popular-music genre that emerged in the early 1990s. It is characterised by rhythmic percussion, expressive singing, collective choruses and lyrics addressing everyday struggles, unemployment, poverty, social inequality and political issues. Its musical foundations include traditional Ivorian rhythms, particularly Alloukou and Kpangor. Zouglou is also recognised for its socially conscious lyrics, humour and use of Ivorian French, popular Abidjan expressions and Nouchi.",
+
+      origin:
+        "Zouglou originated among university students in Yopougon, Abidjan, Côte d’Ivoire, during the early 1990s. It developed as a form of musical and dance expression through which students communicated their difficult living conditions, including inadequate accommodation, financial difficulties and dissatisfaction with university life. Initially associated with student gatherings and dance performances, it gradually developed into a popular musical movement with socially critical lyrics. The genre subsequently spread beyond university communities and became one of Côte d’Ivoire's most recognisable modern musical identities. Important musicians and groups associated with its development and popularity include Les Parents du Campus, Les Salopards, Magic System and Yodé & Siro.",
+
+      classificationDescription:
+        "Ivorian-developed modern urban popular-music genre originating in Abidjan's university communities, characterised by percussion-driven rhythms, collective singing, social commentary and influences from traditional Ivorian music.",
+
+      references: [
+        {
+          text:
+            "Schumann, A. (2012). A Generation of Orphans: The Socio-Economic Crisis in Côte d'Ivoire as Seen Through Popular Music. Africa: Journal of the International African Institute, 82(4), 535–555.",
+
+          url:
+            "https://doi.org/10.1017/S0001972012000496",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Peer-reviewed academic research documenting Zouglou's emergence in the early 1990s among students at the University of Abidjan in Yopougon. Examines the social and economic circumstances that influenced its development."
+        },
+        {
+          text:
+            "Konaté, Y. (2002). Génération Zouglou. Cahiers d'études africaines, 42(168), 777–796.",
+
+          url:
+            "https://doi.org/10.4000/etudesafricaines.166",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic article examining Zouglou as a musical creation of Ivorian students during the university, social and political crisis of the early 1990s. Discusses its lyrics, youth identity and development into a national popular-music movement."
+        },
+        {
+          text:
+            "Gala Bi Tizié, E., Bini, K. R., & Gala Tizie Lou Fewezan, A. R. (2019). Créativité musicale et culture citoyenne chez les jeunes en Côte d’Ivoire. Animation, territoires et pratiques socioculturelles, No. 16, 21–38.",
+
+          url:
+            "https://edition.uqam.ca/atps/article/download/449/126/",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic research discussing the development of Ivorian urban musical creativity, including Zouglou's student origins and its relationship with social conditions and youth culture."
+        }
+      ]
+    },
+
+    // 2. Ziglibithy
+
+    {
+      name: "Ziglibithy",
+      type: "modern",
+      classification: "urban_popular",
+      originStatus: "strong",
+
+      description:
+        "Ziglibithy is a modern Ivorian popular-music style developed from traditional Bété musical practices of western Côte d’Ivoire, particularly the Daloa region. It is characterised by interlocking polyrhythmic percussion, traditional dance rhythms, expressive vocals, electric guitars and brass instruments. The style combines traditional Bété musical elements with modern popular-music instrumentation. Ernesto Djédjé is particularly associated with its development and popularisation during the 1970s. Ziglibithy became an important expression of Ivorian musical identity and helped establish a distinctive modern sound rooted in regional cultural traditions.",
+
+      origin:
+        "Ziglibithy originated in Côte d’Ivoire through the modernisation of traditional Bété musical and dance practices from the western region, particularly around Daloa. Its traditional foundations include the Digbha rhythm, the lyrical traditions of Tohourou-Doblhé and the movements of Glhè. During the 1970s, Ivorian musician Ernesto Djédjé adapted these traditional elements by introducing modern instruments and influences, particularly electric guitars, brass instruments and funk. He transformed the traditional Bété rhythmic foundation into a modern popular-music style. His recordings and performances, particularly from 1977 onwards, helped establish Ziglibithy as one of the important early modern popular-music genres of Côte d’Ivoire.",
+
+      classificationDescription:
+        "Ivorian-developed modern popular-music genre originating from Bété musical traditions in western Côte d’Ivoire, characterised by traditional polyrhythms combined with electric guitars, brass instruments and modern dance arrangements.",
+
+      references: [
+        {
+          text:
+            "Gueye, Y. E. (2021). Création d'une statue monumentale d'Ernesto Djédjé et développement culturel. In Art, Culture & Développement en Côte d’Ivoire. Centre de Recherche sur les Arts et la Culture, INSAAC.",
+
+          url:
+            "https://www.revue-zaouli.com/wp-content/uploads/2023/11/Speciale-ZAOULI-21-a-fin.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Research contribution published in the proceedings of scientific meetings organised by INSAAC in 2021. Identifies Ziglibithy as a musical and dance tradition from the Bété region and discusses Ernesto Djédjé's cultural significance."
+        },
+        {
+          text:
+            "Culture.ci. (n.d.). Rythmes des terroirs. Patrimoine de Côte d’Ivoire.",
+
+          url:
+            "https://culture.ci/patrimoine/rythmes-traditionnels/",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Specialist Ivorian cultural resource identifying Ziglibithy with the Bété communities of the Daloa region. Documents its traditional rhythmic foundations, Ernesto Djédjé's modernisation during the 1970s and its development into popular music."
+        }
+      ]
+    },
+
+    // 3. Mapouka
+
+    {
+      name: "Mapouka",
+      type: "traditional",
+      classification: "traditional_dance",
+      originStatus: "strong",
+
+      description:
+        "Mapouka is a traditional Ivorian dance and musical tradition originating among the coastal lagoon communities of southern Côte d’Ivoire, particularly the Aïzi people of Nigui-Saff. It is characterised by rhythmic hip movements, coordinated body movements and percussion-based musical accompaniment. Traditionally performed during community celebrations and social occasions, it forms part of the cultural identity of the coastal communities. Its traditional musical accompaniment includes drums and other percussion instruments. Mapouka was subsequently modernised and popularised in urban Côte d’Ivoire during the 1990s, developing into several contemporary dance variations.",
+
+      origin:
+        "Mapouka originated in Nigui-Saff, a village associated with the Aïzi community in the Jacqueville area of southern Côte d’Ivoire. Research by Esther Blath Azagni and Jean-Jacques Essoh identifies the traditional dance as having emerged during the twentieth century. It developed from the traditional Avikam dance Awoussi, which Avi Tendji Emmanuel adapted to the cultural practices of the Aïzi community in 1988. The original dance was connected to community life, social celebrations and local cultural identity. Pitté Albert and the Nigui-Saff K-Dance group subsequently contributed to its popularisation. During the 1990s, Mapouka developed into more urban and commercially popular forms, while retaining its historical association with the coastal communities of Côte d’Ivoire.",
+
+      classificationDescription:
+        "Ivorian traditional coastal dance and musical tradition originating among the Aïzi communities, characterised by percussion, rhythmic hip movements and community performance. Its modern urban adaptations developed from this traditional foundation.",
+
+      references: [
+        {
+          text:
+            "Azagni, E. B., & Essoh, J.-J. (2025). Le Mapouka en Côte d’Ivoire : origines d’une danse traditionnelle et stratégies de pérennisation (XXe siècle). Zaouli, No. 11, Vol. 3, 3–24.",
+
+          url:
+            "https://www.revue-zaouli.com/wp-content/uploads/2025/09/1-Esther-Blath-AZAGNI-Jean-Jacques-ESSOH_Zaouli-n%C2%B011-Vol.-3-Septembre-2025.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Historical research by two Ivorian university researchers examining Mapouka's geographical and cultural origins, its development in Nigui-Saff, its relationship with the Avikam Awoussi dance and its traditional performance characteristics. The study uses oral interviews, archival materials and published research."
+        },
+        {
+          text:
+            "Culture.ci. (n.d.). Rythmes des terroirs. Patrimoine de Côte d’Ivoire.",
+
+          url:
+            "https://culture.ci/patrimoine/rythmes-traditionnels/",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Documents Mapouka as a traditional ceremonial dance of the southern coastal communities, including the Ahizi, Alladian, Avikam and Dida, and explains its development into an urban dance during the 1990s."
+        }
+      ]
+    },
+
+    // 4. Gbé-gbé
+
+    {
+      name: "Gbé-gbé",
+      type: "traditional",
+      classification: "traditional_dance",
+      originStatus: "strong",
+
+      description:
+        "Gbé-gbé is a traditional Ivorian dance and musical practice particularly associated with the Bété communities of western and central-western Côte d’Ivoire. It is performed during public celebrations, communal festivities and mourning ceremonies. The tradition combines coordinated dance movements with rhythmic musical accompaniment and forms part of the cultural and social life of the communities that practise it. Gbé-gbé has also influenced modern Ivorian popular music, with musicians adapting its traditional rhythmic and dance elements for contemporary performances.",
+
+      origin:
+        "Gbé-gbé is traditionally associated with the Bété communities of western and central-western Côte d’Ivoire, particularly around Gagnoa. It has historically been performed during celebrations and mourning ceremonies and forms part of the traditional dance heritage of the region. The municipal cultural account of Guibéroua also records a possible historical connection with Gouro communities around Sinfra, suggesting that the dance may have been adopted from the Gouro during the early twentieth century. This account indicates that Gbé-gbé developed through cultural exchange between communities within Côte d’Ivoire. Musicians such as Séry Simplice and Amédée Pierre helped introduce Gbé-gbé to wider audiences.",
+
+      classificationDescription:
+        "Traditional Ivorian regional dance and musical practice associated particularly with the Bété communities of western Côte d’Ivoire, with a documented possible historical connection to Gouro cultural traditions.",
+
+      references: [
+        {
+          text:
+            "Mairie de Guibéroua. (n.d.). Les danses du pays bété. Culture et tourisme.",
+
+          url:
+            "https://www.mairieguiberoua.ci/detail-culture-et-tourisme/90/les-danses-du-pays-bete",
+
+          kind: "institutional",
+          verified: true,
+
+          note:
+            "Municipal cultural resource documenting Gbé-gbé as a traditional dance associated with Bété communities, its geographical association with Gagnoa, its performance during celebrations and mourning ceremonies, and the possible historical connection with Gouro communities around Sinfra."
+        },
+        {
+          text:
+            "Culture.ci. (n.d.). Rythmes des terroirs. Patrimoine de Côte d’Ivoire.",
+
+          url:
+            "https://culture.ci/patrimoine/rythmes-traditionnels/",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Provides additional regional cultural context for traditional musical and dance practices in western Côte d’Ivoire and explains the relationship between traditional rhythms and modern Ivorian popular music."
+        }
+      ]
+    },
+
+    // 5. Alloukou
+
+    {
+      name: "Alloukou",
+      type: "modern",
+      classification: "urban_popular",
+      originStatus: "strong",
+
+      description:
+        "Alloukou is an Ivorian musical style developed from the traditional rhythmic practices of the Dida and Godié communities of southern Côte d’Ivoire. Its traditional foundations are associated with communal celebrations and funeral gatherings. During the late 1980s, Alloukou developed into a modern musical current, adapting traditional rhythmic practices to contemporary popular-music performance. It is particularly important because its musical foundations contributed to the development of Zouglou during the 1990s.",
+
+      origin:
+        "Alloukou is associated with the traditional musical practices of the Dida and Godié communities in southern Côte d’Ivoire, particularly around Divo, Lakota and Fresco. Its traditional form is associated with communal celebrations and funeral gatherings, serving important social and cultural functions. According to the cultural documentation of Culture.ci, the rhythm developed into a modern musical current during the late 1980s. Its influence became particularly significant during the emergence of Zouglou in the early 1990s, when traditional Alloukou rhythmic elements contributed to the foundations of the new urban genre. Alloukou therefore represents an example of a locally rooted Ivorian musical tradition developing into modern popular music.",
+
+      classificationDescription:
+        "Ivorian-developed modern popular-music style based on traditional Dida and Godié rhythms, with historical connections to communal celebrations, funeral performances and the development of Zouglou.",
+
+      references: [
+        {
+          text:
+            "Culture.ci. (n.d.). Rythmes des terroirs. Patrimoine de Côte d’Ivoire.",
+
+          url:
+            "https://culture.ci/patrimoine/rythmes-traditionnels/",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Identifies Alloukou with the Dida and Godié communities, locates its traditional cultural associations around Divo, Lakota and Fresco, and documents its development into a modern musical current during the late 1980s and its influence on Zouglou."
+        }
+      ]
+    },
+
+  ]
+},
+
 
 ];
