@@ -4915,4 +4915,176 @@ const countries = [
   ]
 },
 
+{
+  name: "Equatorial Guinea",
+  genres: [
+
+    // 1. Balélé
+
+    {
+      name: "Balélé",
+      type: "traditional",
+      classification: "traditional_dance_music",
+      originStatus: "strong",
+
+      description:
+        "Balélé is a traditional dance and musical practice widely associated with the cultural heritage of Equatorial Guinea. It is particularly recognised as a popular traditional dance performed by women during ceremonies, celebrations and community festivities. Performances are accompanied by groups of musicians, traditionally consisting of approximately three or four men. Equatorial Guinean traditional musical accompaniment commonly incorporates percussion instruments and other locally made instruments. Balélé is an important expression of the country's traditional performing arts and communal cultural identity.",
+
+      origin:
+        "Balélé is documented as one of the most widely practised traditional dances in Equatorial Guinea. Its cultural development is associated with the country's traditional communities and their ceremonial and festive practices. According to Nicole Carole Ngono Tamba's 2013 research at Université Senghor, Balélé is performed by women during ceremonies and celebrations, accompanied by groups of musicians. The research identifies it as one of the country's most representative traditional dances. However, the available documentation does not establish a precise historical birthplace, founding community or date of invention. It is therefore classified as strongly associated with Equatorial Guinea rather than assigned an unsupported exclusive place of invention.",
+
+      classificationDescription:
+        "Traditional Equatoguinean dance and musical performance practice, widely associated with ceremonies, celebrations and women's communal performances.",
+
+      references: [
+        {
+          text:
+            "Ngono Tamba, N. C. (2013). Danses et musiques traditionnelles entre les valeurs du passé et les défis du futur : le cas de la Guinée Équatoriale. Master's thesis, Université Senghor, Département Culture, 23 April 2013.",
+
+          url:
+            "https://memoires.usenghor-francophonie.org/memoires/cul/1113/NicoleTamba.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "University master's thesis examining traditional music and dance in Equatorial Guinea. Specifically identifies Balélé as one of the country's most widespread traditional dances, describing its female performers, ceremonial and festive functions and accompanying musicians. The thesis provides country-specific evidence, although it does not establish a precise birthplace."
+        },
+        {
+          text:
+            "Aranzadi, I. de. (2009). Instrumentos musicales de las etnias de Guinea Ecuatorial. APADENA, Madrid.",
+
+          url:
+            "https://www.researchgate.net/publication/25104187",
+
+          kind: "scholarly",
+          verified: false,
+
+          note:
+            "Relevant ethnomusicological book on the traditional instruments and musical heritage of Equatorial Guinea. Useful supplementary research for the country's traditional musical context. The specific book record and its direct discussion of Balélé should be checked before using it as direct evidence for the dance."
+        }
+      ]
+    },
+
+    // 2. Fang Mvet Epic Music
+
+    {
+      name: "Fang mvet epic music",
+      type: "traditional",
+      classification: "traditional_epic_music",
+      originStatus: "shared",
+
+      description:
+        "Fang mvet epic music is a traditional oral and musical storytelling practice belonging to the Fang people of Central Africa, including communities in Equatorial Guinea, Cameroon and Gabon. It combines epic storytelling, poetry, singing and instrumental performance. Its central instrument, also called the mvet, is a traditional stringed chordophone constructed from a wooden or plant stem with attached strings and calabash resonators. Performances are led by specialised storytellers known as mbom mvet, who narrate long epic stories concerning the mythical Ekang people, ancestral history, heroic struggles, morality and the origins of the Fang community. The audience participates through singing, clapping and rhythmic accompaniment. Mvet performances preserve historical memories, cultural values and traditional knowledge.",
+
+      origin:
+        "Fang mvet epic music developed within the wider Fang cultural region of Central Africa, extending across present-day Equatorial Guinea, Cameroon and Gabon. Its historical development predates modern national boundaries and is closely connected with Fang oral literature, ancestral traditions and communal storytelling practices. The mvet refers both to the musical instrument and to the epic storytelling tradition performed with it. In Equatorial Guinea, Fang communities have maintained the tradition through specialised storytellers known as mbom mvet, who preserve and transmit epic narratives through musical performances. The stories frequently describe the mythical Ekang people, heroic conflicts, genealogy, morality and the historical identity of Fang communities. Because the tradition is shared across several countries, it cannot be claimed as an exclusively Equatoguinean invention.",
+
+      classificationDescription:
+        "Traditional Fang epic storytelling and instrumental music shared across Equatorial Guinea, Cameroon and Gabon, characterised by specialised oral performers, epic poetry, singing and accompaniment on the mvet string instrument.",
+
+      references: [
+        {
+          text:
+            "Alexandre, P. (2009). Introduction to a Fang oral art genre: Gabon and Cameroon mvet. Bulletin of the School of Oriental and African Studies, Cambridge University Press.",
+
+          url:
+            "https://doi.org/10.1017/S0041977X09000042",
+
+          kind: "scholarly",
+          verified: false,
+
+          note:
+            "Academic research examining the mvet as both a traditional musical instrument and an accompanying oral epic genre. Provides detailed information about the instrument's construction and the Fang storytelling tradition. Its geographical focus is Gabon and Cameroon, so it should be supplemented with an Equatorial Guinea-specific reference."
+        },
+        {
+          text:
+            "Ngono Tamba, N. C. (2013). Danses et musiques traditionnelles entre les valeurs du passé et les défis du futur : le cas de la Guinée Équatoriale. Master's thesis, Université Senghor, Département Culture.",
+
+          url:
+            "https://memoires.usenghor-francophonie.org/memoires/cul/1113/NicoleTamba.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Country-specific university research identifying mvet as both an instrument and an epic musical tradition of the Fang people in Equatorial Guinea. Describes the mbom mvet storyteller, the instrument's construction, accompanying percussion and the cultural and historical significance of the epic performances."
+        },
+        {
+          text:
+            "Aranzadi, I. de. (2025). Instrumentos musicales en Guinea Ecuatorial, Gabón y Camerún. Revista PH, No. 116, 222–237. Instituto Andaluz del Patrimonio Histórico.",
+
+          url:
+            "https://doi.org/10.33349/2025.116.5929",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Recent ethnomusicological research explicitly examining shared musical heritage among Fang communities in Equatorial Guinea, Cameroon and Gabon. Documents shared musical instruments, dances, ritual practices and the mbom mvet as a performer of epic narratives."
+        }
+      ]
+    },
+
+{
+  name: "Ivanga",
+  type: "traditional",
+  classification: "traditional_dance_music",
+  originStatus: "strong",
+
+  description:
+    "Ivanga is a traditional dance and musical performance practice associated with the Ndowe people of Equatorial Guinea. It forms part of the country's traditional performing arts and is documented among the cultural expressions of the Ndowe community. Its performances involve coordinated traditional dancing, distinctive costumes and communal participation. Photographic documentation shows performers wearing traditional white clothing and decorative ornaments. Ivanga is an important example of the musical and dance heritage maintained by Ndowe communities.",
+
+  origin:
+    "Ivanga is documented as a traditional musical and dance practice belonging to the Ndowe people of Equatorial Guinea. Nicole Carole Ngono Tamba's 2013 university research specifically identifies Ivanga as a Ndowe tradition in her inventory of traditional music and dances of Equatorial Guinea. Further documentation appears in Isabela de Aranzadi's 2009 ethnomusicological publication, which includes an audio recording titled Ivanga (Ndowe) in its accompanying collection of traditional Equatoguinean music. These sources establish its association with the Ndowe cultural community in Equatorial Guinea. However, they do not establish a precise historical birthplace or date of invention. It is therefore included as a strongly documented Equatoguinean cultural tradition without claiming an unsupported exclusive geographical origin.",
+
+  classificationDescription:
+    "Traditional Ndowe dance and musical performance practice documented in Equatorial Guinea, characterised by communal participation, traditional costumes and cultural expression.",
+
+  references: [
+    {
+      text:
+        "Ngono Tamba, N. C. (2013). Danses et musiques traditionnelles entre les valeurs du passé et les défis du futur : le cas de la Guinée Équatoriale. Master's thesis, Université Senghor, 23 April 2013.",
+
+      url:
+        "https://hdl.handle.net/20.500.12177/3954",
+
+      kind: "scholarly",
+      verified: true,
+
+      note:
+        "University research specifically lists Ivanga (Ndowe) in Annex 11, an inventory of traditional music and dances of Equatorial Guinea. Also includes photographic documentation identifying Ivanga among the country's traditional performing arts."
+    },
+    {
+      text:
+        "Aranzadi, I. de. (2009). Instrumentos musicales de las etnias de Guinea Ecuatorial. APADENA, Madrid.",
+
+      url:
+        "https://www.afrisson.com/instrumentos-musicales-de-las-10280/",
+
+      kind: "scholarly",
+      verified: true,
+
+      note:
+        "Ethnomusicological publication documenting the musical instruments and traditional musical heritage of Equatorial Guinea's ethnic communities. Its accompanying CD, Música tradicional de Guinea Ecuatorial, includes a recording titled Ivanga (Ndowe), approximately 2 minutes and 10 seconds long."
+    },
+    {
+      text:
+        "Música tradicional de Guinea Ecuatorial, Vol. I. (2009). APADENA, Madrid. Audio collection accompanying Instrumentos musicales de las etnias de Guinea Ecuatorial.",
+
+      url:
+        "https://mail.herrimusika.org/en/jm-beltran-arginena/musica-tradicional-de-guinea-ecuatorial-vol-i/er-23291/",
+
+      kind: "audio_archive",
+      verified: true,
+
+      note:
+        "Sound-library catalogue documenting the original Equatoguinean traditional music collection. Specifically identifies track 10 as Ivanga (Ndowe), with a recorded duration of 2 minutes and 10 seconds."
+    }
+  ]
+},
+
+  ]
+},
+
 ];
