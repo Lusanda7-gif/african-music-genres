@@ -4253,5 +4253,226 @@ const countries = [
   ]
 },
 
+{
+  name: "Democratic Republic of the Congo",
+  genres: [
+
+    // 1. Congolese Rumba
+
+    {
+      name: "Congolese rumba",
+      type: "modern",
+      classification: "urban_popular",
+      originStatus: "shared",
+
+      description:
+        "Congolese rumba is a modern Central African popular-music genre that developed through the interaction of traditional Congolese musical practices and Afro-Cuban music. It is characterised by melodic electric guitars, bass guitar, percussion, rhythmic guitar patterns, expressive vocals and dance-oriented arrangements. Its lyrics frequently explore love, relationships, everyday life and social experiences. The music commonly features call-and-response singing and an extended instrumental section known as the sebene, during which interlocking guitar melodies encourage dancing. It became particularly influential in Kinshasa and Brazzaville from the late 1940s onwards.",
+
+      origin:
+        "Congolese rumba developed in the urban musical environments of Kinshasa, in the Democratic Republic of the Congo, and Brazzaville, in the Republic of the Congo, during the late 1930s and 1940s. Its development was influenced by the circulation of Cuban son, rumba and other Latin American recordings in Central Africa. These influences interacted with existing Central African musical traditions, particularly the Kongo dance known as nkumba and the local maringa musical tradition. Congolese musicians adapted foreign instruments and musical arrangements to local rhythms, languages and performance practices. The development of rumba therefore involved musical exchanges across the Atlantic and between the two Congos. Important musicians associated with its early development include Antoine Wendo Kolosoy, Joseph Kabasele, Franco Luambo Makiadi and Tabu Ley Rochereau.",
+
+      classificationDescription:
+        "Modern Central African urban popular-music genre shared by the Democratic Republic of the Congo and the Republic of the Congo, combining local musical traditions with Afro-Cuban influences.",
+
+      references: [
+        {
+          text:
+            "UNESCO. (2021). Congolese rumba. Representative List of the Intangible Cultural Heritage of Humanity, Nomination No. 01711.",
+
+          url:
+            "https://ich.unesco.org/en/RL/congolese-rumba-01711",
+
+          kind: "institutional",
+          verified: true,
+
+          note:
+            "Official UNESCO heritage documentation jointly submitted by the Democratic Republic of the Congo and the Republic of the Congo. Confirms the shared geographical and cultural identity of Congolese rumba, its association with nkumba, its performance characteristics and its social importance."
+        },
+        {
+          text:
+            "wa Mukuna, K. (1992). The Genesis of Urban Music in Zaïre. African Music: Journal of the International Library of African Music, 7(2), 72–84.",
+
+          url:
+            "https://doi.org/10.21504/amj.v7i2.1945",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Peer-reviewed ethnomusicological research examining the development of urban music in the former Zaïre. Discusses the interaction of maringa, traditional Congolese musical practices, Cuban rumba, recording industries and modern instruments."
+        },
+        {
+          text:
+            "UNESCO. (2022). From Nkumba to Rumba: The Rich Intangible Cultural Heritage of the Congos. 25 March 2022.",
+
+          url:
+            "https://www.unesco.org/en/articles/nkumba-rumba-rich-intangible-cultural-heritage-congos",
+
+          kind: "institutional",
+          verified: true,
+
+          note:
+            "UNESCO cultural article explaining the historical relationship between Central African musical traditions, the transatlantic slave trade, Cuba and the development of modern Congolese rumba."
+        }
+      ]
+    },
+
+    // 2. Soukous
+
+    {
+      name: "Soukous",
+      type: "modern",
+      classification: "urban_popular",
+      originStatus: "strong",
+
+      description:
+        "Soukous is a modern Congolese urban popular-music style that developed during the 1960s from earlier forms of Congolese rumba. It is characterised by prominent electric guitars, melodic lead-guitar improvisations, rhythmic guitar accompaniment, bass guitar, percussion and energetic dance rhythms. Its arrangements often feature interlocking guitar melodies and increasingly fast instrumental passages. The style combines traditional Central African rhythmic influences with modern popular-music instrumentation. Important musicians associated with its development include Franco Luambo Makiadi, Tabu Ley Rochereau, Dr Nico Kasanda and musicians from Zaïko Langa Langa.",
+
+      origin:
+        "Soukous developed in the Democratic Republic of the Congo, particularly in Kinshasa, during the 1960s. Ethnomusicologist Kazadi wa Mukuna identifies soukous as a 1966 variant in the historical development of Zaïrean urban rumba. The style emerged through the adaptation of existing Congolese rumba arrangements, traditional dance rhythms and increasingly energetic instrumental improvisations. Guitarists played an important role in shaping its distinctive sound, using lead and rhythm guitars to develop interlocking melodic and rhythmic patterns. Soukous subsequently became internationally recognised as Congolese dance music and influenced popular music across several African countries. Its name is generally associated with the French verb secouer, meaning to shake.",
+
+      classificationDescription:
+        "Congolese-developed modern urban popular-music style originating as an evolutionary form of Kinshasa's rumba during the 1960s, characterised by electric guitars, energetic rhythms and dance-oriented instrumental arrangements.",
+
+      references: [
+        {
+          text:
+            "wa Mukuna, K. (1992). The Genesis of Urban Music in Zaïre. African Music: Journal of the International Library of African Music, 7(2), 72–84.",
+
+          url:
+            "https://doi.org/10.21504/amj.v7i2.1945",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Primary academic reference for the historical development of soukous. Specifically identifies soukous as a 1966 variant in the evolution of Zaïrean rumba and discusses the musical characteristics and traditional influences of Congolese urban music."
+        },
+        {
+          text:
+            "wa Mukuna, K. (2013). A Brief History of Popular Music in DRC. Music In Africa.",
+
+          url:
+            "https://musicinafrica.net/magazine/brief-history-popular-music-drc/",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Ethnomusicological overview discussing Congolese rumba, the development of soukous, the influence of traditional Luba dance movements and the evolution of Congolese urban popular music."
+        },
+        {
+          text:
+            "wa Mukuna, K. (1994). The Changing Role of the Guitar in the Urban Music of Zaire. The World of Music, 36(2), 62–72.",
+
+          url:
+            "https://www.jstor.org/stable/41699180",
+
+          kind: "scholarly",
+          verified: false,
+
+          note:
+            "Potential supplementary academic reference concerning the development of guitar techniques and instrumentation in Congolese urban music. The specific publication record and full text should be checked before using it as direct evidence for soukous."
+        }
+      ]
+    },
+
+    // 3. Ndombolo
+
+    {
+      name: "Ndombolo",
+      type: "modern",
+      classification: "urban_popular",
+      originStatus: "strong",
+
+      description:
+        "Ndombolo is a modern Congolese popular-music and dance style that emerged during the 1990s. It developed from the musical traditions of Congolese rumba and soukous and is characterised by energetic rhythms, prominent electric guitars, strong bass lines, percussion and fast-paced dance arrangements. Its musical performances frequently feature extended instrumental sections, repetitive guitar patterns and vocal animations by atalaku, who encourage audience participation and dancing. Ndombolo is particularly recognised for its distinctive hip-centred dance movements and energetic choreography. Important musicians associated with its development and popularisation include Koffi Olomidé, Werrason, JB Mpiana and Awilo Longomba.",
+
+      origin:
+        "Ndombolo emerged in the Democratic Republic of the Congo, particularly in Kinshasa, during the mid-1990s. It developed from earlier Congolese popular-music styles, especially soukous and Congolese rumba. The term became associated with a new dance style characterised by energetic movements of the hips and coordinated body movements. Congolese musicians incorporated these dance movements into their musical performances, creating a highly energetic form of popular entertainment. Artists such as Koffi Olomidé, Werrason and JB Mpiana helped popularise the style during the 1990s. Ndombolo subsequently spread throughout Africa and into Congolese diaspora communities, becoming one of the most recognisable modern dance styles associated with Congolese popular music.",
+
+      classificationDescription:
+        "Congolese-developed modern urban popular-music and dance style originating in Kinshasa during the 1990s, characterised by energetic rhythms, electric-guitar arrangements, strong bass lines and distinctive hip-centred choreography.",
+
+      references: [
+        {
+          text:
+            "Pype, K. (2017). Dancing to the Rhythm of Léopoldville: Nostalgia, Urban Critique and Generational Difference in Kinshasa's TV Music Shows. Journal of African Cultural Studies, 29(2), 158–176.",
+
+          url:
+            "https://doi.org/10.1080/13696815.2016.1189816",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Peer-reviewed academic research examining dance and musical culture in Kinshasa. Specifically identifies ndombolo as a dance innovation dating from the mid-1990s and discusses its distinctive movements and relationship with Congolese popular music."
+        },
+        {
+          text:
+            "Pype, K. (2006). Dancing for God or for the Devil: Pentecostal Discourse on Popular Dance in Kinshasa. Journal of Religion in Africa, 36(3–4), 296–318.",
+
+          url:
+            "https://doi.org/10.1163/157006606778941968",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic research examining popular dance in Kinshasa, including the cultural and religious debates surrounding ndombolo and its development as a modern Congolese dance practice."
+        }
+      ]
+    },
+
+    // 4. Mutuashi
+
+    {
+      name: "Mutuashi",
+      type: "modern",
+      classification: "traditional_fusion",
+      originStatus: "strong",
+
+      description:
+        "Mutuashi is a modern Congolese musical and dance style developed from the traditional musical practices of the Luba-Lulua communities of the Kasai region. It is characterised by traditional rhythmic patterns, expressive singing in Tshiluba, energetic dance movements and the incorporation of modern instruments such as electric guitars, keyboards and percussion. Its modern form combines traditional Luba-Lulua musical elements with contemporary Congolese popular-music arrangements. Singer Tshala Muana became particularly associated with its popularisation during the 1980s and earned recognition as the Queen of Mutuashi.",
+
+      origin:
+        "Mutuashi is rooted in the traditional musical and dance practices of the Luba-Lulua communities of the Kasai region in the Democratic Republic of the Congo. These practices historically formed part of communal celebrations, ceremonies and everyday cultural expression. During the 1960s and 1970s, Congolese musicians began incorporating traditional Kasai melodies and rhythms into modern popular music. Dr Nico Kasanda is associated with some early musical adaptations of these traditions. During the early 1980s, Tshala Muana helped establish and popularise the modern Mutuashi musical style by combining traditional Lulua musical influences with modern instrumentation and arrangements. Her recordings, particularly Tchebele and later Koumba, helped bring Mutuashi to wider audiences in the DRC and internationally.",
+
+      classificationDescription:
+        "Congolese modern traditional-fusion music developed from the traditional Luba-Lulua musical and dance heritage of the Kasai region, characterised by Tshiluba vocals, traditional rhythmic foundations and modern popular-music instrumentation.",
+
+      references: [
+        {
+          text:
+            "Kalulambi, P. (n.d.). Carrière de l'artiste musicienne Elisabeth Muidikayi Tshala Muana. Bibliothèque Virtuelle de la RDC, Congovirtuel.",
+
+          url:
+            "https://www.congovirtuel.com/page_rapport_travaux/page_article_kalulambi.php",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Detailed Congolese cultural research discussing the traditional Luba-Lulua roots of Mutuashi, its connection with Kasai, the musical contributions of Dr Nico Kasanda and Tshala Muana's role in popularising the modern style. The webpage does not provide a complete publication date, so it should not be represented as a fully bibliographically verified academic journal article."
+        },
+        {
+          text:
+            "McGuinness, S. E. (2011). Grupo Lokito: A Practice-Based Investigation into Contemporary Links Between Congolese and Cuban Popular Music. PhD thesis, School of Oriental and African Studies, University of London.",
+
+          url:
+            "https://eprints.soas.ac.uk/14703/1/Mcguinness_3420.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "University doctoral research providing broader context for Congolese popular music, traditional musical influences, modern instrumentation and the development of Congolese musical styles."
+        }
+      ]
+    },
+
+  ]
+},
+
 
 ];
