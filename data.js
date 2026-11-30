@@ -4474,5 +4474,132 @@ const countries = [
   ]
 },
 
+{
+  name: "Djibouti",
+  genres: [
+
+    // 1. Djiboutian Somali Song
+
+    {
+      name: "Djiboutian Somali song",
+      type: "traditional",
+      classification: "traditional_vocal_music",
+      originStatus: "shared",
+
+      description:
+        "Djiboutian Somali song forms part of the wider Somali oral musical and poetic tradition shared across Djibouti, Somalia, Somaliland and neighbouring regions of the Horn of Africa. It is characterised by expressive vocal performance, poetic lyrics, rhythmic repetition and the use of songs to communicate emotions, historical memories, social values and everyday experiences. Traditional performances include songs associated with weddings, work, community gatherings, praise, storytelling and social occasions. Vocal expression is particularly important, with hand clapping, foot stamping and dancing sometimes accompanying performances. Somali poetry and song are closely connected, with performers using metaphor, alliteration and poetic language to communicate cultural and historical knowledge.",
+
+      origin:
+        "Somali song and oral poetry developed within the wider Somali cultural region of the Horn of Africa, which includes present-day Djibouti, Somalia, Somaliland and parts of Ethiopia and Kenya. These traditions existed long before the establishment of modern national borders and were transmitted orally between generations. In Djibouti, Somali-speaking communities have maintained these musical and poetic practices as part of their cultural heritage. Traditional songs have historically served different social purposes, including work, celebrations, weddings, storytelling and the transmission of historical knowledge. Somali oral poetry is particularly important because it has traditionally functioned as a means of communicating social values, political opinions, historical events and personal experiences. Because these traditions are shared across national boundaries, Somali song cannot be identified as an exclusively Djiboutian musical invention.",
+
+      classificationDescription:
+        "Traditional Somali vocal and oral-poetic musical heritage practised in Djibouti and shared across the wider Somali cultural region, characterised by expressive singing, poetic language, oral transmission and community performance.",
+
+      references: [
+        {
+          text:
+            "U.S. Air Force Culture and Language Center. (2013). Expeditionary Culture Field Guide: Djibouti. July 2013. United States Air Force.",
+
+          url:
+            "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-gpo68286/pdf/GOVPUB-D301-PURL-gpo68286.pdf",
+
+          kind: "institutional",
+          verified: true,
+
+          note:
+            "Official cultural field guide documenting traditional Somali and Afar songs in Djibouti. Discusses vocal music, folkloric songs, wedding songs, war chants, poetry and the importance of oral traditions in transmitting cultural knowledge."
+        },
+        {
+          text:
+            "Andrzejewski, B. W. (1988). Developments in the Study of Somali Poetry, 1981–1986. Northeast African Studies, 10(2–3).",
+
+          url:
+            "https://arcadia.sba.uniroma3.it/bitstream/2307/2991/1/Developments%20in%20the%20study%20of%20Somali%20Poetry_%201981-1986.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic research by a University of London scholar examining Somali oral poetry, its historical development, performance, transmission and social functions. Provides wider regional context for the Somali poetic tradition shared by Djibouti and neighbouring Somali communities."
+        },
+        {
+          text:
+            "UNESCO. (2020). Djibouti prepares its first inventory of Intangible Cultural Heritage. 16 July 2020.",
+
+          url:
+            "https://www.unesco.org/en/articles/djibouti-prepares-its-first-inventory-intangible-cultural-heritage",
+
+          kind: "institutional",
+          verified: true,
+
+          note:
+            "UNESCO documents the development of Djibouti's national intangible cultural heritage inventory and the participation of Somali, Afar and Arab communities in documenting and safeguarding their cultural traditions."
+        }
+      ]
+    },
+
+    // 2. Afar Traditional Music
+
+    {
+      name: "Afar traditional music",
+      type: "traditional",
+      classification: "traditional_vocal_music",
+      originStatus: "shared",
+
+      description:
+        "Afar traditional music is part of the wider oral and musical heritage of the Afar people, who live in Djibouti, Ethiopia and Eritrea. It is characterised by poetic singing, expressive vocal performances, rhythmic chanting and musical traditions connected to pastoral life, ceremonies, celebrations and social communication. Afar musical expression includes different types of songs and poetic performances, including praise songs, wedding songs, evening songs, religious chants and warrior songs. Some performances combine singing and dancing, while others focus primarily on poetry and vocal expression. Traditional performances may use rhythmic hand clapping and instruments such as tambourines. The Kassow is an important Afar poetic performance tradition used to express criticism, resistance, historical experiences and communal concerns.",
+
+      origin:
+        "Afar traditional music developed within the wider Afar cultural region of the Horn of Africa, encompassing communities in present-day Djibouti, Ethiopia and Eritrea. Its roots are closely connected to the oral traditions and pastoral way of life of the Afar people. Music and poetry have historically served important purposes in communicating historical memories, expressing social concerns, praising individuals, celebrating marriages and transmitting cultural knowledge between generations. Afar oral traditions include several distinct poetic and musical forms, such as Malabo, a nuptial song associated with Tadjourah, Karambo'ggad, a song performed while seated with a tambourine, and Kassow, a form of evening poetic performance. The Kassow has also served as a means of communicating political criticism, resistance and communal concerns. Academic research conducted in both Djibouti and Ethiopia documents the continuity of these traditions across national borders. Consequently, Afar traditional music should be recognised as shared Afar cultural heritage rather than a musical tradition originating exclusively in Djibouti.",
+
+      classificationDescription:
+        "Traditional Afar vocal, poetic and dance heritage practised in Djibouti, Ethiopia and Eritrea, characterised by oral poetry, expressive singing, ceremonial performances and musical traditions connected to pastoral and communal life.",
+
+      references: [
+        {
+          text:
+            "Muauz, G. A., & Saleh, M. H. (2017). On the Poetics and Politics of the Afar Kassow. Eastern African Literary and Cultural Studies, 3(1), 19–39.",
+
+          url:
+            "https://doi.org/10.1080/23277408.2017.1323169",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Peer-reviewed academic research examining Afar oral poetry and the Kassow performance tradition. Based on research conducted in the Afar regions of Ethiopia and Djibouti, including interviews, oral narratives and recordings of performances. Documents the different types of Afar poetic expression and their cultural and social functions."
+        },
+        {
+          text:
+            "U.S. Air Force Culture and Language Center. (2013). Expeditionary Culture Field Guide: Djibouti. July 2013. United States Air Force.",
+
+          url:
+            "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-gpo68286/pdf/GOVPUB-D301-PURL-gpo68286.pdf",
+
+          kind: "institutional",
+          verified: true,
+
+          note:
+            "Official cultural field guide documenting Afar folkloric songs, traditional dances, vocal performances, wedding songs, war chants and the role of music in Djiboutian cultural life."
+        },
+        {
+          text:
+            "UNESCO. (2020). Djibouti prepares its first inventory of Intangible Cultural Heritage. 16 July 2020.",
+
+          url:
+            "https://www.unesco.org/en/articles/djibouti-prepares-its-first-inventory-intangible-cultural-heritage",
+
+          kind: "institutional",
+          verified: true,
+
+          note:
+            "Documents Djibouti's national intangible cultural heritage inventory initiative, including the involvement of Afar communities and the safeguarding of their traditional cultural practices."
+        }
+      ]
+    },
+
+  ]
+},
+
 
 ];
