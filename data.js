@@ -5087,4 +5087,251 @@ const countries = [
   ]
 },
 
+{
+  name: "Eritrea",
+  genres: [
+
+    // 1. Tigrinya Guayla
+
+    {
+      name: "Tigrinya guayla",
+      type: "traditional",
+      classification: "traditional_dance_music",
+      originStatus: "strong",
+
+      description:
+        "Tigrinya guayla is a traditional Eritrean musical and dance style associated with the Tigrinya people. It is characterised by expressive singing, call-and-response vocals, cyclical rhythms and energetic group dancing. Its distinctive rhythmic structure is commonly based on a five-beat cycle. Traditional instruments include the kebero drum, krar lyre and wata string instrument. Performances commonly take place at weddings, celebrations, cultural gatherings and community events. Guayla is an important expression of Tigrinya cultural identity and Eritrean national heritage.",
+
+      origin:
+        "Tigrinya guayla developed within the traditional musical and cultural practices of Eritrea's Tigrinya-speaking communities. Its origins are associated with local customs, traditional music-making and communal dance practices. The tradition developed as an important part of social gatherings and celebrations, particularly weddings and community festivities. Its distinctive musical identity includes cyclical five-beat rhythms, call-and-response singing and group dancing. Traditional instruments such as the kebero, krar and wata contribute to its characteristic sound. Although guayla is also performed in northern Ethiopia and among Eritrean diaspora communities, academic research identifies it as indigenous to Eritrea's Tigrinya community. Its wider geographical presence therefore does not make its origin exclusively shared.",
+
+      classificationDescription:
+        "Eritrean-developed traditional Tigrinya musical and dance tradition characterised by five-beat rhythmic cycles, expressive vocals, call-and-response singing and communal dancing.",
+
+      references: [
+        {
+          text:
+            "Story, D. G. B. (2025). Guayla Nation: Unyielding Tigrinya Music, Dance and Identity in Eritrea. Doctoral dissertation, University of California, Los Angeles.",
+
+          url:
+            "https://escholarship.org/uc/item/2207257c",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "University doctoral dissertation examining the historical development, musical characteristics, dance practices and cultural significance of guayla. Explicitly identifies guayla as indigenous to Eritrea's Tigrinya community and documents its five-beat rhythm, call-and-response singing and role in Eritrean identity."
+        },
+        {
+          text:
+            "Abraham, T. (2016). Traditional music in Eritrea. Music In Africa, 21 July 2016.",
+
+          url:
+            "https://musicinafrica.net/magazine/traditional-music-eritrea/",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Country-specific overview of Eritrean traditional music, including Tigrinya guayla, its dance movements, traditional instruments and cultural functions."
+        },
+        {
+          text:
+            "Eritrea Ministry of Information. (2018). Musical Instruments: The Tangible Aspects of Intangible Heritage. 19 September 2018.",
+
+          url:
+            "https://shabait.com/2018/09/19/musical-instruments-the-tangible-aspects-of-intangible-heritage/",
+
+          kind: "institutional",
+          verified: true,
+
+          note:
+            "Government cultural publication discussing Eritrean traditional musical instruments, including the kebero, embilta, meleket, krar-related instruments and other traditional sound-producing instruments."
+        }
+      ]
+    },
+
+    // 2. Tigre Traditional Music
+
+    {
+      name: "Tigre traditional music",
+      type: "traditional",
+      classification: "traditional_vocal_music",
+      originStatus: "shared",
+
+      description:
+        "Tigre traditional music is the musical heritage of the Tigre-speaking communities of Eritrea and neighbouring eastern Sudan. It includes traditional songs, praise performances, storytelling and communal dances. Performances commonly feature expressive solo singing followed by group responses, accompanied by traditional percussion and instruments. The Tigre participate in the golia or sisiit circular dance, which involves coordinated shoulder movements and communal dancing. Another important performance tradition is asomia, a praise song-dance in which women beat drums while men dance and exchange praises. The traditional music reflects Tigre cultural identity, pastoral life, community relationships and oral history. Idris Wed Amir is an important traditional Tigre songwriter whose songs circulated across Eritrea and eastern Sudan.",
+
+      origin:
+        "Tigre traditional music developed within the cultural communities of the Tigre people, particularly in the northern and western regions of Eritrea and neighbouring eastern Sudan. These communities have longstanding cultural, linguistic and historical connections across the present-day international border. Their musical traditions include oral songs, praise performances, storytelling and communal dances. The golia or sisiit dance is shared with other Eritrean communities, particularly the Bilen, while asomia praise performances are also found among Bilen and Hedareb communities. The Tigre musical heritage therefore represents a distinctive ethnic tradition within Eritrea that also forms part of a wider cross-border cultural region. It should not be described as exclusively originating within modern Eritrea.",
+
+      classificationDescription:
+        "Traditional Tigre vocal, instrumental and dance heritage shared between Eritrea and eastern Sudan, characterised by oral singing, communal dances, praise performances and traditional percussion.",
+
+      references: [
+        {
+          text:
+            "Abraham, T. (2016). Traditional music in Eritrea. Music In Africa, 21 July 2016.",
+
+          url:
+            "https://musicinafrica.net/magazine/traditional-music-eritrea/",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Documents Tigre traditional dances, including golia or sisiit, asomia praise-song performances and the instruments and musical practices associated with Eritrean ethnic communities. Also identifies Tigre songwriter Idris Wed Amir and the circulation of his songs in eastern Sudan."
+        },
+        {
+          text:
+            "Matzke, C. (2003). Engendering Theatre in Eritrea: The Roles and Representations of Women in the Performing Arts. Doctoral dissertation, University of Leeds.",
+
+          url:
+            "https://etheses.whiterose.ac.uk/id/eprint/796/1/uk_bl_ethos_396566.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "University doctoral research documenting traditional performing arts among Tigrinya, Tigre and Bilen-speaking communities. Examines songs, dances, oral traditions and the cultural significance of traditional performances."
+        },
+        {
+          text:
+            "U.S. Human Rights Council Commission of Inquiry on Eritrea. (2015). A/HRC/29/CRP.1, Chapter IV: Current Context to Human Rights Violations in Eritrea.",
+
+          url:
+            "https://www.ohchr.org/Documents/HRBodies/HRCouncil/CoIEritrea/A_HRC_29_CRP-1_Chapter_IV.pdf",
+
+          kind: "institutional",
+          verified: true,
+
+          note:
+            "Provides geographical and ethnolinguistic context for Eritrea's Tigre-speaking communities and their cultural connections with neighbouring Sudan. Used for regional context rather than as direct evidence of musical origins."
+        }
+      ]
+    },
+
+    // 3. Bilen Traditional Music
+
+    {
+      name: "Bilen traditional music",
+      type: "traditional",
+      classification: "traditional_vocal_dance_music",
+      originStatus: "strong",
+
+      description:
+        "Bilen traditional music is the musical and dance heritage of the Bilen people, particularly concentrated in central Eritrea around Keren and surrounding communities. It includes traditional songs, praise performances, communal dancing and oral storytelling. Important performance traditions include golia, also known as sisiit, and asomia praise-song dances. Golia is characterised by circular group dancing, coordinated shoulder movements, solo singing and group responses. Performers are accompanied by the kalambura, the traditional Bilen drum. Asomia involves two groups facing one another, with women beating drums while men dance and exchange praises. These traditions play important roles in weddings, celebrations, social gatherings and the preservation of Bilen cultural identity.",
+
+      origin:
+        "Bilen traditional music developed within the cultural communities of the Bilen people in central Eritrea, particularly around Keren and neighbouring areas. The Bilen community maintains distinctive musical and dance traditions transmitted through oral performance and communal participation. One particularly important tradition is golia, also known as sisiit. Academic research by Christine Matzke identifies golia as originating among the Bilen before becoming widely practised among the Tigre community. The performance combines solo singing, call-and-response vocals, circular dancing and percussion provided by the kebero or local drum. Bilen communities also participate in asomia praise-song performances. These traditions are closely associated with the social and cultural life of Eritrea's Bilen community. Although some performances have spread to neighbouring communities, their documented Bilen association provides strong evidence of their importance within Eritrean musical heritage.",
+
+      classificationDescription:
+        "Traditional Bilen musical and dance heritage associated with central Eritrea, particularly the Keren region, characterised by golia and asomia performances, communal singing, call-and-response vocals and traditional percussion.",
+
+      references: [
+        {
+          text:
+            "Matzke, C. (2003). Engendering Theatre in Eritrea: The Roles and Representations of Women in the Performing Arts. Doctoral dissertation, University of Leeds.",
+
+          url:
+            "https://etheses.whiterose.ac.uk/id/eprint/796/1/uk_bl_ethos_396566.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Important university research documenting Bilen traditional performing arts. Specifically states that golia originated among the Bilen and subsequently became widely practised by the Tigre. Describes the circular dance, solo singing, call-and-response performance and kebero accompaniment."
+        },
+        {
+          text:
+            "Abraham, T. (2016). Traditional music in Eritrea. Music In Africa, 21 July 2016.",
+
+          url:
+            "https://musicinafrica.net/magazine/traditional-music-eritrea/",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Describes Bilen golia or sisiit dance, asomia praise-song performances, the kalambura drum and the musical differences between Bilen, Tigre and Tigrinya dance traditions."
+        },
+        {
+          text:
+            "Eritrean Embassy in the United States. (2020). Our Culture: Bilen.",
+
+          url:
+            "https://us.embassyeritrea.org/our-culture/",
+
+          kind: "institutional",
+          verified: true,
+
+          note:
+            "Provides country-specific cultural and geographical information about the Bilen community, identifying its concentration in central Eritrea around Keren and neighbouring areas."
+        }
+      ]
+    },
+
+    // 4. Saho Traditional Music
+
+    {
+      name: "Saho traditional music",
+      type: "traditional",
+      classification: "traditional_vocal_dance_music",
+      originStatus: "shared",
+
+      description:
+        "Saho traditional music is the musical heritage of the Saho people, whose communities live mainly in Eritrea and Ethiopia. It includes traditional songs, communal dances, oral poetry and performances associated with social gatherings, celebrations and cultural ceremonies. One documented Saho dance is keke, which is accompanied by rhythmic drumming and communal participation. The kebero is an important traditional drum used to establish the rhythm of songs and dances. Saho music forms part of the wider musical heritage of the Horn of Africa, while maintaining distinctive linguistic, cultural and performance characteristics associated with Saho communities. Its oral traditions contribute to the preservation of community history, social values and cultural identity.",
+
+      origin:
+        "Saho traditional music developed within the cultural communities of the Saho people in the Horn of Africa, particularly in present-day Eritrea and Ethiopia. Saho communities have maintained traditional songs, dances, oral poetry and musical practices through generations of communal performance. The geographical distribution of the Saho people across national borders means that their traditional musical heritage predates the modern political boundaries separating Eritrea and Ethiopia. Documented performance traditions include the keke dance, which uses rhythmic accompaniment from the traditional drum known as kebero. Historical ethnographic research also documents Saho songs, poems, customs and cultural practices across Eritrea and Ethiopia. Consequently, Saho traditional music should be included as shared regional heritage rather than described as originating exclusively in Eritrea.",
+
+      classificationDescription:
+        "Traditional Saho vocal, poetic and dance heritage shared between Eritrea and Ethiopia, characterised by oral performance, communal dancing and traditional percussion, particularly the kebero drum.",
+
+      references: [
+        {
+          text:
+            "Abraham, T. (2016). Traditional music in Eritrea. Music In Africa, 21 July 2016.",
+
+          url:
+            "https://musicinafrica.net/magazine/traditional-music-eritrea/",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Documents Saho traditional music and dance in Eritrea, including the keke dance, its rhythmic accompaniment and the use of the kebero drum."
+        },
+        {
+          text:
+            "Vergari, M. (2021). Il contributo di Carlo Conti Rossini alla conoscenza dei Saho di Eritrea ed Etiopia. Rassegna di Studi Etiopici, Third Series, 5.",
+
+          url:
+            "https://www.sahoarchive.org/wp-content/uploads/2021/02/Moreno-Vergari_Conti-Rossini-e-Saho.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic historical and ethnographic study examining Saho communities in Eritrea and Ethiopia. Discusses historical scholarship, customs, songs, poems and regional cultural traditions. Supports the cross-border cultural context of Saho heritage."
+        },
+        {
+          text:
+            "U.S. Human Rights Council Commission of Inquiry on Eritrea. (2015). A/HRC/29/CRP.1, Chapter IV: Current Context to Human Rights Violations in Eritrea.",
+
+          url:
+            "https://www.ohchr.org/Documents/HRBodies/HRCouncil/CoIEritrea/A_HRC_29_CRP-1_Chapter_IV.pdf",
+
+          kind: "institutional",
+          verified: true,
+
+          note:
+            "Provides geographical and ethnolinguistic information about Eritrea's Saho population. Used to support the community's country-specific context, rather than as direct musical evidence."
+        }
+      ]
+    },
+
+  ]
+},
+
 ];
