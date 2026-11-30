@@ -5334,4 +5334,731 @@ const countries = [
   ]
 },
 
+{
+  name: "Eswatini",
+  genres: [
+
+    // 1. Sibhaca
+
+    {
+      name: "Sibhaca",
+      type: "traditional",
+      classification: "traditional_dance_music",
+      originStatus: "shared",
+
+      description:
+        "Sibhaca is a vigorous traditional dance and musical performance practised in Eswatini. It is performed mainly by groups of men who dance barefoot, wearing colourful traditional quilts and decorative mohair leg coverings. The dance involves coordinated foot stamping, energetic leg movements, rhythmic chanting and group singing. Performances feature drumming, hand clapping, whistles and call-and-response vocals. The dance is performed at cultural celebrations, community gatherings and traditional ceremonies. Although it is strongly associated with Swazi cultural identity, its development reflects historical musical and dance exchanges with neighbouring Southern African communities.",
+
+      origin:
+        "Sibhaca is an established traditional dance in Eswatini, but its exclusive historical origin within the country cannot be confirmed. Research published by Music In Africa identifies sibhaca as a dance style introduced through cultural exchange with neighbouring Southern African communities. During the twentieth century, Swazi men travelled to South Africa for mining employment and encountered different musical and dance traditions. These influences were subsequently incorporated into Swazi cultural life. Duke University's Musical Instrument Collections also documents the adoption of external influences into sibhaca and its integration into Swazi traditions. It is therefore classified as shared regional heritage rather than an exclusively Eswatini-originated genre.",
+
+      classificationDescription:
+        "Traditional Southern African dance and musical performance practised in Eswatini, characterised by coordinated foot stamping, group singing, chanting and rhythmic percussion.",
+
+      references: [
+        {
+          text:
+            "Music In Africa. (2016). Traditional music in Swaziland. Music In Africa.",
+
+          url:
+            "https://musicinafrica.net/magazine/traditional-music-swaziland/",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Country-specific research documenting traditional Swazi music and dance. Discusses the influence of regional cultural exchange and identifies sibhaca as a dance style imported into Swaziland and incorporated into local culture."
+        },
+        {
+          text:
+            "Duke University Musical Instrument Collections. Ankle Bells. Collection DHB 36.",
+
+          url:
+            "https://sites.duke.edu/dumic/instruments/percussion/africa/ankle-bells/",
+
+          kind: "institutional",
+          verified: true,
+
+          note:
+            "Museum documentation of ankle bells originating from Hhohho, Eswatini. Describes their use in sibhaca performances and explains how external musical and dance influences became incorporated into Swazi traditions."
+        },
+        {
+          text:
+            "South African Department of Basic Education. (2022). Music Study Guide: Indigenous Musical Arts Genres of South Africa.",
+
+          url:
+            "https://www.education.gov.za/Portals/0/Documents/Manuals/2022%20Study%20Guides/MUSIC%20.pdf",
+
+          kind: "institutional",
+          verified: true,
+
+          note:
+            "Educational research discussing sibhaca's historical development, its relationship with Zulu influences, its performance in South Africa and Eswatini, and the influence of migrant labour compounds."
+        }
+      ]
+    },
+
+    // 2. Ingadla
+
+    {
+      name: "Ingadla",
+      type: "traditional",
+      classification: "traditional_dance_music",
+      originStatus: "strong",
+
+      description:
+        "Ingadla is a traditional Swazi dance and musical performance associated with young women and maidens. It involves group singing, rhythmic dancing and individual performances in which young women take turns dancing while others sing, clap and ululate. Its songs include newly composed lyrics as well as traditional songs inherited from earlier generations. Ingadla performances historically took place during youth gatherings and social celebrations. The tradition combines music, dance, poetic expression and social interaction, providing young women with opportunities to express creativity and participate in communal cultural activities.",
+
+      origin:
+        "Ingadla is documented as a traditional dance and musical practice of the Swazi people of Eswatini. A 2017 Southern African Intangible Cultural Heritage inventory identifies Ingadla as a traditional dance performed by young maidens in Swazi culture. It explains that participants compose their own songs while also performing songs inherited from previous generations. Academic research by Angela Impey documents Ingadla songs as part of Swazi youth gatherings and describes the associated singing and dancing practices. These sources establish Ingadla as a recognised Swazi cultural tradition. However, they do not identify a precise historical founding date or individual inventor.",
+
+      classificationDescription:
+        "Traditional Swazi women's dance and musical performance associated with maidenhood, characterised by communal singing, individual dancing, inherited songs and traditional poetic expression.",
+
+      references: [
+        {
+          text:
+            "Southern African Intangible Cultural Heritage Inventory. (2017). Ingadla (Traditional Dance for Maidens). SAICH Selected Elements, document reference 0137200017.",
+
+          url:
+            "https://ich.unesco.org/doc/src/37998.pdf",
+
+          kind: "institutional",
+          verified: true,
+
+          note:
+            "UNESCO-hosted cultural heritage inventory identifying Ingadla as a traditional dance of Swazi maidens. Specifically documents the composition of new songs, inherited songs and the associated dancing practices."
+        },
+        {
+          text:
+            "Impey, A. (2008). Culture, Conservation and Community: Case Studies of Music and Development in Southern Africa. SOAS University of London.",
+
+          url:
+            "https://soas-repository.worktribe.com/js/pdfjs/web/viewer.html?file=https%3A%2F%2Fsoas-repository.worktribe.com%2Fpreviewfile%2F350057%2F012%2BImpey%2BCh%2B4-1.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic research documenting Ingadla songs and their performance during Swazi youth gatherings. Discusses traditional singing, dancing, communal participation and the historical social settings of these gatherings."
+        },
+        {
+          text:
+            "Dube, A. (2020). Understanding Exercise Physiology through the Eswatini Traditional and Cultural Dances. Journal of Physical Fitness, Medicine & Treatment in Sports, 8(1), 555727.",
+
+          url:
+            "https://doi.org/10.19080/JPFMTS.2020.08.555727",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Research article documenting Ingadla as an Eswatini traditional dance, including its female performers, movements and social and cultural functions."
+        }
+      ]
+    },
+
+    // 3. Umhlanga Ceremonial Songs
+
+    {
+      name: "Umhlanga ceremonial songs",
+      type: "traditional",
+      classification: "traditional_ceremonial_vocal_music",
+      originStatus: "strong",
+
+      description:
+        "Umhlanga ceremonial songs are traditional Swazi songs performed during the annual Umhlanga, also known as the Reed Dance. The ceremony involves unmarried girls and young women from different communities gathering at the royal residence to participate in reed-cutting activities, ceremonial processions, singing and dancing. Each participating group performs its own songs, accompanied by coordinated dancing, rhythmic movements, clapping and ululation. The songs express communal identity, cultural values, respect for the royal institution and collective participation. Musical performances are an essential part of the ceremony and help preserve Swazi oral traditions and cultural knowledge.",
+
+      origin:
+        "Umhlanga ceremonial songs developed within the traditional royal and communal cultural practices of the Swazi people of Eswatini. They are associated with the Umhlanga Reed Dance, a ceremony that developed from the older Umcwasho custom. Under Umcwasho, unmarried girls were organised into age-based groups and performed communal duties for the Queen Mother. The ceremony subsequently developed into an important annual cultural event involving the gathering of maidens from different chiefdoms, the cutting and presentation of reeds and traditional dancing. During the dancing ceremonies, participating groups perform their own songs. The Eswatini National Trust Commission documents the ceremony and its activities, while historical recordings held by the Smithsonian and other audio archives preserve traditional Swazi girls' dance-songs. These sources establish the songs as part of Eswatini's distinctive royal ceremonial heritage.",
+
+      classificationDescription:
+        "Traditional Swazi ceremonial vocal music associated with the Umhlanga Reed Dance, characterised by group singing, rhythmic dancing, ululation and the transmission of cultural and royal traditions.",
+
+      references: [
+        {
+          text:
+            "Eswatini National Trust Commission. Umhlanga Reed Dance Ceremony.",
+
+          url:
+            "https://entc.org.sz/umhlanga-the-reed-dance/?v=7dabf5c198b0",
+
+          kind: "institutional",
+          verified: true,
+
+          note:
+            "Official national heritage organisation documentation explaining the history, organisation and activities of the Umhlanga ceremony. Specifically records the different groups of maidens singing their own songs during ceremonial dancing and explains the connection with the earlier Umcwasho custom."
+        },
+        {
+          text:
+            "Smithsonian Institution, Center for Folklife and Cultural Heritage. (1968). Swazimuziek: Swazi Vocal Music. Moses and Frances Asch Collection.",
+
+          url:
+            "https://www.si.edu/es/object/swazimuziek-swazi-vocal-music-sound-recording%3Asiris_arc_316653",
+
+          kind: "audio_archive",
+          verified: true,
+
+          note:
+            "Historical Smithsonian audio archive documenting traditional Swazi vocal music. Includes girls' dance-songs associated with the Umhlanga ceremony and traditional choral performances."
+        },
+        {
+          text:
+            "Africa Museum, Royal Museum for Central Africa. Traditional Music Recordings: Swaziland, MR.1969.2.1.",
+
+          url:
+            "https://music.africamuseum.be/english/get_recordings.php?country=30",
+
+          kind: "audio_archive",
+          verified: true,
+
+          note:
+            "Archival recording catalogue containing several Swazi tracks identified as Umhlanga dance songs, including Umhlanga and Umhlanga / Awusekhuze. Provides primary audio documentation of the tradition."
+        },
+        {
+          text:
+            "Kingdom of Eswatini. Umhlanga Reed Dance.",
+
+          url:
+            "https://www.thekingdomofeswatini.com/eswatini-experiences/events/umhlanga-reed-dance/",
+
+          kind: "cultural",
+          verified: true,
+
+          note:
+            "Cultural information documenting the Reed Dance ceremony, the participating maidens, their traditional dancing and the performance of different songs by participating groups."
+        }
+      ]
+    },
+     {
+      name: "Swazi traditional choral music",
+      type: "traditional",
+      classification: "traditional_vocal_music",
+      originStatus: "strong",
+
+      description:
+        "Swazi traditional choral music is a form of communal vocal expression involving group singing, overlapping melodic lines, rhythmic chanting and call-and-response performances. It includes men's songs, women's songs, ceremonial anthems, regimental songs, wedding songs, hunting songs and traditional work songs. Performances may involve unison singing, harmony and alternating vocal responses between a lead singer and a group. Traditional choral music is associated with royal ceremonies, community celebrations, social gatherings, traditional dances and everyday activities. Songs are transmitted orally between generations and communicate cultural values, historical experiences, communal identity and social messages.",
+
+      origin:
+        "Swazi traditional choral music developed within the oral and communal musical practices of the Swazi people in Eswatini. Group singing has historically formed an important part of traditional social, political and ceremonial life. Different forms of communal singing developed around royal ceremonies, regimental activities, weddings, hunting, agriculture, work and traditional dances. The Smithsonian Institution's historical collection Swazimuziek: Swazi Vocal Music documents traditional men's songs, women's songs and mixed-voice choral performances, including royal wedding songs and ceremonial anthems. Academic research on Swazi music also identifies vocal music as particularly important in traditional rituals such as Incwala and Umhlanga. It is therefore included as a broad Swazi musical tradition rather than a single independently invented genre.",
+
+      classificationDescription:
+        "Traditional Swazi communal vocal music associated with Eswatini's social and ceremonial life, characterised by group singing, vocal harmonies, call-and-response, ceremonial songs and orally transmitted musical traditions.",
+
+      references: [
+        {
+          text:
+            "Smithsonian Institution, Center for Folklife and Cultural Heritage. (1968). Swazimuziek: Swazi Vocal Music. Moses and Frances Asch Collection.",
+
+          url:
+            "https://www.si.edu/es/object/swazimuziek-swazi-vocal-music-sound-recording%3Asiris_arc_316653",
+
+          kind: "audio_archive",
+          verified: true,
+
+          note:
+            "Historical archival documentation of Swazi men's songs, women's songs and mixed-voice choral performances. Includes walking songs, regimental songs, royal wedding songs, ceremonial anthems and traditional women's dance-songs."
+        },
+        {
+          text:
+            "De Hen, F. J. (2000). Aspecten van muziek en dans in Swaziland. Koninklijke Academie voor Overzeese Wetenschappen, Memoires van de Klasse voor Morele en Politieke Wetenschappen, Nieuwe Reeks, 52(5).",
+
+          url:
+            "https://www.kaowarsom.be/documents/MEMOIRES_VERHANDELINGEN/Sciences_morales_politique/Hum.Sc.%28NS%29_T.52%2C5_DE%20HEN%20F.%20J._Aspecten%20van%20muziek%20en%20dans%20in%20Swaziland_2000.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Ethnomusicological research examining Swazi musical and dance traditions. Discusses the predominance of vocal music, traditional melodic structures, group singing, call-and-response and the importance of vocal performance in Incwala and Umhlanga ceremonies."
+        },
+        {
+          text:
+            "De Beer, R., & Shitandi, W. (2012). Choral Music in Africa: History, Content, and Performance Practice. In The Cambridge Companion to Choral Music. Cambridge University Press.",
+
+          url:
+            "https://www.cambridge.org/core/books/abs/cambridge-companion-to-choral-music/choral-music-in-africa-history-content-and-performance-practice/6B30E6B31838B0849BE2871C5C22E59B",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic chapter examining the historical development of African group singing and choral performance, including traditional communal vocal practices."
+        }
+      ]
+    },
+
+    // 5. Umgubo (Swazi Regimental Songs)
+
+    {
+      name: "Umgubo (Swazi regimental songs)",
+      type: "traditional",
+      classification: "traditional_regimental_vocal_music",
+      originStatus: "strong",
+
+      description:
+        "Umgubo is a traditional form of Swazi regimental singing associated with the military and ceremonial regiments of the Swazi monarchy. These songs are traditionally performed by groups of men belonging to the king's regiments. They are generally characterised by slow-paced singing, rhythmic chanting, overlapping vocal lines, unison singing and harmonic arrangements. Performances may involve a lead singer supported by a larger group of singers, with chanting and vocal responses creating a layered musical texture. Umgubo songs express loyalty, collective identity, historical experiences and the relationship between the regiments and the monarchy. They are associated with important national ceremonies, particularly the Incwala, and other royal and regimental gatherings.",
+
+      origin:
+        "Umgubo developed within the traditional regimental and royal musical practices of the Swazi people in Eswatini. The songs are closely associated with the military regiments serving the traditional monarchy. These regiments have historically participated in national ceremonies, royal activities and communal duties. Umgubo songs provide a musical expression of regimental identity, loyalty and collective participation. Historical recordings made by Hugh Tracey in 1958 document groups of Swazi men performing these regimental songs. The Smithsonian Folkways archive identifies umgubo as a traditional repertoire sung by the military regiments of local kings. This provides strong evidence of its association with Swazi royal and regimental institutions, although the precise date of its earliest development is not established.",
+
+      classificationDescription:
+        "Traditional Swazi regimental vocal music associated with the monarchy and royal military regiments, characterised by slow-paced group singing, rhythmic chanting, overlapping vocal lines and traditional harmonies.",
+
+      references: [
+        {
+          text:
+            "Smithsonian Folkways Recordings. (1958). Umgubo: Regimental Songs from the Swazi People of Swaziland. International Library of African Music, ILAMTR069. Recorded by Hugh Tracey.",
+
+          url:
+            "https://folkways.si.edu/umgubo-regimental-songs-from-the-swazi-people-of-swaziland/world/music/album/smithsonian",
+
+          kind: "audio_archive",
+          verified: true,
+
+          note:
+            "Primary historical audio collection recorded in 1958. Explicitly identifies umgubo as regimental songs traditionally sung by the military regiments of local Swazi kings. Describes their slow pace, free rhythm, overlapping vocal layers, unison and harmonic singing."
+        },
+        {
+          text:
+            "Smithsonian Institution, Center for Folklife and Cultural Heritage. (1968). Swazimuziek: Swazi Vocal Music. Moses and Frances Asch Collection.",
+
+          url:
+            "https://www.si.edu/es/object/swazimuziek-swazi-vocal-music-sound-recording%3Asiris_arc_316653",
+
+          kind: "audio_archive",
+          verified: true,
+
+          note:
+            "Historical archival collection documenting Swazi regimental walking songs, ceremonial anthems and other traditional vocal performances. Includes Yekushuqa, a regimental walking song, and Myekeleni ahlome, an Umgubo ceremonial anthem."
+        },
+        {
+          text:
+            "Stacey, C. (2025). Water, Drought and Song in the Kingdom of eSwatini. Stellenbosch Institute for Advanced Study (STIAS).",
+
+          url:
+            "https://www.stias.ac.za/projects/water-drought-and-song-in-the-kingdom-of-eswatini/",
+
+          kind: "academic",
+          verified: true,
+
+          note:
+            "Research project examining the cultural and spiritual significance of music in Eswatini. Specifically identifies regimental songs performed during the annual Incwala ceremony and investigates their lyrical and ceremonial functions."
+        }
+      ]
+    },
+
+    // 6. Makhweyane Bow Music
+
+    {
+      name: "Makhweyane bow music",
+      type: "traditional",
+      classification: "traditional_instrumental_music",
+      originStatus: "strong",
+
+      description:
+        "Makhweyane bow music is a traditional instrumental music practice associated with the Swazi people of Eswatini. It is performed using the makhweyane, a large single-string musical bow with a gourd resonator. The performer strikes or plucks the string while using the gourd resonator to amplify and modify the sound. Musical performances combine rhythmic patterns, changing pitches and melodic phrases, often accompanied by vocal expression. The instrument is traditionally played by individual musicians and is associated with storytelling, personal expression, courtship themes, cultural memory and everyday life. Its distinctive construction and musical techniques make it an important part of Eswatini's traditional instrumental heritage.",
+
+      origin:
+        "Makhweyane bow music developed within the traditional instrumental practices of the Swazi people in Eswatini. The makhweyane is a distinctive gourd-resonated musical bow associated with Swazi musical identity. Ethnomusicologist Cara Stacey's 2017 doctoral dissertation at the University of Cape Town examines the instrument's construction, performance techniques, musical repertoire and contemporary cultural significance. The research documents how performers create music using the single-string instrument and how the tradition is transmitted through individual musicians and oral learning. The makhweyane has also become an important symbol of Swazi cultural identity, alongside major national ceremonies such as Incwala and Umhlanga. Although musical bows occur in other African societies, the makhweyane represents a specifically documented Swazi instrumental tradition. The exact historical date of its invention remains uncertain.",
+
+      classificationDescription:
+        "Traditional Swazi instrumental music associated with Eswatini, performed on the makhweyane, a single-string gourd-resonated musical bow used for melodic expression, storytelling and cultural performance.",
+
+      references: [
+        {
+          text:
+            "Stacey, C. L. (2017). The Makhweyane Bow of Swaziland: Music, Poetics and Place. Doctoral thesis, University of Cape Town, College of Music.",
+
+          url:
+            "https://open.uct.ac.za/items/abd041d7-d550-491d-b761-51de9f9ee78b",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "University doctoral dissertation specifically examining the Swazi makhweyane bow, its musical characteristics, construction, performance practices, cultural symbolism and contemporary performers. This is the principal academic reference for the entry."
+        },
+        {
+          text:
+            "Music In Africa. (2016). Traditional music in Swaziland. Music In Africa.",
+
+          url:
+            "https://musicinafrica.net/magazine/traditional-music-swaziland/",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Country-specific overview of Swazi traditional instruments and music. Discusses the makhweyane as a traditional musical bow and its place in the country's instrumental heritage."
+        },
+        {
+          text:
+            "Stacey, C. (2025). Water, Drought and Song in the Kingdom of eSwatini. Stellenbosch Institute for Advanced Study (STIAS).",
+
+          url:
+            "https://www.stias.ac.za/projects/water-drought-and-song-in-the-kingdom-of-eswatini/",
+
+          kind: "academic",
+          verified: true,
+
+          note:
+            "Research project identifying makhweyane bow songs as part of Eswatini's traditional musical forms. Discusses their lyrical associations with courtship, water, rivers, rain and the natural environment."
+        }
+      ]
+    }, ]
+},
+
+{
+  name: "Ethiopia",
+  genres: [
+
+    // 1. Ethio-jazz
+
+    {
+      name: "Ethio-jazz",
+      type: "modern",
+      classification: "urban_jazz_fusion",
+      originStatus: "strong",
+
+      description:
+        "Ethio-jazz is a modern Ethiopian musical genre that combines traditional Ethiopian melodies and pentatonic musical modes with jazz, funk, Latin rhythms and Western instrumentation. Its characteristic sound includes vibraphone, saxophone, trumpet, piano, bass guitar, percussion and traditional Ethiopian instruments. The music frequently features repetitive rhythmic patterns, improvisation, modal melodies and instrumental arrangements. It is particularly associated with Mulatu Astatke, who pioneered the genre during the 1960s. Other musicians associated with its development and popularity include Getatchew Mekurya and Hailu Mergia. Ethio-jazz became an important part of Ethiopia's modern musical identity and gained international recognition through recordings and performances.",
+
+      origin:
+        "Ethio-jazz emerged during the 1960s through the creative work of Ethiopian musician and composer Mulatu Astatke. Its development involved international musical experiences, particularly American jazz, Latin music and Ethiopian traditional musical modes. Astatke studied music in London and the United States, including at Berklee College of Music, before developing his distinctive musical approach in New York. He subsequently returned to Ethiopia and established Ethio-jazz as a recognisable musical movement in Addis Ababa. His compositions combined Ethiopian pentatonic modes, traditional melodies and rhythms with jazz harmonies, vibraphone, percussion and Western instruments. His recording Yekermo Sew, released in Addis Ababa in 1969, became one of the defining early compositions of the genre. Although its creative development involved international influences and experiences abroad, Ethio-jazz is recognised as an Ethiopian-developed musical genre.",
+
+      classificationDescription:
+        "Modern Ethiopian urban popular-music genre combining traditional Ethiopian pentatonic modes and rhythms with jazz improvisation, Latin influences, funk and Western instrumentation.",
+
+      references: [
+        {
+          text:
+            "Shelemay, K. K. (2016). 'Traveling Music': Mulatu Astatke and the Genesis of Ethiopian Jazz. In Jazz Worlds/World Jazz, edited by Philip V. Bohlman and Goffredo Plastino. University of Chicago Press.",
+
+          url:
+            "https://dash.harvard.edu/server/api/core/bitstreams/7312037e-7fe3-6bd4-e053-0100007fdf3b/content",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Harvard University research examining the origins and development of Ethio-jazz. Documents Mulatu Astatke's contribution, his international musical experiences, Ethiopian musical influences and the development of the genre."
+        },
+        {
+          text:
+            "Story, D. G. B. (2019). Diplomacy, Resistance and Jazz: Twentieth Century Meetings of Modern Music and Politics in the Horn of Africa. MA thesis, University of California, Los Angeles.",
+
+          url:
+            "https://escholarship.org/uc/item/79k7q0tz",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "University of California research discussing Mulatu Astatke's invention of Ethio-jazz, its development in New York and Ethiopia, its instrumentation and its importance to modern Ethiopian music."
+        },
+        {
+          text:
+            "University of Tennessee Libraries. International Music Resources by Country: Ethiopia. Section on Mulatu Astatke and Ethiopian jazz.",
+
+          url:
+            "https://libguides.utk.edu/c.php?g=1017284&p=7369166",
+
+          kind: "academic",
+          verified: true,
+
+          note:
+            "University library research guide identifying Mulatu Astatke as the founder of Ethiopian jazz and explaining the combination of jazz with traditional Ethiopian instruments, melodies and rhythms."
+        }
+      ]
+    },
+
+    // 2. Tizita
+
+    {
+      name: "Tizita",
+      type: "traditional",
+      classification: "traditional_musical_mode_and_song",
+      originStatus: "strong",
+
+      description:
+        "Tizita is a traditional Ethiopian musical mode and song tradition associated with feelings of nostalgia, remembrance, longing and melancholy. The Amharic word tizita refers to memory or longing. It is one of the recognised pentatonic musical modes, known as qenet, in Ethiopian highland music. Tizita songs are commonly performed by traditional musicians known as azmaris, often accompanied by the masenqo, krar and other traditional instruments. Its musical expression features distinctive pentatonic melodies, expressive vocal performances, poetic lyrics and melodic improvisation. The songs frequently explore lost love, memories of the past, separation, personal experiences and longing for home. Tizita has also influenced modern Ethiopian popular music and Ethio-jazz.",
+
+      origin:
+        "Tizita is strongly associated with the traditional musical culture of Ethiopia, particularly the Amhara communities of the Ethiopian highlands. It developed as part of the country's traditional pentatonic musical system and is associated with the Amharic language and the musical practices of traditional azmari musicians. These musicians performed songs of remembrance and longing, using traditional instruments such as the masenqo to accompany expressive vocal performances. Tizita subsequently became an important part of Ethiopian secular music and influenced modern musical developments during the twentieth century. During the 1960s, Mulatu Astatke incorporated the Tizita mode into Ethio-jazz compositions, including Yekermo Sew. Although Tizita songs also became popular in neighbouring Eritrea, its documented roots as an Ethiopian musical mode and Amhara song tradition justify its inclusion in Ethiopia's musical heritage. Its precise historical founding date remains uncertain.",
+
+      classificationDescription:
+        "Traditional Ethiopian pentatonic musical mode and vocal song tradition associated particularly with Amhara musical culture, characterised by expressive melodies, poetic singing and themes of nostalgia, memory and longing.",
+
+      references: [
+        {
+          text:
+            "Jackson, R. (2022). Memory, tizita and longing for place. TEXT: Journal of Writing and Writing Courses, 26(2).",
+
+          url:
+            "https://textjournal.scholasticahq.com/api/v1/articles/40218-memory-_tizita_-and-longing-for-place.pdf",
+
+          kind: "academic",
+          verified: true,
+
+          note:
+            "Academic publication examining the cultural meaning of Tizita, its association with Ethiopian nostalgia and longing, and its significance in Ethiopian cultural memory."
+        },
+        {
+          text:
+            "Kiñit Classification in Ethiopian Chants, Azmaris and Modern Music: A New Dataset and CNN Benchmark. (2023).",
+
+          url:
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC10118148/",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Peer-reviewed research identifying Tizita as one of the four principal Ethiopian pentatonic musical modes, alongside Bati, Ambassel and Anchihoye. Documents its use in traditional and modern Ethiopian recordings."
+        },
+        {
+          text:
+            "Shelemay, K. K. (2016). 'Traveling Music': Mulatu Astatke and the Genesis of Ethiopian Jazz. In Jazz Worlds/World Jazz. University of Chicago Press.",
+
+          url:
+            "https://dash.harvard.edu/server/api/core/bitstreams/7312037e-7fe3-6bd4-e053-0100007fdf3b/content",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Harvard University research specifically identifies Tizita as a pentatonic mode of Ethiopian highland music and explains its use in Mulatu Astatke's Ethio-jazz compositions."
+        }
+      ]
+    },
+
+    // 3. Eskista Music
+
+    {
+      name: "Eskista music",
+      type: "traditional",
+      classification: "traditional_dance_music",
+      originStatus: "strong",
+
+      description:
+        "Eskista is a traditional Ethiopian dance and musical performance particularly associated with the Amhara people of northern Ethiopia. Its name refers to the characteristic movement of the shoulders. The dance involves rapid shoulder shaking, neck movements, chest movements and controlled upper-body movements performed in time with traditional Ethiopian music. Performances are commonly accompanied by instruments such as the masenqo, krar, kebero and traditional percussion. The music features lively rhythmic patterns, melodic phrases and vocal performances that support the dancers' movements. Eskista is performed at weddings, cultural celebrations, community gatherings and traditional festivals. Although movements and performance styles vary between communities, the dance remains an important expression of Ethiopian cultural identity.",
+
+      origin:
+        "Eskista is a traditional dance associated particularly with the Amhara communities of northern Ethiopia, including the regions of Wollo, Gojjam, Gondar and Shoa. It developed within Ethiopian highland musical and dance traditions and is closely connected to traditional songs, instrumental performances and communal celebrations. Traditional Amhara musicians accompany eskista performances using instruments such as the masenqo, krar and percussion. Ethnomusicological research by Timkehet Teffera documents the relationship between Amhara shoulder dancing and masenqo performance, particularly during social events such as weddings. Music In Africa also identifies eskista as a distinctive Ethiopian dance characterised by shoulder and neck movements. Today, the dance is performed throughout Ethiopia and is recognised internationally as an important expression of Ethiopian traditional culture.",
+
+      classificationDescription:
+        "Traditional Ethiopian dance-music tradition particularly associated with the Amhara people, characterised by distinctive shoulder and neck movements performed to traditional Ethiopian melodies, percussion and instrumental accompaniment.",
+
+      references: [
+        {
+          text:
+            "Music In Africa. (n.d.). Traditional music in Ethiopia. Music In Africa.",
+
+          url:
+            "https://musicinafrica.net/node/14724",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Specialist country-specific music publication identifying eskista as a traditional Ethiopian dance, explaining the meaning of its name and documenting its association with Amhara, Wollo, Gojjam, Gondar and Shoa communities."
+        },
+        {
+          text:
+            "Teffera, T. (2015). The Masinqo: Its Meaning, Role and its Multi-Functionality in Song and Dance. Studia Instrumentorum Musicae IV (New Series), pp. 295–316.",
+
+          url:
+            "https://www.academia.edu/19744348/Timkehet_Teffera_2015_The_Masinqo_Its_Meaning_Role_and_its_Multi_Functionality_in_Song_and_Dance_STUDIA_INSTRUMENTORUM_MUSICAE_IV_New_Series_2015_295_316",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Ethnomusicological research based on fieldwork in central and northern Ethiopia. Specifically documents eskista as the traditional shoulder dance of the Amhara and explains its musical accompaniment by the masenqo and rhythmic drumming."
+        }
+      ]
+    },
+// 4. Ambassel
+
+    {
+      name: "Ambassel",
+      type: "traditional",
+      classification: "traditional_musical_mode",
+      originStatus: "strong",
+
+      description:
+        "Ambassel is one of the four recognised pentatonic musical modes (qenit) used in Ethiopian music, particularly in Amhara musical traditions. It is characterised by a distinctive five-note melodic structure and is used in traditional vocal and instrumental performances. Its melodies can be performed by azmari musicians and accompanied by instruments such as the masenqo, krar and washint. Ambassel is used in traditional songs and modern Ethiopian compositions. Its musical identity is associated with expressive melodies, distinctive interval relationships and variations in melodic interpretation. Different versions of the mode exist, demonstrating that Ethiopian musical practice is not restricted to one fixed scale.",
+
+      origin:
+        "Ambassel belongs to the musical traditions of Ethiopia, particularly the secular musical culture of the Amhara people. The name is associated with the Ethiopian town of Ambassel in the Wollo region. It forms part of the four-mode system commonly taught and recognised in Ethiopian music education. Research by Stéphanie Weisser and Francis Falceto (2013) examines the historical development of the four qenit classifications and questions the claim that they represent an unchanged ancient system. Their research suggests that the formalised classification became established during the twentieth century. Contemporary research nevertheless recognises Ambassel as an important Ethiopian musical mode, used in traditional Azmari songs and modern Ethiopian compositions.",
+
+      classificationDescription:
+        "Traditional Ethiopian pentatonic musical mode associated particularly with Amhara secular music, characterised by distinctive five-note melodic structures and traditional vocal and instrumental performance.",
+
+      references: [
+        {
+          text:
+            "Retta, E. A., Sutcliffe, R., Almekhlafi, E., Enku, Y. K., Alemu, E., Gemechu, T. D., Berwo, M. A., Mhamed, M., & Feng, J. (2023). Kiñit classification in Ethiopian chants, Azmaris and modern music: A new dataset and CNN benchmark. PLOS ONE, 18(4), e0284560.",
+
+          url:
+            "https://doi.org/10.1371/journal.pone.0284560",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Peer-reviewed research identifying Ambassel as one of the four recognised Ethiopian pentatonic qenit modes. The researchers created a dataset of 600 Ethiopian music recordings classified by five expert judges."
+        },
+        {
+          text:
+            "Weisser, S., & Falceto, F. (2013). Investigating qәñәt in Amhara secular music: An acoustic and historical study. Annales d'Éthiopie, 28, 299–322.",
+
+          url:
+            "https://www.academia.edu/14109311/Investigating_q%D3%99%C3%B1%D3%99t_in_Amhara_secular_music_an_acoustic_and_historical_study",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic historical and acoustic investigation of Ambassel and the other three recognised qenit modes. Examines their terminology, musical characteristics, historical development and the uncertainty surrounding the formal four-mode system."
+        },
+        {
+          text:
+            "Tegbaru, D. (2022). Ethiopian Music Modes (Kiñit). Ethiopian Music.",
+
+          url:
+            "https://music-of-ethiopia.pubpub.org/pub/v1v1u0fy/release/1",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Provides musical descriptions and examples of Ambassel, including two recognised scale variations and recordings demonstrating its use in Ethiopian instrumental music."
+        }
+      ]
+    },
+
+    // 5. Bati
+
+    {
+      name: "Bati",
+      type: "traditional",
+      classification: "traditional_musical_mode",
+      originStatus: "strong",
+
+      description:
+        "Bati is one of the four recognised pentatonic musical modes (qenit) used in Ethiopian music, particularly in Amhara secular musical traditions. It has major and minor variations, each with distinctive interval relationships and melodic characteristics. The mode is used in traditional songs, instrumental compositions and contemporary Ethiopian music. Traditional performers, including azmari musicians, use Bati melodies in vocal performances accompanied by instruments such as the masenqo and krar. Bati is also found in modern instrumental compositions, demonstrating how traditional Ethiopian modal practices continue to influence contemporary music. Its musical identity is based on its distinctive five-note melodic structure, although different versions and variations exist.",
+
+      origin:
+        "Bati is associated with Ethiopian musical traditions, particularly the secular music of the Amhara communities. Its name is linked to Bati, a town in the Wollo region of Ethiopia. It is one of the four pentatonic modes commonly recognised in the Ethiopian qenit classification. Historical and acoustic research by Weisser and Falceto (2013) examines the development of the four-mode system and explains that the historical origins and exact development of these classifications remain debated. The authors discuss how the formalised system became established during the twentieth century rather than demonstrating an unchanged ancient classification. Bati nevertheless represents a recognised Ethiopian musical tradition and is used in traditional Azmari performances and contemporary compositions.",
+
+      classificationDescription:
+        "Traditional Ethiopian pentatonic musical mode associated with Amhara secular music, characterised by major and minor variations, distinctive melodic intervals and use in traditional and modern Ethiopian compositions.",
+
+      references: [
+        {
+          text:
+            "Retta, E. A., Sutcliffe, R., Almekhlafi, E., Enku, Y. K., Alemu, E., Gemechu, T. D., Berwo, M. A., Mhamed, M., & Feng, J. (2023). Kiñit classification in Ethiopian chants, Azmaris and modern music: A new dataset and CNN benchmark. PLOS ONE, 18(4), e0284560.",
+
+          url:
+            "https://doi.org/10.1371/journal.pone.0284560",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Peer-reviewed research identifying Bati as one of Ethiopia's four recognised pentatonic qenit modes. The study includes traditional Azmari songs and modern Ethiopian recordings classified by expert judges."
+        },
+        {
+          text:
+            "Weisser, S., & Falceto, F. (2013). Investigating qәñәt in Amhara secular music: An acoustic and historical study. Annales d'Éthiopie, 28, 299–322.",
+
+          url:
+            "https://www.academia.edu/14109311/Investigating_q%D3%99%C3%B1%D3%99t_in_Amhara_secular_music_an_acoustic_and_historical_study",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Examines Bati as part of the recognised Ethiopian four-mode system. Discusses its historical association with Wollo and other Amhara regions and questions assumptions about the ancient origins of the formalised classification."
+        },
+        {
+          text:
+            "Tegbaru, D. (2022). Ethiopian Music Modes (Kiñit). Ethiopian Music.",
+
+          url:
+            "https://music-of-ethiopia.pubpub.org/pub/v1v1u0fy/release/1",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Provides descriptions of Bati major and minor, their melodic interval structures and examples of Ethiopian compositions performed using the mode, including recordings by Samuel Yirga and Yishak Banjaw."
+        }
+      ]
+    },
+
+    // 6. Anchihoye
+
+    {
+      name: "Anchihoye",
+      type: "traditional",
+      classification: "traditional_musical_mode",
+      originStatus: "strong",
+
+      description:
+        "Anchihoye, also written Anchi Hoye or Anchi Hoye Lene, is one of the four recognised pentatonic musical modes (qenit) used in Ethiopian music. It is particularly associated with traditional Amhara secular musical practices. The mode has a distinctive five-note melodic structure and is used in traditional vocal songs and instrumental compositions. Its musical characteristics include distinctive interval relationships and expressive melodic movement. It is performed by traditional musicians, including azmaris, and can be accompanied by instruments such as the masenqo and krar. Several variations of Anchihoye have been documented, demonstrating differences in melodic structures and musical interpretation.",
+
+      origin:
+        "Anchihoye is associated with Ethiopian musical traditions, particularly the secular music of the Amhara communities. It forms part of the four-mode qenit classification used in Ethiopian music education and contemporary musical analysis. Research by Weisser and Falceto (2013) investigates the historical origins of the four modes and discusses earlier claims connecting Anchihoye with the musical traditions of the Ethiopian Orthodox Church and Saint Yared. However, the researchers explain that the historical evidence for these claims is uncertain. The formalised four-mode classification became established during the twentieth century. Anchihoye is nevertheless a recognised Ethiopian musical mode, documented in traditional Azmari songs and modern Ethiopian music recordings.",
+
+      classificationDescription:
+        "Traditional Ethiopian pentatonic musical mode associated with Amhara secular music, characterised by distinctive five-note melodic structures, variations in interval relationships and use in traditional and contemporary Ethiopian compositions.",
+
+      references: [
+        {
+          text:
+            "Retta, E. A., Sutcliffe, R., Almekhlafi, E., Enku, Y. K., Alemu, E., Gemechu, T. D., Berwo, M. A., Mhamed, M., & Feng, J. (2023). Kiñit classification in Ethiopian chants, Azmaris and modern music: A new dataset and CNN benchmark. PLOS ONE, 18(4), e0284560.",
+
+          url:
+            "https://doi.org/10.1371/journal.pone.0284560",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Peer-reviewed research identifying Anchihoye as one of the four recognised Ethiopian pentatonic qenit modes. Includes its classification in traditional Azmari music, Orthodox chants and contemporary secular recordings."
+        },
+        {
+          text:
+            "Weisser, S., & Falceto, F. (2013). Investigating qәñәt in Amhara secular music: An acoustic and historical study. Annales d'Éthiopie, 28, 299–322.",
+
+          url:
+            "https://www.academia.edu/14109311/Investigating_q%D3%99%C3%B1%D3%99t_in_Amhara_secular_music_an_acoustic_and_historical_study",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Examines Anchihoye within the historical development of Ethiopian secular musical modes. Discusses the traditional claims connecting the mode with Saint Yared and Ethiopian Orthodox musical history, while highlighting the limitations of the historical evidence."
+        },
+        {
+          text:
+            "Tegbaru, D. (2022). Ethiopian Music Modes (Kiñit). Ethiopian Music.",
+
+          url:
+            "https://music-of-ethiopia.pubpub.org/pub/v1v1u0fy/release/1",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Provides an explanation of Anchihoye's five-note structure and documents different variations of the mode, including alternative pentatonic melodic arrangements."
+        }
+      ]
+    },
+  ]
+},
+
 ];
