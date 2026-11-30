@@ -6061,4 +6061,71 @@ const countries = [
   ]
 },
 
+{
+  name: "Gabon",
+  genres: [
+
+    // 1. Bwiti Ritual Music
+
+    {
+      name: "Bwiti ritual music",
+      type: "traditional",
+      classification: "traditional_ritual_music",
+      originStatus: "strong",
+
+      description:
+        "Bwiti ritual music is a traditional Gabonese musical tradition associated with the Bwiti spiritual and initiation practices. It is particularly connected to the Mitsogo (Tsogo) people of central and southern Gabon. Its musical characteristics include repetitive rhythmic patterns, responsorial singing, chanting, percussion and instrumental performances. An important instrument is the ngombi, an eight-stringed harp used during ritual ceremonies. Other instruments include drums and rattles. Singing and instrumental music are essential parts of Bwiti ceremonies, accompanying dances, initiation activities, invocations and communication with ancestral spirits. The music is performed collectively and follows particular ceremonial sequences. Its melodies and rhythms have important religious, spiritual and cultural meanings within Bwiti communities.",
+
+      origin:
+        "Bwiti ritual music developed within the traditional spiritual and musical practices of communities in Gabon, particularly the Mitsogo (Tsogo) people of the central-southern region. Historical and ethnographic research identifies the Tsogo and Pinzi communities as important early centres of Bwiti practice. Some scholarship also identifies earlier influences from Babongo forest communities. The tradition subsequently spread to other Gabonese communities, including the Fang, Punu and other groups, through social, commercial and cultural contact. During the twentieth century, Bwiti became an important element of Gabon's religious and cultural identity. Its musical practices developed alongside its initiation ceremonies and include collective singing, drumming and the use of the ngombi harp. Although Bwiti has spread beyond Gabon and has influenced musical practices in other countries, its historical development is strongly associated with Gabon.",
+
+      classificationDescription:
+        "Traditional Gabonese ritual music associated with Bwiti initiation and spiritual ceremonies, characterised by collective singing, responsorial vocal arrangements, repetitive rhythms, percussion and the ceremonial use of the ngombi harp.",
+
+      references: [
+        {
+          text:
+            "Aterianus-Owanga, A., & Jadinon, R. (2018). Du bwiti en clips et en cassettes : la transnationalisation des musiques initiatiques du Gabon. Civilisations, 67, 57–75.",
+
+          url:
+            "https://doi.org/10.4000/civilisations.4865",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Peer-reviewed academic research examining Gabonese Bwiti initiation music, its musical practices, performers, historical development and circulation beyond Gabon. Particularly useful for establishing Bwiti music as a distinct ritual musical tradition."
+        },
+        {
+          text:
+            "Mifune, M.-F. (2012). Performance et construction identitaire. Une approche interdisciplinaire du culte du bwiti chez les Fang du Gabon. Doctoral thesis, École des Hautes Études en Sciences Sociales, Paris, in collaboration with Université Omar Bongo.",
+
+          url:
+            "https://journals.openedition.org/ethnomusicologie/pdf/2124",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic research examining musical performance within Gabonese Bwiti ceremonies among the Fang. Documents ceremonial musical sequences, vocal performance, ritual practices and the relationship between music and cultural identity. The linked publication is a scholarly review identifying the doctoral thesis and its research contents."
+        },
+        {
+          text:
+            "Nguema Bekale, A., & Alagidede, I. P. (2022). The Holy Spirit of Iboga and a Contemporary Perspective on Africa's Spiritual Renaissance: Focus on Gabonese Bwiti Tradition. Journal of Indigenous and Shamanic Studies.",
+
+          url:
+            "https://doi.org/10.10520/ejc-jiss_v2_n1_a1",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic article discussing the historical and cultural development of Bwiti in Gabon. Identifies the Babongo and Mitsogo communities in its historical development and explains the spiritual and cultural importance of the tradition."
+        }
+      ]
+    },
+
+  ]
+},
+
 ];
