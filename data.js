@@ -2897,6 +2897,1118 @@ const countries = [
         }
       ]
     }
-,]}
+,]},
+
+{
+  name: "Burundi",
+  genres: [
+
+    // 1. Burundian royal drumming
+
+    {
+      name: "Burundian royal drumming",
+      type: "traditional",
+      classification: "traditional_ritual_drumming",
+      originStatus: "strong",
+
+      description:
+        "Burundian royal drumming is a traditional musical and ceremonial practice centred on the ingoma drums. Performances combine powerful synchronized rhythms, dancing, heroic poetry and traditional songs. Groups generally consist of an odd number of drums arranged in a semicircle around a central drum. Some drummers maintain continuous rhythmic patterns while others follow the rhythm established by the central drum. Performers may also dance while playing. The drums are traditionally constructed from hollowed tree trunks covered with animal skin. Their performances accompany national celebrations, local ceremonies and official welcoming events.",
+
+      origin:
+        "Royal drumming developed within the historical Kingdom of Burundi and is deeply connected to the country's royal, religious and ceremonial institutions. Historically, the ingoma drums symbolised royal authority and were used during important events such as royal ceremonies and funerals of sovereigns. Specialised drummer communities, known as Abatimbo, preserved the tradition through generations. Drum sanctuaries, including Gishora near Gitega, played an important role in protecting the instruments and transmitting the associated musical knowledge. The tradition continues to represent Burundian cultural identity and national heritage.",
+
+      classificationDescription:
+        "Traditional Burundian ritual and ceremonial music based on collective ingoma drumming, synchronized rhythms, dancing and heroic singing. It developed within the historical Burundian kingdom and remains an important symbol of national identity.",
+
+      references: [
+        {
+          text:
+            "UNESCO (2014). Ritual dance of the royal drum. Representative List of the Intangible Cultural Heritage of Humanity, Nomination No. 00989.",
+
+          url:
+            "https://ich.unesco.org/en/RL/ritual-dance-of-the-royal-drum-00989",
+
+          kind: "international_cultural_heritage",
+          verified: true,
+
+          note:
+            "Official UNESCO documentation confirming the Burundian origin, performance structure, instruments, ceremonial functions and intergenerational transmission of royal drumming."
+        },
+        {
+          text:
+            "Royal Museum for Central Africa. Music and musical instruments of Burundi. African Music and Instruments Collection.",
+
+          url:
+            "https://music.africamuseum.be/instruments/english/burundi/burundi.html",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Documents the construction of ingoma drums, their historical royal associations, ceremonial uses and traditional drummer lineages."
+        },
+        {
+          text:
+            "The Burundian drum at a crossroads between heritage and commodification. Africa at LSE (2020).",
+
+          url:
+            "https://blogs.lse.ac.uk/africaatlse/2020/06/22/burundian-drumming-crossroads-heritage-commodification-legislation/",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Discusses the historical importance of Burundian drums, their association with royal power, national identity and contemporary performance practices."
+        },
+        {
+          text:
+            "Mbonyingingo, A. & Ntiranyibagira, C. (2020). Beating Drums or Beating Women? An Analysis of the Drum Universe in Burundi. Journal of Postcolonial Writing and World Literatures.",
+
+          url:
+            "https://www.royalliteglobal.com/world-literatures/article/view/50",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic discussion of the sacred and ceremonial significance of traditional Burundian drums and changes in their modern performance and regulation."
+        }
+      ]
+    },
+
+    // 2. Amayaya
+
+    {
+      name: "Amayaya",
+      type: "traditional",
+      classification: "traditional_regional_dance_and_song",
+      originStatus: "strong",
+
+      description:
+        "Amayaya is a traditional Burundian dance and associated song practice documented particularly in the Kirimiro region of central Burundi. The dance is characterised by relaxed, nonchalant movements and may be performed by both men and women. It is associated with joyful social gatherings and informal community celebrations. Amayaya is also identified in traditional Burundian musical classifications as a category of post-drinking songs. The available documentation establishes its regional cultural identity, although it does not provide sufficient evidence to define a fixed instrumental arrangement or formal musical scale.",
+
+      origin:
+        "Amayaya is associated with the Kirimiro region of central Burundi. The Royal Museum for Central Africa identifies it as one of the traditional dances practised by both men and women in this region. It also records Amayaya among traditional post-drinking songs within the wider Burundian vocal repertoire. The tradition forms part of Burundi's broader community-based musical and dance heritage, in which songs accompany social gatherings, celebrations and everyday activities. A precise historical date or individual creator has not been established by the available sources.",
+
+      classificationDescription:
+        "Traditional Burundian regional dance and song practice associated with the Kirimiro region. It features relaxed social dancing and is also documented as a category of traditional post-drinking songs.",
+
+      references: [
+        {
+          text:
+            "Royal Museum for Central Africa. Music and musical instruments of Burundi. African Music and Instruments Collection.",
+
+          url:
+            "https://music.africamuseum.be/instruments/english/burundi/burundi.html",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Identifies Amayaya as a dance of the Kirimiro region performed by men and women and separately documents Amayaya among traditional post-drinking songs."
+        }
+      ]
+    },
+
+    // 3. Inanga music (Burundi)
+
+    {
+      name: "Inanga music (Burundi)",
+      type: "traditional",
+      classification: "traditional_instrumental_and_vocal_music",
+      originStatus: "shared",
+
+      description:
+        "Inanga music is a traditional East and Central African musical practice involving the inanga, a plucked trough zither with strings stretched across a hollowed wooden soundboard. In Burundi, the instrument is traditionally played by plucking its strings with the fingers. It accompanies different types of vocal music, including indirimbo songs and imvyino dance songs. A distinctive characteristic of Burundian inanga performance is the use of a low, soft or whispering singing voice, allowing the sound of the instrument to remain prominent. The repertoire may include poetic songs, historical narratives and traditional praise singing. The instrument is also associated with musical traditions in neighbouring Rwanda and parts of the Democratic Republic of Congo.",
+
+      origin:
+        "Inanga music forms part of the traditional musical heritage of Burundi and neighbouring regions of the Great Lakes area. In Burundi, the instrument is documented within the musical traditions of the Barundi and is used to accompany traditional vocal performances. The instrument is also associated with Rwanda and parts of the Democratic Republic of Congo, where related trough zithers and musical practices are found. Its broader regional distribution means that the evidence does not establish an exclusive Burundian geographical origin. The Burundian performance tradition nevertheless has identifiable local characteristics, including its whispering vocal style and integration with local song traditions.",
+
+      classificationDescription:
+        "Traditional regional instrumental and vocal music based on the inanga trough zither. Burundi has a documented local performance tradition, but the instrument and related musical practices are shared across the Great Lakes region.",
+
+      references: [
+        {
+          text:
+            "Royal Museum for Central Africa. Music and musical instruments of Burundi. African Music and Instruments Collection.",
+
+          url:
+            "https://music.africamuseum.be/instruments/english/burundi/burundi.html",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Documents the Burundian inanga, its use with indirimbo and imvyino songs, and the soft whispering vocal style associated with its performance."
+        },
+        {
+          text:
+            "Havyarimana, A. (2021). Dancing identities or the intricacies underpinning dance commodification in Bujumbura city. Revue de l'Université du Burundi, Série Sciences Humaines et Sociales, No. 20, pp. 108–121.",
+
+          url:
+            "https://revue.ub.bi/SSH/fr/article/download/120/95",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "University of Burundi research documenting the inanga as a traditional Burundian instrument and describing its place in the country's traditional musical and dance practices."
+        }
+      ]
+    },
+
+  ]
+},
+
+{
+  name: "Cabo Verde",
+  genres: [
+
+    // 1. Morna
+
+    {
+      name: "Morna",
+      type: "traditional",
+      classification: "traditional_vocal_and_instrumental_music",
+      originStatus: "strong",
+
+      description:
+        "Morna is a traditional Cape Verdean musical genre characterised by slow, melodic compositions, expressive singing and poetic lyrics. Its themes commonly include saudade (longing), love, separation, emigration, the sea and attachment to one's homeland. It is generally performed by a solo singer accompanied by string instruments, particularly the guitar (violão), cavaquinho and violin. Piano, bass and percussion may also be used in modern arrangements. Morna is recognised for its emotional melodies, syncopated rhythms and increasingly sophisticated harmonic structures. It is an important expression of Cape Verdean cultural identity.",
+
+      origin:
+        "Morna developed in the Cape Verdean archipelago during the nineteenth century. Scholarly research associates its early development particularly with the island of Boa Vista, where an early form emerged from the interaction of local musical practices and Atlantic musical influences. It subsequently developed on other islands, particularly Brava and São Vicente. Portuguese and African musical traditions contributed to its development, alongside influences from other Atlantic dance styles. Poet and composer Eugénio Tavares contributed significantly to its lyrical and romantic development, while B. Leza (Francisco Xavier da Cruz) introduced important harmonic innovations during the 1930s and 1940s. Morna was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2019.",
+
+      classificationDescription:
+        "Traditional Cape Verdean vocal and instrumental music characterised by expressive singing, poetic lyrics, slow melodic structures and string accompaniment. It developed within the Cape Verdean islands and is recognised internationally as an important expression of Cape Verdean cultural identity.",
+
+      references: [
+        {
+          text:
+            "Hurley-Glowa, S. (2015). Cape Verdeans in the Atlantic: The Formation of Kriolu Music and Dance Styles on Ship and in Port. African Music: Journal of the International Library of African Music, 10(1), 7–30.",
+
+          url:
+            "https://doi.org/10.21504/amj.v10i1.1224",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic ethnomusicological research examining Morna's historical development, its early Boa Vista associations, musical characteristics, Atlantic influences and the contributions of important composers."
+        },
+        {
+          text:
+            "Instituto do Património Cultural de Cabo Verde. Morna – Património Cultural Imaterial da Humanidade.",
+
+          url:
+            "https://ipc.cv/en/patromonio-imaterial/morna-patrimonio-cultural-imaterial-da-humanidade/",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Official Cape Verdean cultural heritage documentation describing Morna's instruments, performance practices, cultural significance and UNESCO recognition in 2019."
+        },
+        {
+          text:
+            "Hurley-Glowa, S. (1995). Cape Verdean Musical Traditions. Cape Verdean Connection, Smithsonian Center for Folklife and Cultural Heritage.",
+
+          url:
+            "https://folklife-media.si.edu/docs/festival/program-book-articles/FESTBK1995_09.pdf",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Describes Morna as a distinctively Cape Verdean musical tradition and discusses its historical development, themes, composers and relationship with emigration."
+        }
+      ]
+    },
+
+    // 2. Coladeira
+
+    {
+      name: "Coladeira",
+      type: "traditional",
+      classification: "traditional_urban_dance_music",
+      originStatus: "strong",
+
+      description:
+        "Coladeira is a traditional Cape Verdean popular dance-music genre characterised by lively rhythms, syncopation and an energetic dance style. It is generally performed in duple metre and features alternating verses and choruses. Traditional performances use string instruments, including guitar and cavaquinho, while modern arrangements may incorporate electric guitars, bass, drums and keyboards. Its lyrics frequently include humour, everyday experiences and light-hearted social commentary. Coladeira developed through the interaction of Cape Verdean musical traditions with wider Atlantic and Latin American musical influences.",
+
+      origin:
+        "Coladeira developed in Cabo Verde during the early twentieth century and became particularly associated with the urban musical environment of Mindelo on the island of São Vicente. Historical documentation records the existence of the dance by 1916, although its exact development and naming are not completely established. Its musical structure reflects exchanges with Atlantic dance traditions, including Caribbean and Latin American styles. The genre subsequently became an important part of Cape Verdean popular music, with its development continuing throughout the twentieth century. Musicians such as Manuel d'Novas, Tito Paris and Cesária Évora became associated with its performance and popularisation.",
+
+      classificationDescription:
+        "Traditional Cape Verdean urban popular dance music characterised by lively syncopated rhythms, alternating verses and choruses, social commentary and influences from Atlantic dance traditions.",
+
+      references: [
+        {
+          text:
+            "Hurley-Glowa, S. (2015). Cape Verdeans in the Atlantic: The Formation of Kriolu Music and Dance Styles on Ship and in Port. African Music: Journal of the International Library of African Music, 10(1), 7–30.",
+
+          url:
+            "https://doi.org/10.21504/amj.v10i1.1224",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic research discussing Coladeira's development, its early historical documentation, rhythmic characteristics, harmonic structures and connections with Atlantic dance music."
+        },
+        {
+          text:
+            "Hurley-Glowa, S. (1995). Cape Verdean Musical Traditions. Cape Verdean Connection, Smithsonian Center for Folklife and Cultural Heritage.",
+
+          url:
+            "https://folklife-media.si.edu/docs/festival/program-book-articles/FESTBK1995_09.pdf",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Describes Coladeira as originating in Cabo Verde during the 1950s, discusses its Latin American musical influences and documents its use at social gatherings and dances. This publication gives a later dating than the 1916 historical reference discussed by Hurley-Glowa in her 2015 research."
+        },
+        {
+          text:
+            "Instituto do Património Cultural de Cabo Verde. Funaná – Património Imaterial.",
+
+          url:
+            "https://ipc.cv/en/patromonio-imaterial/funana/",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Official cultural heritage documentation identifying Coladeira as one of the traditional musical genres of Cabo Verde."
+        }
+      ]
+    },
+
+    // 3. Funaná
+
+    {
+      name: "Funaná",
+      type: "traditional",
+      classification: "traditional_accordion_dance_music",
+      originStatus: "strong",
+
+      description:
+        "Funaná is a traditional Cape Verdean dance-music genre particularly associated with the island of Santiago. It is characterised by energetic rhythms, accordion melodies and a distinctive metallic scraping rhythm. Its principal traditional instruments are the gaita, a diatonic button accordion, and the ferrinho, a metal scraper traditionally played using a knife. The music is generally performed in binary metre and features different tempos, ranging from slower to faster dance rhythms. Performances commonly involve couples dancing together. Its lyrics often address everyday life, social experiences and community concerns. Modern versions have incorporated electric guitars, bass, drums and keyboards.",
+
+      origin:
+        "Funaná developed among the Badiu communities of the rural interior of Santiago Island, Cabo Verde. Its musical foundations are associated with accordion-based dance traditions that were already practised in Santiago during the early twentieth century. The button accordion, known locally as the gaita, was combined with the ferrinho to create its distinctive rhythmic and melodic sound. The term Funaná became established around the middle of the twentieth century, although accounts differ about its exact naming and emergence. The genre experienced considerable development and wider recognition during the 1970s and 1980s, particularly through the work of the band Bulimundo and musician Carlos Alberto Martins, known as Katchás. It subsequently became an important symbol of Cape Verdean cultural identity and musical expression.",
+
+      classificationDescription:
+        "Traditional Cape Verdean accordion-based dance music originating among the Badiu communities of Santiago Island. It is characterised by the combination of the gaita accordion and ferrinho scraper, energetic rhythms, couple dancing and distinctive local musical influences.",
+
+      references: [
+        {
+          text:
+            "Hurley-Glowa, S. (2015). Cape Verdeans in the Atlantic: The Formation of Kriolu Music and Dance Styles on Ship and in Port. African Music: Journal of the International Library of African Music, 10(1), 7–30.",
+
+          url:
+            "https://doi.org/10.21504/amj.v10i1.1224",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic ethnomusicological research documenting Funaná's association with the Badiu communities of Santiago, traditional instruments, performance practices, historical development and Atlantic influences."
+        },
+        {
+          text:
+            "Instituto do Património Cultural de Cabo Verde. Funaná. Intangible Heritage.",
+
+          url:
+            "https://ipc.cv/en/patromonio-imaterial/funana/",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Official Cape Verdean cultural heritage documentation describing Funaná's development, instrumentation, rhythmic structure, dance practices, variants and important musicians."
+        },
+        {
+          text:
+            "Hurley-Glowa, S. (1997). Batuko and Funana: Musical Traditions of Santiago, Republic of Cape Verde. PhD dissertation, Brown University, Providence, Rhode Island.",
+
+          url:
+            "https://repository.library.brown.edu/",
+
+          kind: "scholarly",
+          verified: false,
+
+          note:
+            "The dissertation is identified in the author's 2015 scholarly article bibliography. The exact dissertation record and a usable full-text link have not been confirmed here, so it should not be treated as a verified accessible reference."
+        }
+      ]
+    },
+ // 4. Batuque (Cabo Verde)
+
+    {
+      name: "Batuque (Cabo Verde)",
+      type: "traditional",
+      classification: "traditional_vocal_percussion_and_dance",
+      originStatus: "strong",
+
+      description:
+        "Batuque, also known as Batuku, is a traditional Cape Verdean musical and dance practice originating on Santiago Island. It is particularly associated with Badiu communities and has historically been performed predominantly by women known as batukadeiras. Its musical characteristics include rhythmic percussion, collective singing, call-and-response structures and expressive dancing. Performers traditionally sit or stand in a circle while accompanying songs with rhythmic percussion and hand-clapping. A dancer performs in the centre of the circle, using energetic hip movements known as torno. The associated poetic tradition, finason, involves improvised or recited verses, proverbs and social commentary. Batuque provides an important space for women's cultural expression and the transmission of community knowledge.",
+
+      origin:
+        "Batuque originated on Santiago Island in Cabo Verde and developed particularly among the Badiu communities. Its historical development is connected to the African cultural influences of the island's population, including communities descended from enslaved Africans brought to Santiago during the colonial period. The tradition has historically been maintained largely by women, who use collective singing, rhythmic percussion and dance to communicate social experiences, cultural values and community concerns. Although its musical organisation has similarities to some mainland African performance traditions, a direct historical connection to a specific mainland African musical genre has not been conclusively established. Batuque is therefore documented as a distinct Cape Verdean tradition with strong African cultural influences.",
+
+      classificationDescription:
+        "Traditional Cape Verdean vocal, percussion and dance tradition originating on Santiago Island. It is characterised by women's collective performances, call-and-response singing, polyrhythmic accompaniment, expressive dancing and improvised poetic performance.",
+
+      references: [
+        {
+          text:
+            "Coelho, A. (2024). Dá ku torno! Batuku e territórios identitários na diáspora caboverdiana. Revista Música, 24(1).",
+
+          url:
+            "https://doi.org/10.11606/rm.v24i1.225961",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic research explicitly identifies Batuku as originating on Santiago Island in Cabo Verde and examines its relationship with Cape Verdean identity and diaspora communities."
+        },
+        {
+          text:
+            "Vieira, M. S. & Rocha, E. V. (2021). Gender and Environment in the Interior of Santiago Island/Cape Verde: Sand Harvesting From Women Heads of Families. Frontiers in Sociology, 6, 625405.",
+
+          url:
+            "https://doi.org/10.3389/fsoc.2021.625405",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Peer-reviewed research documenting Batuko as a traditional Cape Verdean cultural practice particularly associated with Santiago Island and the role of women known as batukadeiras."
+        }
+      ]
+    },
+
+    // 5. Tabanka
+
+    {
+      name: "Tabanka",
+      type: "traditional",
+      classification: "traditional_ritual_and_community_music",
+      originStatus: "strong",
+
+      description:
+        "Tabanka is a traditional Cape Verdean community-based cultural and musical manifestation combining music, dance, religious ceremonies, processions and collective social organisation. It is particularly associated with the islands of Santiago and Maio. Its musical performances involve drums, conch-shell horns known as búzios, group singing and rhythmic processional music. The performances accompany celebrations dedicated to Catholic patron saints and form part of wider community festivities. Tabanka groups also organise fundraising, collective food preparation, ceremonial processions and other activities that reinforce community solidarity. Its music is therefore closely connected to its religious, social and cultural functions rather than existing as an independent musical genre.",
+
+      origin:
+        "Tabanka developed within the historical society of Cabo Verde and is particularly associated with Santiago Island, where historical records document related public festivities by 1723. The official national heritage inventory explains that the precise origins remain uncertain because written historical sources from earlier periods are limited. It considers a possible development during the seventeenth century, although this is presented as a historical hypothesis rather than an established fact. Tabanka became an important form of cultural organisation among less privileged communities during the colonial period. Despite restrictions imposed by colonial authorities, the tradition survived and was revitalised after Cabo Verde's independence. It is now practised particularly on Santiago and Maio and was officially classified as national intangible cultural heritage in 2019.",
+
+      classificationDescription:
+        "Traditional Cape Verdean ritual, community and musical manifestation associated particularly with Santiago and Maio. It combines ceremonial drumming, conch-shell horns, singing, processions, dance and community organisation. Its precise historical beginnings remain uncertain.",
+
+      references: [
+        {
+          text:
+            "Instituto do Património Cultural de Cabo Verde. Tabanca. Património Cultural Imaterial.",
+
+          url:
+            "https://ipc.cv/en/patromonio-imaterial/tabanca/",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Official cultural heritage documentation describing Tabanka's musical instruments, processions, ceremonial activities, community organisation and celebrations on Santiago and Maio."
+        },
+        {
+          text:
+            "República de Cabo Verde (2020). Portaria n.º 4/2020, de 22 de janeiro. Boletim Oficial, I Série, n.º 9. Annex: Ficha de Inventário do Património Cultural Imaterial – Tabanca.",
+
+          url:
+            "https://boe.incv.cv/Bulletins/Download/3081",
+
+          kind: "government_cultural_heritage",
+          verified: true,
+
+          note:
+            "Official government publication containing the national Tabanka heritage inventory. It documents its historical evidence from 1723, locations, colonial restrictions, possible seventeenth-century development and national heritage classification. The inventory explicitly acknowledges that the precise historical origins are uncertain."
+        },
+        {
+          text:
+            "Governo de Cabo Verde (2024). Há cinco anos que o Governo vem assinado contratos de apoio financeiro com grupos de Tabanca. 30 April 2024.",
+
+          url:
+            "https://www.governo.cv/ha-cinco-anos-que-o-governo-vem-assinado-contratos-de-apoio-financeiro-com-grupos-de-tabanca/",
+
+          kind: "government_cultural_heritage",
+          verified: true,
+
+          note:
+            "Government documentation confirming the continued cultural importance of Tabanka, its presence on Santiago and Maio and its recognition as national intangible cultural heritage since 2019."
+        }
+      ]
+    },
+  ]
+},
+
+{
+  name: "Cameroon",
+  genres: [
+
+    // 1. Makossa
+
+    {
+      name: "Makossa",
+      type: "modern",
+      classification: "urban_popular_dance_music",
+      originStatus: "strong",
+
+      description:
+        "Makossa is a modern Cameroonian urban popular-music genre originating in Douala in the 1950s. It is characterised by lively dance rhythms, a prominent bass line, syncopated guitar patterns and expressive vocals. Songs are frequently performed in Duala, French and Cameroonian Pidgin English. Its musical development reflects influences from Ghanaian highlife, Congolese rumba, Caribbean beguine, Latin American rhythms, jazz and soul. Makossa developed into several styles, including Makossa Pop, Makossa Funk and Makassi. Important musicians associated with the genre include Emmanuel Nelle Eyoum, Eboa Lotin, Manu Dibango, Francis Bebey and Ekambi Brillant.",
+
+      origin:
+        "Makossa developed in Douala, in the Littoral Region of Cameroon, during the 1950s. It emerged from local Duala musical and dance practices, particularly the dance known as kossa. The coastal location of Douala encouraged musical exchanges through imported recordings, radio broadcasts, migration and contact with other Atlantic musical traditions. Emmanuel Nelle Eyoum is widely identified as an important pioneer who introduced the name Makossa through his musical performances at the Flambeau Bar in Douala. The group Négro Styl helped popularise the style in other Cameroonian cities from 1958. Makossa subsequently became one of the country's most internationally recognised popular-music genres, particularly following the success of Manu Dibango's Soul Makossa in the 1970s.",
+
+      classificationDescription:
+        "Modern Cameroonian urban popular dance music developed in Douala during the 1950s. It combines local Duala musical traditions with highlife, rumba, beguine, Latin American rhythms and other international influences.",
+
+      references: [
+        {
+          text:
+            "Nganso, G. A. N. (2020). Makossa. Transatlantic Cultures. Published March 27, 2020.",
+
+          url:
+            "https://transatlantic-cultures.org/en/records/makossa/",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Research article identifying Douala as the birthplace of Makossa in the 1950s. Discusses its Duala origins, Atlantic musical influences, Emmanuel Nelle Eyoum's contribution and international development."
+        },
+        {
+          text:
+            "DeLancey, M. D., Mbuh, R. N. & DeLancey, M. W. (2010). Historical Dictionary of the Republic of Cameroon. 4th edition. Scarecrow Press.",
+
+          url:
+            "https://shcas.shnu.edu.cn/_upload/article/files/0e/08/4b0564f84fd9b9a65bde70ec5e4a/67ccaabe-3afc-4fb2-9df9-b7b27b0ebc0a.pdf",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Historical reference work documenting Makossa's origins among the Duala of the Littoral Region, its development from the kossa dance and important associated musicians."
+        }
+      ]
+    },
+
+    // 2. Bikutsi
+
+    {
+      name: "Bikutsi",
+      type: "modern",
+      classification: "modern_beti_dance_music",
+      originStatus: "strong",
+
+      description:
+        "Bikutsi is a modern Cameroonian popular-music genre developed from traditional musical and dance practices of the Beti and Ewondo communities of central Cameroon. Its characteristic sound includes energetic rhythmic patterns, repetitive melodies, expressive vocals and strongly accented dance rhythms. Traditional forms involved women's collective singing, clapping, foot-stamping and dancing. Modern Bikutsi arrangements incorporate electric guitars, bass guitars, keyboards, drums and other contemporary instruments. Its dance style is particularly associated with energetic movements of the feet, shoulders and hips. Important musicians associated with its development and popularisation include Anne-Marie Nzie, Messi Martin, Les Têtes Brûlées, Jean-Marie Ahanda and K-Tino.",
+
+      origin:
+        "Bikutsi developed from the traditional musical practices of the Beti and Ewondo communities living in central Cameroon, particularly around Yaoundé. Its roots include women's traditional song-and-dance performances, in which women gathered to sing, clap, stamp their feet and express social experiences through music. During the twentieth century, these traditional musical practices were adapted into modern popular music. Anne-Marie Nzie was among the early recording pioneers during the 1940s. Messi Martin and other musicians contributed to the development of modern Bikutsi during the 1960s and 1970s. The genre gained considerable popularity during the 1980s, particularly through groups such as Les Têtes Brûlées, which introduced more prominent electric guitar arrangements and energetic performance styles.",
+
+      classificationDescription:
+        "Modern Cameroonian popular dance music developed from traditional Beti and Ewondo musical practices. It combines traditional women's song-and-dance rhythms with contemporary instruments, electric guitars, energetic vocals and distinctive dance movements.",
+
+      references: [
+        {
+          text:
+            "Brunner, A. (2021). Bikutsi: A Beti Dance Music on the Rise, 1970–1990. Equinox Publishing.",
+
+          url:
+            "https://equinoxonlinelibrary.com/book/54851/bikutsi",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Dedicated ethnographic and historical study of Bikutsi. Examines its roots in Beti musical traditions around Yaoundé, the development of modern Bikutsi during the 1970s and 1980s, and the musicians and social circumstances involved in its development."
+        },
+        {
+          text:
+            "DeLancey, M. D., Mbuh, R. N. & DeLancey, M. W. (2010). Historical Dictionary of the Republic of Cameroon. 4th edition. Scarecrow Press.",
+
+          url:
+            "https://shcas.shnu.edu.cn/_upload/article/files/0e/08/4b0564f84fd9b9a65bde70ec5e4a/67ccaabe-3afc-4fb2-9df9-b7b27b0ebc0a.pdf",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Documents Bikutsi's Beti and Ewondo origins, its traditional dance characteristics, early recordings by Anne-Marie Nzie and the contributions of later musicians."
+        },
+        {
+          text:
+            "Dueck, B. & Essele Essele, K. (2022). Authority, Deference, and Disregard in Catholic Liturgical Music in Central Cameroon. Ethnomusicology, 66(1), 21–50.",
+
+          url:
+            "https://doi.org/10.5406/21567417.66.1.04",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic research examining local musical idioms and the interaction between traditional and contemporary music-making in central Cameroon. It also documents the relationship between popular Bikutsi styles and traditional Beti musical practices."
+        }
+      ]
+    },
+
+    // 3. Assiko
+
+    {
+      name: "Assiko",
+      type: "traditional",
+      classification: "traditional_bassa_dance_music",
+      originStatus: "strong",
+
+      description:
+        "Assiko is a traditional Cameroonian dance and musical rhythm associated with the Bassa (Basaa) people of the Centre and Littoral regions. Its performances combine singing, rhythmic guitar playing, percussion and energetic dancing. The guitar is a central instrument and is accompanied by percussion, bottle sounds and other rhythmic elements. Traditional performances may also include whistles and coordinated movements led by a dance leader. The name is associated with Bassa words referring to the earth and the foot, reflecting the dance's connection with movement and the ground. Jean Bikoko Aladin was an important musician who helped develop and popularise its modern performance style.",
+
+      origin:
+        "Assiko is associated with the Bassa communities of southern Cameroon, particularly in the Centre and Littoral regions. It is a traditional dance and musical practice that developed within Bassa cultural life. Its name is connected to Bassa expressions referring to the earth or ground and the foot. The guitar became an important instrument in its musical development, although the introduction of the guitar reflects external musical influences rather than an exclusively indigenous instrument tradition. During the twentieth century, Assiko developed into a more stylised musical and performance form. Jean Bikoko Aladin played an important role in popularising the style through his guitar playing, singing and compositions. The tradition remains associated with Bassa cultural identity and community celebrations.",
+
+      classificationDescription:
+        "Traditional Cameroonian Bassa dance music originating within the cultural traditions of the Bassa communities of the Centre and Littoral regions. It combines singing, guitar playing, percussion, rhythmic bottle sounds and coordinated dancing.",
+
+      references: [
+        {
+          text:
+            "Ngo-Njami-Auscher, J. (2003). Les Assiko Bassa. In Le merveilleux en Afrique noire. Cité de la musique, programme for 22–26 January 2003, pp. 30–31.",
+
+          url:
+            "https://pad.philharmoniedeparis.fr/download.ashx?id=CMTN20030122145209&typedoc=CMTN",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Dedicated cultural documentation of Assiko Bassa. Explains its Bassa identity, name, relationship with the earth and feet, guitar accompaniment, percussion, bottle sounds, dance performance and Jean-Aladin Bikoko's contribution."
+        },
+        {
+          text:
+            "Institut National de la Statistique du Cameroun (2024). Annuaire Statistique de la Région du Littoral. Edition 2024. Table 13-8: Danses traditionnelles de la région du Littoral avec leurs ethnies d'appartenance.",
+
+          url:
+            "https://ins-cameroun.cm/wp-content/uploads/2025/07/Annuaire-statistique-du-Littoral-ed_2024_VF-1-1.pdf",
+
+          kind: "government",
+          verified: true,
+
+          note:
+            "Official Cameroonian statistical publication listing Assiko as a traditional dance belonging to the Bassa people in the Littoral Region."
+        },
+        {
+          text:
+            "DeLancey, M. D., Mbuh, R. N. & DeLancey, M. W. (2010). Historical Dictionary of the Republic of Cameroon. 4th edition. Scarecrow Press.",
+
+          url:
+            "https://shcas.shnu.edu.cn/_upload/article/files/0e/08/4b0564f84fd9b9a65bde70ec5e4a/67ccaabe-3afc-4fb2-9df9-b7b27b0ebc0a.pdf",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Identifies Assiko as a traditional musical rhythm of the Bassa people and discusses Jean Bikoko's role in its popularisation."
+        }
+      ]
+    },
+// 4. Bend-skin
+
+    {
+      name: "Bend-skin",
+      type: "modern",
+      classification: "modern_bamileke_popular_dance_music",
+      originStatus: "strong",
+
+      description:
+        "Bend-skin is a modern Cameroonian popular dance-music style associated with the Bamiléké communities of western Cameroon, particularly Bangangté and the Medumba-speaking population. It emerged as a recognisable musical style during the early 1990s. Its musical characteristics include energetic dance rhythms, drums, maracas and vocal performances that combine singing and rhythmic speech or rap. Traditional performances use relatively simple percussion arrangements, while contemporary versions may incorporate modern instruments and recording techniques. Its associated dance involves bending the upper body forward and performing quick, energetic steps. Bend-skin is closely related to the musical environment of Mangambeu but developed into a distinct popular style.",
+
+      origin:
+        "Bend-skin emerged in western Cameroon, particularly within the Bamiléké musical environment associated with Bangangté in the Ndé Department. Mathias Eric Owona Nguini's 1995 research identifies Bend-skin as a new musical rhythm from the Bamiléké region that emerged around 1993–1994. Its development occurred during a period of economic and political change in Cameroon. The style is associated with earlier Bamiléké musical practices, particularly Mangambeu, while also incorporating newer urban popular-music characteristics. The singer André-Marie Talla and the group Kouchouam Mbada are associated with its popularisation. Its development demonstrates how a locally rooted musical tradition evolved into a modern popular dance style.",
+
+      classificationDescription:
+        "Modern Cameroonian popular dance music developed from Bamiléké musical traditions in western Cameroon during the early 1990s. It combines local rhythmic practices, percussion, energetic dancing and contemporary vocal performance.",
+
+      references: [
+        {
+          text:
+            "Owona Nguini, M. E. (1995). La controverse bikutsi-makossa: musique, politique et affinités régionales au Cameroun (1990-1994). L'Afrique politique, 2, 267–276.",
+
+          url:
+            "https://africabib.org/rec.php?DB=p&RID=152206612",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "The bibliographic record and abstract identify Bend-skin as a new rhythm originating in the Bamiléké region of western Cameroon around 1993–1994. The accessible record is an academic bibliography rather than the complete article."
+        },
+        {
+          text:
+            "Jo-Keeling, S. R. (2011). Musicking Tradition in Place: Participation, Values, and Banks in Bamiléké Territory. PhD dissertation, University of Michigan.",
+
+          url:
+            "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/84451/skeeling_1.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Doctoral ethnographic research conducted in Bangangté. Examines Bend-skin as a musical practice, its relationship with traditional Bamiléké music, its instruments and its status as a relatively recent traditional musical form."
+        },
+        {
+          text:
+            "Kamtchueng, L. M. M. (2019). Influence of CPE on French. Journal of Foreign Language and Culture, 7(1).",
+
+          url:
+            "https://jflcc.thebrpi.org/journals/jflcc/Vol_7_No_1_June_2019/2.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Linguistic research documenting Bend-skin as a dance and music style originating among the Medumba-speaking people of the West Region of Cameroon. This supports its regional association rather than its detailed musical history."
+        }
+      ]
+    },
+
+    // 5. Mangambeu
+
+    {
+      name: "Mangambeu",
+      type: "traditional",
+      classification: "traditional_bamileke_instrumental_and_dance_music",
+      originStatus: "strong",
+
+      description:
+        "Mangambeu is a traditional Cameroonian musical and dance practice associated with the Bamiléké communities of western Cameroon, particularly Bangangté in the Ndé Department. Its performances combine instrumental music, singing and dancing. Traditional ensembles use large lamellophones known locally as loŋə or kalimbas, together with bamboo percussion, drums and rattles. The lamellophones are played using the fingers and produce interlocking melodic and rhythmic patterns. Performances commonly involve communal singing and coordinated dancing with short steps and expressive body movements. The repertoire may accompany funerals, celebrations, births, marriages and other important community events. Modern versions have incorporated electric guitars, bass and other contemporary instruments.",
+
+      origin:
+        "Mangambeu originated around Bangangté in the Ndé Department of western Cameroon, within the musical traditions of the Bamiléké communities. Ethnographic research by Simon Robert Jo-Keeling documents its practice among Bangangté musical associations and identifies its traditional instruments and performance organisation. The tradition is deeply connected to local community life, musical associations, ceremonies and the maintenance of social relationships. Its modern popular form developed further during the twentieth century through musicians such as Pierre Didy Tchakounté, who combined traditional instruments including the sanza and balafon with electric guitars, bass, drums and other contemporary instruments. Stories connecting the genre's invention to a particular funeral celebration exist, but the precise circumstances and origin of its name should be treated as traditional accounts rather than conclusively established history.",
+
+      classificationDescription:
+        "Traditional Bamiléké musical and dance practice originating around Bangangté in western Cameroon. Its traditional form features lamellophones, bamboo percussion, communal singing and dancing, while modern arrangements incorporate amplified instruments.",
+
+      references: [
+        {
+          text:
+            "Jo-Keeling, S. R. (2011). Musicking Tradition in Place: Participation, Values, and Banks in Bamiléké Territory. PhD dissertation, University of Michigan.",
+
+          url:
+            "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/84451/skeeling_1.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Detailed ethnographic study of Mangambeu in Bangangté. Examines its traditional and modern forms, musical associations, lamellophones, bamboo percussion, tuning practices, rhythmic organisation and community functions."
+        },
+        {
+          text:
+            "Echu, G. (2003). Multilingualism as a Resource: The Lexical Appropriation of Cameroon Indigenous Languages by English and French. TRANS: Internet-Zeitschrift für Kulturwissenschaften, No. 13.",
+
+          url:
+            "https://www.inst.at/trans/13Nr/echu13.htm",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Cameroonian linguistic and cultural research identifying Mangambeu as a musical rhythm and dance originating among the Bangangté people of western Cameroon."
+        },
+        {
+          text:
+            "Seck, N. (2007; updated 2020). Pierre Didy Tchakounté. Afrisson.",
+
+          url:
+            "https://www.afrisson.com/pierre-didy-tchakounte-760/",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Documents Pierre Didy Tchakounté's contribution to modern Mangambeu and his combination of traditional African instruments with electric guitars, bass, keyboards and other contemporary instruments."
+        }
+      ]
+    },
+
+    // 6. Ambasse bey
+
+    {
+      name: "Ambasse bey",
+      type: "traditional",
+      classification: "traditional_duala_coastal_music_and_dance",
+      originStatus: "strong",
+
+      description:
+        "Ambasse bey, also written as Ambass-bey or Ambasibé, is a traditional Cameroonian musical and dance practice associated with the Duala people and the wider Sawa coastal communities of the Littoral Region. It belongs to the traditional musical heritage of the Douala area and formed part of the local musical environment from which modern Makossa developed. Historical descriptions associate it with guitar-based music, lively rhythms and social dancing. Its performances were connected with community celebrations and other social occasions. The style became less prominent following the rise of Makossa during the twentieth century, although it remains part of the historical musical heritage of coastal Cameroon.",
+
+      origin:
+        "Ambasse bey developed within the musical traditions of Cameroon's Littoral Region and is particularly associated with the Duala people of Douala. George Echu's 2003 research identifies ambasibé as traditional music and dance belonging to the Duala community. The style became popular in the Douala area during the twentieth century and contributed to the musical influences that shaped Makossa. The Historical Dictionary of the Republic of Cameroon specifically identifies Ambasse bey among the musical influences on Makossa. Although the Cameroonian and Duala cultural association is supported, the precise date of its invention, the origin of its name and the identity of its first creator have not been conclusively established.",
+
+      classificationDescription:
+        "Traditional Cameroonian coastal music and dance associated with the Duala people of the Littoral Region. It forms part of the musical heritage that influenced the development of modern Makossa.",
+
+      references: [
+        {
+          text:
+            "Echu, G. (2003). Multilingualism as a Resource: The Lexical Appropriation of Cameroon Indigenous Languages by English and French. TRANS: Internet-Zeitschrift für Kulturwissenschaften, No. 13.",
+
+          url:
+            "https://www.inst.at/trans/13Nr/echu13.htm",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Identifies ambasibé as traditional music and dance belonging to the Duala people. Provides direct evidence of the genre's association with a Cameroonian coastal community."
+        },
+        {
+          text:
+            "DeLancey, M. D., Mbuh, R. N. & DeLancey, M. W. (2010). Historical Dictionary of the Republic of Cameroon. 4th edition. Scarecrow Press.",
+
+          url:
+            "https://shcas.shnu.edu.cn/_upload/article/files/0e/08/4b0564f84fd9b9a65bde70ec5e4a/67ccaabe-3afc-4fb2-9df9-b7b27b0ebc0a.pdf",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Historical reference work identifying Ambasse bey as one of the musical influences on Makossa, which developed in Douala during the 1950s."
+        }
+      ]
+    },
+     // 7. Njang
+
+    {
+      name: "Njang",
+      type: "traditional",
+      classification: "traditional_regional_dance",
+      originStatus: "strong",
+
+      description:
+        "Njang is a traditional dance associated with the North-West Region of Cameroon, particularly documented among the Akum community. It forms part of the traditional cultural and performing arts of the Cameroonian Grassfields. The dance is associated with community celebrations, cultural gatherings and ceremonial occasions. Research from the Belo area also documents Njang as an important traditional dance performed during cultural events and public ceremonies. Traditional musical practices in the region use instruments such as drums, xylophones, flutes and rattles. However, the available sources do not establish a fixed instrumental arrangement exclusive to Njang.",
+
+      origin:
+        "Njang is documented as a traditional dance of the Akum community in the North-West Region of Cameroon. George Echu's 2003 research explicitly identifies Njang as an Akum dance from this region. Additional documentation from the University of Yaoundé I records Njang as a traditional dance practised in Belo Subdivision, Boyo Division, within the wider North-West cultural area. These sources establish its association with Cameroonian Grassfields communities. However, they do not establish a precise historical date of origin, an individual creator or a complete account of its early development. The name is also used in references to other North-West musical and cultural practices, so different Njang traditions should not automatically be treated as identical.",
+
+      classificationDescription:
+        "Traditional Cameroonian regional dance associated with the Akum community and the North-West Region. It forms part of the Grassfields performing arts and is documented in community celebrations and cultural ceremonies.",
+
+      references: [
+        {
+          text:
+            "Echu, G. (2003). Multilingualism as a Resource: The Lexical Appropriation of Cameroon Indigenous Languages by English and French. TRANS: Internet-Zeitschrift für Kulturwissenschaften, No. 13.",
+
+          url:
+            "https://www.inst.at/trans/13Nr/echu13.htm",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Explicitly identifies Njang as an Akum dance from the North-West Region of Cameroon. Provides direct evidence of its community and geographical association."
+        },
+        {
+          text:
+            "Komtangi, B. B. (2016). The Exploitation of Touristic Resources in Belo Sub Division: Constraints and Prospects. Postgraduate Diploma dissertation, University of Yaoundé I, Higher Teacher Training College, Department of Geography.",
+
+          url:
+            "https://dicames.online/jspui/bitstream/20.500.12177/5288/1/ENS_2016_mem_0149.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "University dissertation based on research in Belo Subdivision. Documents Njang as a traditional dance, describes its place in local cultural events and identifies traditional regional instruments used in the wider musical environment."
+        }
+      ]
+    },
+  ]
+},
+
+{
+  name: "Central African Republic",
+  genres: [
+
+    // 1. Zokela
+
+    {
+      name: "Zokela",
+      type: "modern",
+      classification: "modern_traditional_popular_music",
+      originStatus: "strong",
+
+      description:
+        "Zokela is a modern Central African musical style developed by musicians from the Lobaye region and popularised by the Zokela band in Bangui during the early 1980s. It is characterised by electric guitar arrangements, bass guitar, drum kits, glass-bottle percussion and vocal techniques influenced by traditional musical practices of the Lobaye region. Its distinctive sound combines modern dance-band arrangements with traditional ceremonial rhythms, BaAka and Mbati yodeling techniques, the n'gombi harp and the montengene dance. The style is an example of modern traditional music, combining local cultural elements with contemporary popular music. The band Zokela and its leader Kaïda Monganga are important figures associated with its development.",
+
+      origin:
+        "Zokela developed in the Central African Republic through the work of musicians associated with the Lobaye region. During the late 1970s and early 1980s, the decline of established Bangui orchestras created opportunities for younger musicians to develop new musical approaches. The group Zokela emerged from this environment, incorporating traditional ceremonial music and dance from their native Lobaye region into modern guitar-based popular music. According to Luke Fowlie's 2019 research in The SAGE International Encyclopedia of Music and Culture, the group described its style as modern traditional music. Its musical characteristics include BaAka and Mbati yodeling, the n'gombi harp tradition and the montengene dance. The group helped establish Zokela as a recognisable Central African musical identity. Its development is therefore strongly associated with the Central African Republic, particularly the Lobaye region and Bangui.",
+
+      classificationDescription:
+        "Modern Central African popular music combining contemporary electric guitar and percussion arrangements with traditional vocal, instrumental and dance elements from the Lobaye region.",
+
+      references: [
+        {
+          text:
+            "Fowlie, L. (2019). Central African Republic: Modern and Contemporary Performance Practice. In J. Sturman (Ed.), The SAGE International Encyclopedia of Music and Culture, pp. 486–489. SAGE Publications.",
+
+          url:
+            "https://doi.org/10.4135/9781483317731.n148",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic encyclopedia chapter documenting Zokela's emergence after the decline of Bangui's established orchestras, its development as modern traditional music, its Lobaye cultural influences, musical instruments, vocal techniques and the contribution of Kaïda Monganga."
+        },
+        {
+          text:
+            "Kisliuk, M. R. (1998). Seize the Dance! BaAka Musical Life and the Ethnography of Performance. Oxford University Press.",
+
+          url:
+            "https://academic.oup.com/book/49277",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Ethnomusicological research based on fieldwork among BaAka communities in the Lobaye region. Documents the relationship between Zokela's modern performances and traditional ceremonial and funeral dance music, including recordings of Zokela Original."
+        }
+      ]
+    },
+
+    // 2. Aka polyphonic singing
+
+    {
+      name: "Aka polyphonic singing",
+      type: "traditional",
+      classification: "traditional_vocal_polyphony",
+      originStatus: "shared",
+
+      description:
+        "Aka polyphonic singing is a traditional vocal musical practice of the Aka people of Central Africa, particularly documented among communities in the south-western Central African Republic and neighbouring Republic of the Congo. It is characterised by complex interweaving vocal melodies, contrapuntal polyphony, rhythmic repetition, improvisation and overlapping vocal patterns. Performances commonly involve four interlocking vocal parts, with singers continuously varying their melodies and rhythms. Music and dance accompany important community activities and ceremonies, including hunting, funerals and the inauguration of new encampments. Traditional instruments include the enzeko drum, the geedale-bagongo harp and the mbela single-string musical bow. The music is transmitted orally across generations and plays an important role in community identity, social organisation and cultural knowledge.",
+
+      origin:
+        "Aka polyphonic singing developed within the cultural traditions of Aka communities in the tropical forest regions of Central Africa. The tradition is particularly well documented among Aka communities in the south-western Central African Republic, although Aka populations and their musical traditions also extend into neighbouring Republic of the Congo. UNESCO's documentation identifies the south-western Central African Republic as an important location for this musical heritage and recognises its distinctive four-part vocal polyphony. The tradition is maintained through oral transmission, collective participation and musical performances associated with hunting, funerals and other community ceremonies. Because Aka communities live across national borders, this tradition should be documented as shared regional heritage rather than an exclusively Central African Republic invention.",
+
+      classificationDescription:
+        "Traditional Central African vocal music characterised by complex four-part polyphony, improvisation, interlocking melodies and communal performance among Aka communities in the Central African Republic and neighbouring Republic of the Congo.",
+
+      references: [
+        {
+          text:
+            "UNESCO (2008). Polyphonic Singing of the Aka Pygmies of Central Africa. Representative List of the Intangible Cultural Heritage of Humanity, originally proclaimed in 2003.",
+
+          url:
+            "https://ich.unesco.org/en/RL/polyphonic-singing-of-the-aka-pygmies-of-central-africa-00082",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Official UNESCO heritage documentation describing the Aka communities of south-western CAR, four-part contrapuntal polyphony, improvisation, ritual functions, oral transmission and traditional instruments."
+        },
+        {
+          text:
+            "UNESCO (2004–2008). Action Plan for the Safeguarding and Revitalization of the Oral Tradition of the Aka Pygmies of the Central African Republic.",
+
+          url:
+            "https://ich.unesco.org/en/projects/action-plan-for-the-safeguarding-and-revitalization-of-the-oral-tradition-of-the-aka-pygmies-of-the-central-african-republic-00014",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Documents the shared cultural presence of Aka communities in the Central African Republic and Republic of the Congo and the importance of polyphonic songs in hunting, life-cycle rituals and community identity."
+        },
+        {
+          text:
+            "Kisliuk, M. R. (1998). Seize the Dance! BaAka Musical Life and the Ethnography of Performance. Oxford University Press.",
+
+          url:
+            "https://academic.oup.com/book/49277",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Ethnomusicological field research documenting BaAka musical traditions, polyphonic singing, yodeling, dance, social contexts and oral transmission in the Lobaye region of the Central African Republic."
+        }
+      ]
+    },
+
+    // 3. Aka yodeling (Central African Republic)
+
+    {
+      name: "Aka yodeling (Central African Republic)",
+      type: "traditional",
+      classification: "traditional_vocal_technique",
+      originStatus: "shared",
+
+      description:
+        "Aka yodeling is a traditional vocal technique associated with Aka (BaAka) communities of the Central African Republic. It involves rapid changes between contrasting vocal registers, producing distinctive high and low sounds within musical performances. Yodeling is integrated into the wider Aka vocal tradition and contributes to its complex polyphonic and contrapuntal structures. Performers combine vocal register changes with repeated melodic patterns, improvisation and interlocking vocal parts. The technique is associated with communal singing and traditional musical performances, including ceremonies and dances. It is also documented among other Central African forest communities, including the Baka people of Cameroon, although the musical traditions and terminology of these communities are distinct.",
+
+      origin:
+        "Aka yodeling developed within the traditional vocal practices of Aka communities in the forest regions of Central Africa, including the south-western Central African Republic. It forms part of the wider Aka musical system, in which singers use contrasting vocal registers, improvisation and polyphonic techniques to create complex musical patterns. Ethnomusicologist Susanne Fürniss's 2021 research examines Aka yodeling in the Central African Republic alongside Baka yodeling in Cameroon. Her research demonstrates that these are distinct musical traditions belonging to different communities, even though they share some broad vocal characteristics. The practice should therefore be classified as shared Central African regional heritage, with the Aka form specifically documented in the Central African Republic.",
+
+      classificationDescription:
+        "Traditional Central African vocal technique associated with Aka communities in the Central African Republic. It uses contrasting vocal registers and improvisation within polyphonic singing and has related but distinct forms among neighbouring forest communities.",
+
+      references: [
+        {
+          text:
+            "Fürniss, S. (2021). Diyei and yeli: Yodeling in two musical cultures of Central Africa. AAWM Music and Nature, 1, 68–98.",
+
+          url:
+            "https://doi.org/10.5281/zenodo.5608397",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Peer-reviewed academic research comparing yodeling among Aka (BaAka) communities of the Central African Republic and Baka communities of Cameroon. Examines vocal techniques, counterpoint, social context and melodic variation."
+        },
+        {
+          text:
+            "Kisliuk, M. R. (1998). Seize the Dance! BaAka Musical Life and the Ethnography of Performance. Oxford University Press.",
+
+          url:
+            "https://academic.oup.com/book/49277",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Ethnomusicological fieldwork documenting BaAka vocal music, yodeling, polyphony and its relationship with dance and community life in the Lobaye region."
+        },
+        {
+          text:
+            "Fowlie, L. (2019). Central African Republic: Modern and Contemporary Performance Practice. In J. Sturman (Ed.), The SAGE International Encyclopedia of Music and Culture, pp. 486–489. SAGE Publications.",
+
+          url:
+            "https://doi.org/10.4135/9781483317731.n148",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Discusses the influence of BaAka and Mbati yodeling techniques on the modern traditional musical style developed by the Zokela group."
+        }
+      ]
+    },
+  ]
+},
+
+{
+  name: "Chad",
+  genres: [
+
+    // 1. Sai music
+
+    {
+      name: "Sai music",
+      type: "modern",
+      classification: "modern_southern_chadian_popular_music",
+      originStatus: "review",
+
+      description:
+        "Sai is a modern Chadian popular-music style associated with southern Chad. It developed from traditional southern Chadian rhythmic patterns and became part of the country's modern popular-music scene after independence. Its development reflects the interaction between regional musical traditions and contemporary popular music, including Congolese soukous influences. The style was popularised by the Chadian band Tibesti and is identified as a distinctive southern musical style. However, detailed documentation of its original instrumentation, earliest performers and precise historical development remains limited.",
+
+      origin:
+        "Sai is associated with southern Chad and the development of modern Chadian popular music following independence in 1960. Cultural documentation by Tchad Ma Culture describes Sai as a southern musical style built on rhythms from the south of the country and identifies the band Tibesti as an important force in its popularisation. The style developed within the broader environment of Chadian popular music, which also incorporated influences from neighbouring musical traditions, particularly Congolese soukous. Although its association with Chad is documented, the exact date of its creation, its original community of development and the identity of its founder have not been conclusively established. Its precise country-of-origin history therefore requires further scholarly verification.",
+
+      classificationDescription:
+        "Modern Chadian popular-music style associated with southern Chad. It draws on traditional southern rhythms and contemporary popular-music influences and was popularised by the band Tibesti.",
+
+      references: [
+        {
+          text:
+            "Tchad Ma Culture. Traditional music. Cultural documentation of Chadian musical traditions. Accessed November 2026.",
+
+          url:
+            "https://tchadmaculture.com/en/musique/traditionnelle/",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Identifies Sai as a popular southern Chadian musical style built on rhythms from southern Chad and names the band Tibesti as an important force in its popularisation. The website acknowledges that its historical documentation remains incomplete and cites Wikipedia among its background sources. It is therefore insufficient as sole evidence for a definitive origin date or founder."
+        }
+      ]
+    },
+
+    // 2. Chadian Sara music
+
+    {
+      name: "Chadian Sara music",
+      type: "traditional",
+      classification: "traditional_sara_community_music",
+      originStatus: "strong",
+
+      description:
+        "Chadian Sara music refers to the diverse traditional musical practices of Sara communities in southern and south-western Chad. It includes balafon and xylophone ensembles, drums, whistles, harps, traditional songs and communal dances. Its musical characteristics include interlocking rhythmic patterns, energetic percussion, collective performance and responsorial singing. The balafon is an important instrument in several Sara musical traditions and is frequently accompanied by drums. Different Sara communities maintain their own musical repertoires, dances and ceremonial practices. Music accompanies community celebrations, harvest activities, initiation ceremonies, funerals and other important social occasions. Historical recordings document distinct traditions including the Saye dance and the M'Belle dance of the Sara Kabba.",
+
+      origin:
+        "Sara musical traditions developed among Sara communities of southern Chad, particularly in the regions surrounding the Moyen-Chari and Logone areas. These communities maintain distinctive musical practices connected to their languages, cultural identities and community life. The 1966 Smithsonian Folkways collection Music of Chad documents a balafon orchestra, the Saye dance and the M'Belle dance of the Sara Kabba. Its original liner notes identify the balafon as particularly widespread in regions inhabited by Sara communities and describe its use alongside drums in traditional dance performances. Other recordings document musical traditions associated with the N'Gambaye communities of the Logone district. These historical recordings provide direct evidence of the musical diversity of southern Chad. Sara music should therefore be understood as an umbrella for several related but distinct community traditions rather than a single uniform genre.",
+
+      classificationDescription:
+        "Traditional musical practices of Sara communities in southern Chad, characterised by balafon and xylophone ensembles, percussion, communal singing, interlocking rhythms and ceremonial and social dancing.",
+
+      references: [
+        {
+          text:
+            "Dyer, E. G. & Dyer, W. G. (1966). Music of Chad. Ethnic Folkways Library, FE 4337. Recorded on location in Chad; edited by Charles Hofmann. Folkways Records.",
+
+          url:
+            "https://folkways-media.si.edu/docs/folkways/artwork/FW04337.pdf",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Original 1966 recording documentation produced in connection with the Department of Anthropology of the American Museum of Natural History. Includes descriptions of the Sara balafon orchestra, the Saye dance, the M'Belle dance of the Sara Kabba and the N'Gambaye guitar of the Logone district. Provides direct historical evidence of musical practices in southern Chad."
+        },
+        {
+          text:
+            "Smithsonian Folkways Recordings. Music of Chad. Ethnic Folkways Library, FE 4337.",
+
+          url:
+            "https://folkways.si.edu/music-of-chad/islamica-world/album/smithsonian",
+
+          kind: "specialist",
+          verified: true,
+
+          note:
+            "Official Smithsonian Folkways catalogue entry for the historical Chad music collection. Provides access to the recordings and identifies the instruments, dances and regional musical traditions represented."
+        },
+        {
+          text:
+            "Caron, R. (2007). Missionaries, Music, and Indigenization in Chad. Conrad Grebel Review, 25(1).",
+
+          url:
+            "https://uwaterloo.ca/grebel/publications/conrad-grebel-review/past-issues/cgr-vol-25-no-1-winter-2007",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic research documenting the development of locally composed Sara-language musical and liturgical repertoires in southern Chad, including the use of local musical idioms and the role of Chadian composers."
+        }
+      ]
+    },
+
+  ]
+}
 
 ];
