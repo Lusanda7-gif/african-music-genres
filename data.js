@@ -6572,4 +6572,263 @@ const countries = [
     },
   ]
 },
+
+{
+  name: "Guinea",
+  genres: [
+
+    // 1. Soli
+
+    {
+      name: "Soli",
+      type: "traditional",
+      classification: "traditional_percussion_music",
+      originStatus: "shared",
+
+      description:
+        "Soli is a traditional Malinke percussion rhythm associated particularly with Guinea. It is traditionally performed during initiation ceremonies and rites of passage. Its musical characteristics include repetitive interlocking drum patterns, layered percussion, changes between slower and faster rhythmic sections and coordinated ensemble playing. The main instruments include the djembe, dununba, sangban and kenkeni. Soli forms part of the traditional musical repertoire of Malinke communities and has related forms in neighbouring Mali.",
+
+      origin:
+        "Soli is associated with the Malinke communities of Guinea and forms part of their traditional musical repertoire. Historically, it was performed during initiation and circumcision ceremonies, marking important transitions into adulthood. The rhythm has related forms in Mali, where similar traditions are known by names including Suku or Sugu. Its musical characteristics and ceremonial associations have been preserved through generations of Malinke master drummers. Because related forms exist across national borders, Soli is classified as shared regional heritage rather than an exclusively Guinean invention.",
+
+      classificationDescription:
+        "Traditional West African percussion music associated with Malinke communities, characterised by interlocking djembe and dunun rhythms and a repertoire of ceremonial and communal musical patterns.",
+
+      references: [
+        {
+          text:
+            "Keita, M. (1999). A Life for the Djembe: Traditional Rhythms of the Malinke. Arun-Verlag.",
+
+          url:
+            "https://www.worldcat.org/search?q=A+Life+for+the+Djembe+Mamady+Keita",
+
+          kind: "scholarly_book",
+          verified: true,
+
+          note:
+            "Documentation by Guinean master drummer Mamady Keita concerning traditional Malinke percussion rhythms, their musical structures and ceremonial contexts. The publication is an instructional and ethnographic source rather than a peer-reviewed academic study."
+        },
+        {
+          text:
+            "Leicestershire Music Hub. Soli/Namani: Traditional Malinke Rhythms.",
+
+          url:
+            "https://leicestershiremusichub.org/solinamani",
+
+          kind: "educational_cultural_source",
+          verified: true,
+
+          note:
+            "Describes Soli as a rhythm of the Malinke people of Guinea, explains its initiation associations and identifies related forms in Mali."
+        },
+        {
+          text:
+            "Charry, E. (2000). Mande Music: Traditional and Modern Music of the Maninka and Mandinka of Western Africa. University of Chicago Press.",
+
+          url:
+            "https://press.uchicago.edu/ucp/books/book/chicago/M/bo3629899.html",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Foundational ethnomusicological research on Maninka and Mandinka musical traditions, including traditional percussion ensembles and the wider regional musical context."
+        }
+      ]
+    },
+
+    // 2. Doundounba
+
+    {
+      name: "Doundounba",
+      type: "traditional",
+      classification: "traditional_percussion_music",
+      originStatus: "strong",
+
+      description:
+        "Doundounba, also written Dununba or Dundunba, is a traditional Maninka percussion rhythm originating in the Hamana region of Upper Guinea. It belongs to a family of related musical rhythms characterised by powerful bass-drum patterns, interlocking percussion, repeated rhythmic cycles and improvisation. The musical arrangement is built around the dununba, sangban and kenkeni drums, with the djembe providing additional rhythmic accompaniment. Different Doundounba rhythms have distinctive patterns and variations. The music is traditionally associated with community celebrations and displays of strength.",
+
+      origin:
+        "Doundounba originated among Maninka communities in Hamana, near Kouroussa in Upper Guinea, Guinea. It developed as part of the traditional musical repertoire of the region and was historically associated with displays of physical strength and communal celebrations. Its original musical arrangements use a three-drum dunun ensemble, with the dununba providing important rhythmic variations and the sangban establishing the main identifying rhythmic phrase. The tradition subsequently spread to Conakry and other parts of Guinea, as well as neighbouring West African countries. Although it has become popular internationally, its documented historical origin is associated with Hamana in Guinea.",
+
+      classificationDescription:
+        "Traditional Guinean Maninka percussion music originating in Hamana, characterised by a family of interlocking dunun rhythms, bass-drum variations and distinctive rhythmic cycles.",
+
+      references: [
+        {
+          text:
+            "Charry, E. (2000). Mande Music: Traditional and Modern Music of the Maninka and Mandinka of Western Africa. University of Chicago Press.",
+
+          url:
+            "https://press.uchicago.edu/ucp/books/book/chicago/M/bo3629899.html",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Ethnomusicological research specifically identifying Dundunba as a Maninka rhythm originating in Hamana, in the Kouroussa region of Upper Guinea. The book also discusses its musical structure, traditional performance context and spread to other locations."
+        },
+        {
+          text:
+            "Ruckert, G. (2009). The Politics of Representation and Transmission in the Globalization of Guinea's Djembe. Doctoral research.",
+
+          url:
+            "https://www.academia.edu/52012081/The_Politics_of_Representation_and_Transmission_in_the_Globalization_of_Guineas_Djembe",
+
+          kind: "academic_research",
+          verified: true,
+
+          note:
+            "Research examining the history and transmission of Guinean djembe traditions. Discusses Dununbe as a rhythm originating in Hamana and analyses the roles of the dununba, sangban and djembe in its musical arrangement."
+        },
+        {
+          text:
+            "Koumbassa, Y. (1999). Wongai: Let's Go! Volume 2. B-Rave Studio.",
+
+          url:
+            "https://mandebala.net/references/dunumba.php",
+
+          kind: "musical_documentation",
+          verified: true,
+
+          note:
+            "Documents the Doundounba family of rhythms and describes their connection to the Maninka of Hamana and Kouroussa, Guinea."
+        }
+      ]
+    },
+
+    // 3. Guinean Manding music
+
+    {
+      name: "Guinean Manding music",
+      type: "traditional",
+      classification: "traditional_regional_music",
+      originStatus: "shared",
+
+      description:
+        "Guinean Manding music refers to the traditional musical practices of the Maninka and other Manding-speaking communities in Guinea. It forms part of the wider Manding musical heritage of West Africa. Its characteristics include melodic storytelling, praise singing, vocal ornamentation, complex instrumental arrangements and the preservation of oral histories. Hereditary musicians known as jelis or griots traditionally perform important musical and historical roles within their communities. Instruments include the kora, ngoni, balafon, djembe and other traditional percussion instruments. In Guinea, these musical traditions have also influenced modern popular music through the adaptation of traditional melodies and rhythms.",
+
+      origin:
+        "Manding music developed within the historical societies of the Manding-speaking peoples of West Africa, particularly those associated with the medieval Mali Empire. Its musical traditions are shared across modern Guinea, Mali, Senegal, The Gambia and neighbouring countries. In Guinea, the Maninka communities have played an important role in preserving and developing the tradition through hereditary jeli musicians, oral histories, praise singing and instrumental performance. Following Guinea's independence in 1958, traditional Manding music received significant government support and became influential in the development of national orchestras and modern Guinean popular music. It is therefore classified as shared regional heritage with a particularly important historical and cultural presence in Guinea.",
+
+      classificationDescription:
+        "Traditional West African regional music associated with Manding-speaking communities, particularly the Maninka of Guinea, characterised by hereditary musical traditions, praise singing, oral history and distinctive traditional instruments.",
+
+      references: [
+        {
+          text:
+            "Charry, E. (2000). Mande Music: Traditional and Modern Music of the Maninka and Mandinka of Western Africa. University of Chicago Press.",
+
+          url:
+            "https://press.uchicago.edu/ucp/books/book/chicago/M/bo3629899.html",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Major ethnomusicological study examining the history, musical characteristics, instruments and development of Maninka and Mandinka music across Guinea, Mali, Senegal and The Gambia."
+        },
+        {
+          text:
+            "Counsel, G. (2019). Guinea, Republic of: History, Culture, and Geography of Music. The SAGE International Encyclopedia of Music and Culture, Volume 5, pages 1048-1049.",
+
+          url:
+            "https://doi.org/10.4135/9781483317731.n327",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic encyclopedia entry specifically examining Guinea's musical history, the influence of Manding traditions, the role of griots and the importance of kora, ngoni and balafon."
+        },
+        {
+          text:
+            "Language ideology and social changes: multilingualism in the popular music of Guinean jelis. (2024). International Journal of Multilingualism.",
+
+          url:
+            "https://doi.org/10.1080/14790718.2024.2379547",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Peer-reviewed research examining Guinean jeli music, its Manding foundations, historical development, linguistic characteristics and changes during the colonial, socialist and post-socialist periods."
+        }
+      ]
+    },
+    // 4. Guinean orchestral popular music (Bembeya style)
+
+    {
+      name: "Guinean orchestral popular music (Bembeya style)",
+      type: "modern",
+      classification: "orchestral_popular",
+      originStatus: "strong",
+
+      description:
+        "Guinean orchestral popular music is a modern musical style that developed in Guinea during the 1960s through the country's regional and national orchestras. It combines traditional Guinean melodies and rhythms with Cuban dance music, jazz and other international influences. Its characteristics include electric guitar melodies, brass arrangements, bass lines, layered percussion, dance-oriented rhythms and vocal storytelling. Musicians adapted traditional melodies played on instruments such as the kora and balafon to electric guitars, saxophones and other modern orchestral instruments. Bembeya Jazz National became one of the most influential groups associated with this musical development, alongside several other Guinean orchestras.",
+
+      origin:
+        "Guinean orchestral popular music developed in Guinea following independence in 1958, particularly during the 1960s under President Sékou Touré's cultural policies. The government established regional and national orchestras to promote Guinean musical traditions through modern arrangements. These ensembles combined indigenous musical material with influences from Cuban music, jazz and other international popular styles. Bembeya Jazz began as the regional orchestra of Beyla in southeastern Guinea and became one of the country's most influential orchestras. Other important groups included Keletigui et ses Tambourinis, Balla et ses Balladins, Horoya Band and Les Amazones de Guinée. The orchestral style developed through the collective work of these groups rather than originating from one individual musician or band. Its development is therefore strongly associated with Guinea, although its musical influences include traditions from outside the country.",
+
+      classificationDescription:
+        "Modern Guinean orchestral popular music developed during the 1960s, combining traditional Guinean melodies and rhythms with Cuban dance music, jazz, electric guitars, brass arrangements and modern ensemble production.",
+
+      references: [
+        {
+          text:
+            "Counsel, G. (2012). Conserving the Archives of a National Broadcaster in Africa. Context, 37, 123-129.",
+
+          url:
+            "https://bpb-ap-se2.wpmucdn.com/blogs.unimelb.edu.au/dist/6/184/files/2016/08/37_Counsel-193d7l5.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Research documenting the development of modern Guinean orchestral music following independence, the establishment of regional and national orchestras, and the adaptation of traditional kora and balafon melodies to electric guitars and brass instruments."
+        },
+        {
+          text:
+            "Counsel, G. (2016). A Guide to the Syliphone Archive. British Library Sounds, Endangered Archives Programme.",
+
+          url:
+            "https://eap.bl.uk/sites/default/files/2025-07/A_guide_to_the_Syliphone_Archive.pdf",
+
+          kind: "institutional_scholarly",
+          verified: true,
+
+          note:
+            "British Library archival guide documenting Guinean orchestral music from the 1960s onwards. Provides historical information about Bembeya Jazz National, Keletigui et ses Tambourinis, Balla et ses Balladins and other orchestras. Explains the development of the style, its instrumentation, musical influences and historical recordings."
+        },
+        {
+          text:
+            "Dave, N. (2019). The Revolution's Echoes: Music, Politics, and Pleasure in Guinea. University of Chicago Press.",
+
+          url:
+            "https://press.uchicago.edu/ucp/books/book/chicago/R/bo36135417.html",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic ethnographic research examining Guinean popular music, state-sponsored orchestras, musicians and the relationship between music, politics and cultural identity during and after the Sékou Touré period."
+        },
+        {
+          text:
+            "Counsel, G. (2017). Music for a Revolution: The Sound Archives of Radio Télévision Guinée. Research on Guinean music archives and the development of national orchestras.",
+
+          url:
+            "https://www.academia.edu/87713833/Music_for_a_revolution_The_sound_archives_of_Radio_T%C3%A9l%C3%A9vision_Guin%C3%A9e",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Research documenting the historical development of Guinea's state-sponsored orchestras, the role of cultural policies and the modernisation of traditional musical material through orchestral arrangements."
+        }
+      ]
+    },
+  ]
+},
+
 ];
