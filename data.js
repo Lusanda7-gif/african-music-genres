@@ -7618,4 +7618,506 @@ const countries = [
 },
   ]
 },
+{
+  name: "Madagascar",
+  genres: [
+
+    // 1. Salegy
+
+    {
+      name: "Salegy",
+      type: "modern",
+      classification: "regional_popular_dance_music",
+      originStatus: "strong",
+
+      description:
+        "Salegy is a modern Malagasy popular dance-music genre originating in northern Madagascar, particularly among Sakalava and Tsimihety musical communities. It developed from older Malagasy musical and dance traditions, especially antsa, a form of collective singing associated with celebrations, possession ceremonies and ancestral worship. Modern Salegy is characterised by energetic, repetitive rhythms, commonly based on a fast triple or compound rhythmic structure, although its precise rhythmic interpretation varies among musicians. Its modern arrangements feature electric guitars, bass guitar, drum kits, keyboards and occasionally accordion, alongside influences from traditional Malagasy instruments such as the valiha and marovany. Singing is generally performed in Malagasy and frequently includes repeated refrains, collective choruses and call-and-response passages. Salegy music is associated with energetic dancing and social celebrations. Important musicians in its development and popularisation include Elisabeth Raliza, Freddy Ranarison and Eusèbe Jaojoby, who became one of its most internationally recognised performers. The genre developed through the contributions of numerous musicians and musical groups rather than a single individual.",
+
+      origin:
+        "Salegy originated in northern Madagascar among Sakalava and Tsimihety communities, developing from older regional Malagasy musical practices. Its historical roots are associated with antsa, traditional collective singing performed during ceremonial gatherings, ancestral worship and possession rituals. During the nineteenth century, the arrival and adoption of Western instruments, particularly the accordion, contributed to the transformation of these musical practices. The modern amplified form of Salegy emerged during the twentieth century, particularly in the 1950s and 1960s, when Malagasy musicians began incorporating electric guitars, bass and modern percussion into traditional rhythmic structures. The East Coast Folk Association helped popularise the modern sound through its recording of 'Viavy Rose' in 1959, while Freddy Ranarison and Los Matadores contributed to its subsequent development. Eusèbe Jaojoby later became one of the genre's most influential representatives. Although Salegy subsequently spread throughout Madagascar and incorporated influences from other Indian Ocean and African musical traditions, its distinctive musical identity and historical development are strongly associated with northern Madagascar. Its documented regional roots and development by multiple Malagasy musical communities provide strong evidence of its origin in Madagascar.",
+
+      classificationDescription:
+        "Modern Malagasy regional popular dance music originating in northern Madagascar, developed from traditional Sakalava and Tsimihety musical practices and characterised by energetic rhythms, electric instrumentation, collective singing and dance-oriented arrangements.",
+
+      references: [
+        {
+          text:
+            "Fuhr, J. (2010). Experiencing Rhythm: Contemporary Malagasy Music and Identity. PhD thesis, University of Southampton.",
+
+          url:
+            "https://eprints.soton.ac.uk/344774/1/thesis_Jenny_Fuhr.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Ethnomusicological doctoral research examining Salegy, its northern Malagasy origins, the relationship between traditional musical practices and modern popular music, and the different interpretations of its characteristic rhythms. Includes interviews with Malagasy musicians, including Eusèbe Jaojoby, discussing the genre's historical development and regional identity."
+        },
+        {
+          text:
+            "Ratafika, A. (2016). Salegy in Madagascar. Music In Africa, 14 January 2016.",
+
+          url:
+            "https://musicinafrica.net/magazine/salegy-madagascar",
+
+          kind: "cultural_research",
+          verified: true,
+
+          note:
+            "Detailed cultural and historical overview of Salegy documenting its traditional roots among Sakalava and Tsimihety communities, its relationship with antsa, the introduction of electric instruments, the development of modern Salegy and important pioneering musicians, including Elisabeth Raliza, Freddy Ranarison and Eusèbe Jaojoby."
+        },
+        {
+          text:
+            "Lavaine, B. (2010). Independence and Music: Madagascar, Land of Surfs and Salegy. Radio France Internationale (RFI).",
+
+          url:
+            "https://www1.rfi.fr/musiqueen/articles/128/article_8383.asp",
+
+          kind: "credible_music_journalism",
+          verified: true,
+
+          note:
+            "Historical music journalism documenting the emergence of modern Salegy, the contribution of Freddy Ranarison, the East Coast Folk Association's recording of 'Viavy Rose' in 1959 and the introduction of electric instruments into Malagasy popular music."
+        },
+        {
+          text:
+            "Danser Madagascar. (1994). Hommes et migrations, No. 1178, July 1994.",
+
+          url:
+            "https://www.persee.fr/doc/homig_1142-852x_1994_num_1178_1_2270",
+
+          kind: "academic_cultural_research",
+          verified: true,
+
+          note:
+            "Historical cultural research discussing Malagasy dance and music, the development of modern Salegy, the transformation of traditional instrumental practices through electrification and the contribution of Malagasy musicians to the genre."
+        }
+      ]
+    },
+// 2. Tsapiky
+
+    {
+      name: "Tsapiky",
+      type: "modern",
+      classification: "regional_popular_dance_music",
+      originStatus: "strong",
+
+      description:
+        "Tsapiky is a modern Malagasy popular-music and dance genre originating in southwestern Madagascar, particularly around Toliara and the Atsimo-Andrefana region. It is characterised by fast, repetitive rhythmic patterns, energetic electric guitar melodies, bass guitar, drum kits and extended instrumental passages. Traditional instruments and musical practices, including the kabosy and marovany, have influenced its development. Modern Tsapiky performances frequently feature electric guitars playing interlocking melodic patterns, with instrumental improvisation and repeated rhythmic sections designed for dancing. Singing and lyrics have also become important, addressing relationships, everyday experiences, social issues and ancestral traditions. Tsapiky is performed at weddings, funerals, circumcision ceremonies, village celebrations and dance gatherings known as bals-poussière. Its development involved numerous regional musicians and musical groups rather than a single inventor.",
+
+      origin:
+        "Tsapiky originated in the Toliara region of southwestern Madagascar during the 1970s. Its development is associated with local musical communities and the interaction between traditional Malagasy ceremonial music and modern African popular music. Ethnomusicologist Julien Mallet documents its emergence as a youth musical movement combining local traditions with influences from South African popular music circulated through radio broadcasts and recordings. Musicians incorporated electric guitars, amplified instruments and modern rhythmic arrangements into existing Malagasy musical practices. The genre developed through rural celebrations, ancestral ceremonies, cassette recordings and village dance gatherings. It subsequently spread throughout southwestern Madagascar and reached national and international audiences. Its documented development in Toliara and its strong association with southwestern Malagasy communities provide strong evidence of its origin in Madagascar.",
+
+      classificationDescription:
+        "Modern southwestern Malagasy regional popular dance music originating in Toliara, characterised by fast repetitive rhythms, amplified electric guitars, bass, percussion, instrumental improvisation and influences from traditional village and ceremonial music.",
+
+      references: [
+        {
+          text:
+            "Mallet, J. (2009). Le Tsapiky, une jeune musique de Madagascar : Ancêtres, cassettes et bals-poussière. Paris: Karthala.",
+
+          url:
+            "https://www.documentation.ird.fr/hor/fdi:010048520",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Major ethnomusicological study examining Tsapiky's origins and development in southwestern Madagascar. Documents its relationship with ancestral traditions, cassette recordings, village dance gatherings and the influence of African popular music."
+        },
+        {
+          text:
+            "Mallet, J. (2005). Tsapiky: The Youth Music of Toliara. European Conference on African Studies.",
+
+          url:
+            "https://www.aegis-eu.org/archive/ecas2005/abstractbook.pdf",
+
+          kind: "academic_conference",
+          verified: true,
+
+          note:
+            "Academic conference research identifying Tsapiky as a musical genre developed in the Toliara region from the 1970s. Discusses its combination of local traditions and South African popular music and its role in regional cultural identity."
+        },
+        {
+          text:
+            "UNESCO. (2025). Tsapiky, rhythm and musical style characteristic of the South-West region of Madagascar. Representative List of the Intangible Cultural Heritage of Humanity.",
+
+          url:
+            "https://ich.unesco.org/en/RL/tsapiky-rhythm-and-musical-style-characteristic-of-the-south-west-region-of-madagascar-02272",
+
+          kind: "international_institutional",
+          verified: true,
+
+          note:
+            "Official UNESCO documentation confirming Tsapiky's southwestern Malagasy identity, musical characteristics, instruments, ceremonial functions and community transmission. Inscribed in 2025."
+        }
+      ]
+    },
+
+    // 3. Hiragasy
+
+    {
+      name: "Hiragasy",
+      type: "traditional",
+      classification: "traditional_musical_theatre",
+      originStatus: "strong",
+
+      description:
+        "Hiragasy, also known as Hira Gasy, is a traditional Malagasy musical theatre and performing-art genre originating in the Central Highlands, particularly among the Merina communities. It combines collective singing, instrumental music, dance, theatrical storytelling, public speaking and dramatic performance. Performances are organised by groups known as tarika, which include singers, dancers, actors and instrumentalists. Traditional performances generally involve formal greetings, speeches, storytelling, songs and dances. Instruments include drums, the lokanga bowed string instrument, the sodina flute and other percussion instruments. European-derived instruments, including trumpets and violins, have also become part of modern troupe arrangements. The performances commonly communicate moral lessons, social responsibilities, historical knowledge, community values and political messages. Performers wear distinctive colourful costumes and use coordinated movements and expressive gestures. Hiragasy is performed during village festivals, public celebrations and other community gatherings. It is maintained through numerous hereditary and community-based performance troupes rather than a single performer.",
+
+      origin:
+        "Hiragasy originated in the Central Highlands of Madagascar among the Merina communities. Its historical development is associated with the late eighteenth and early nineteenth centuries and the reign of King Andrianampoinimerina, who used musical performers and public entertainers to attract audiences for royal speeches and announcements. These early performances developed into organised groups combining music, dance, public speaking and theatrical storytelling. During the nineteenth century, Hiragasy became increasingly established as a popular form of public entertainment and communication. The tradition subsequently developed through interactions with Christianity, European musical influences and changing political conditions during the French colonial period. Hiragasy troupes became important for communicating information to rural populations while also expressing Malagasy cultural identity and social concerns. The genre spread throughout the Central Highlands and became particularly associated with farming communities and rural celebrations. Its historical connection with Merina society and its intergenerational transmission through multiple performance groups provide strong evidence of its Malagasy origin.",
+
+      classificationDescription:
+        "Traditional Malagasy musical theatre originating in the Central Highlands, characterised by collective singing, dramatic storytelling, public speaking, traditional and adapted instruments, coordinated dancing and performances by organised community troupes.",
+
+      references: [
+        {
+          text:
+            "UNESCO. (2023). Hiragasy, a performing art of the Central Highlands of Madagascar. Representative List of the Intangible Cultural Heritage of Humanity.",
+
+          url:
+            "https://ich.unesco.org/en/RL/hiragasy-a-performing-art-of-the-central-highlands-of-madagascar-01740",
+
+          kind: "international_institutional",
+          verified: true,
+
+          note:
+            "Official UNESCO documentation confirming Hiragasy as a traditional performing art originating in the Central Highlands. Describes its combination of song, dance and speech, performance structure, instruments, historical communication role and transmission through families and community troupes."
+        },
+        {
+          text:
+            "Edkvist, I. (1997). The Performance of Tradition: An Ethnography of Hira Gasy Popular Theatre in Madagascar. Stockholm University.",
+
+          url:
+            "https://search.worldcat.org/search?q=The+Performance+of+Tradition+An+Ethnography+of+Hira+Gasy",
+
+          kind: "university_research",
+          verified: true,
+
+          note:
+            "Ethnographic research examining Hiragasy as a Malagasy popular theatre tradition, including its historical development, performance conventions, theatrical organisation and relationship with Merina cultural identity."
+        },
+        {
+          text:
+            "UNESCO. (2023). Decision of the Intergovernmental Committee: 18.COM 8.b.42.",
+
+          url:
+            "https://ich.unesco.org/en/decisions/18.COM/8.B.42",
+
+          kind: "international_institutional",
+          verified: true,
+
+          note:
+            "Official inscription decision documenting Hiragasy's Central Highlands origin, community transmission, importance among rural communities and role in preserving Malagasy history and cultural values."
+        }
+      ]
+    },
+
+    // 4. Beko
+
+    {
+      name: "Beko",
+      type: "traditional",
+      classification: "traditional_vocal_music",
+      originStatus: "strong",
+
+      description:
+        "Beko is a traditional Malagasy vocal-music genre strongly associated with the Antandroy and Mahafaly communities of southern Madagascar, particularly the Androy region. It is characterised by expressive, highly ornamented singing, improvisation and two- or three-part a cappella polyphony. Performances are generally led by specialist singers known as mpibeko, who improvise melodies and lyrics while other singers respond with interweaving vocal parts. The singing commonly features high-register, nasal and tremulous vocal techniques. Traditional Beko is predominantly performed without instrumental accompaniment, although some contemporary performances incorporate instruments such as the lokanga, a traditional bowed string instrument, and the kabosy, a small Malagasy lute. Its lyrics frequently recount family genealogies, the lives and achievements of deceased individuals, ancestral histories and moral lessons. Beko is particularly important during funeral ceremonies, where professional singers perform extended compositions honouring the deceased and preserving family histories. It can also be performed for entertainment and other social occasions. The tradition is maintained through specialist performers and community transmission rather than being associated with one individual musician.",
+
+      origin:
+        "Beko developed among the Antandroy and Mahafaly communities of southern Madagascar. It has longstanding connections with the traditional social, spiritual and ceremonial practices of these communities, particularly funeral ceremonies and ancestral remembrance. During funerals, specialist performers known as mpibeko are invited to sing elaborate compositions that recount the genealogy, personality, achievements and family history of the deceased. The lead singer improvises the melody and words while accompanying singers respond through coordinated polyphonic passages. Beko also historically served educational and social functions, preserving ancestral knowledge and communicating moral values to younger generations. Ethnomusicological field recordings made among the Antandroy and Mahafaly communities during the 1990s document its distinctive vocal structures and ceremonial importance. Although related vocal traditions exist elsewhere in Madagascar, Beko has a particularly strong cultural association with southern Malagasy communities. Its established geographical identity, community transmission and documented ceremonial practices provide strong evidence of its Malagasy origin.",
+
+      classificationDescription:
+        "Traditional southern Malagasy vocal music associated with Antandroy and Mahafaly communities, characterised by improvised two- or three-part a cappella polyphony, expressive vocal ornamentation, ancestral storytelling and funeral performances.",
+
+      references: [
+        {
+          text:
+            "Maison des Cultures du Monde. (1997–2010). Anthologie des voix de Madagascar: Antandroy, Antanosy, Bara, Betsileo, Boina, Mahafaly, Merina, Mikea, Menabe Sakalava. Collection INEDIT.",
+
+          url:
+            "https://archives.crem-cnrs.fr/archives/collections/CNRSMH_E_1997_010_023/related/3027/view/",
+
+          kind: "institutional_ethnomusicological_archive",
+          verified: true,
+
+          note:
+            "Ethnomusicological field recordings and accompanying research by Victor Randrianary documenting Beko among the Antandroy and Mahafaly communities. Describes its two- and three-part a cappella polyphony, professional mpibeko performers, improvised melodies, funeral functions, vocal techniques and relationship with ancestral identity."
+        },
+        {
+          text:
+            "Rasolofomasy, S. S. (2024). Le Beko Antandroy, un genre chanté traditionnel Malgache. Akofena, No. 12, Volume 2.",
+
+          url:
+            "https://doi.org/10.48734/AKOFENA.N012.VOL.2.29.2024",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic research specifically examining Beko as a traditional vocal genre of the Antandroy people in southern Madagascar. Discusses its geographical and cultural origins, ancestral knowledge, educational functions, historical significance and importance in funeral ceremonies."
+        },
+        {
+          text:
+            "Philharmonie de Paris. (2002). Musiques de Madagascar. Cité de la musique, educational and musicological documentation.",
+
+          url:
+            "https://pad.philharmoniedeparis.fr/download.ashx?id=CMTN20020517105257&typedoc=CMTN",
+
+          kind: "cultural_institutional_research",
+          verified: true,
+
+          note:
+            "Institutional musicological documentation describing Beko as a major vocal tradition of the Antandroy. Explains its association with funeral ceremonies, ancestral praise, professional mpibeko singers, two- and three-part polyphony and occasional accompaniment by the kabosy and lokanga."
+        },
+        {
+          text:
+            "Bensignor, F. (1996). Madagascar – Pays Antandroy. Hommes & Migrations, No. 1194, p. 61.",
+
+          url:
+            "https://www.persee.fr/doc/homig_1142-852x_1996_num_1194_1_6156_t1_0061_0000_2",
+
+          kind: "academic_cultural_research",
+          verified: true,
+
+          note:
+            "Documentation of field recordings made among the Antandroy in August and September 1994. Describes the traditional musical culture of southern Madagascar and identifies its characteristic vocal and instrumental practices."
+        }
+      ]
+    },
+
+    // 5. Kilalaky
+
+    {
+      name: "Kilalaky",
+      type: "modern",
+      classification: "regional_popular_dance_music",
+      originStatus: "strong",
+
+      description:
+        "Kilalaky is a Malagasy regional music and dance tradition originating among the Sakalava communities of the Menabe region in southwestern Madagascar, particularly around Morondava. Its musical identity is closely connected to a traditional group dance performed in lines or coordinated formations, accompanied by energetic and repetitive rhythmic patterns. The traditional dance is associated with Sakalava cultural practices, local celebrations and community ceremonies. Modern Kilalaky music combines this regional rhythmic tradition with instruments such as the kabosy, a traditional Malagasy box guitar, the djembé, electric guitar, bass guitar, keyboards and modern drum kits. Its characteristic sound is lively, strongly rhythmic and designed to accompany collective dancing. Performances commonly take place during festivals, celebrations and other social gatherings. Contemporary songs are often performed in Malagasy and reflect regional identity, everyday experiences and Menabe cultural heritage. Musicians and groups associated with the development and popularisation of modern Kilalaky include Bagzana, Jiromanga, Rojovola, Barinjaka and Christophe Tsiliva Diddiot, widely known as Tsiliva. The modern popular-music form developed through contributions from multiple performers and groups rather than originating from one individual.",
+
+      origin:
+        "Kilalaky originated in the Menabe region of southwestern Madagascar, particularly around Morondava, among the Sakalava communities. Its historical foundations lie in a traditional regional dance and rhythmic practice associated with local cultural ceremonies and celebrations. Some popular accounts associate the dance with the historical culture of the dahalo, cattle raiders of the region, although this explanation should be treated as a reported cultural tradition rather than a conclusively established historical origin. The traditional dance subsequently developed into a recognisable regional musical identity as musicians incorporated the kabosy, djembé and other instruments into its rhythmic arrangements. During the early 2000s, performers including Bagzana and other Morondava-based groups helped popularise modern Kilalaky beyond the Menabe region. In 2004, Christophe Tsiliva Diddiot began bringing the style to a wider audience through contemporary recordings and performances, introducing additional amplified instruments and modern popular-music arrangements. Although the contemporary genre has evolved considerably, its underlying dance and rhythmic identity remain closely associated with the Sakalava communities of Menabe. Academic research by Elisé Asinome explicitly identifies Kilalaky as a traditional rhythm originating in Morondava, while cultural music documentation identifies its geographical and instrumental characteristics. These sources provide strong evidence of its Malagasy regional origin.",
+
+      classificationDescription:
+        "Modern Malagasy regional popular dance music developed from the traditional Sakalava dance and rhythmic practices of Menabe, characterised by energetic repetitive rhythms, kabosy melodies, djembé percussion, modern electric instrumentation and collective dancing.",
+
+      references: [
+        {
+          text:
+            "Asinome, E. (2017). Vivre sa passion et gagner sa vie : jeunes artistes du sud-ouest de Madagascar à la recherche de notoriété dans la capitale malgache. Afrique et développement, Volume XLII, No. 2, pp. 173–191.",
+
+          url:
+            "https://www.ajol.info/index.php/ad/article/download/167087/156524",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Peer-reviewed academic research published through CODESRIA examining the musical development of southwestern Malagasy artists. Specifically identifies Kilalaky as a traditional rhythm originating in Morondava, Menabe, and documents its instrumentation, regional identity and modernisation. Discusses the development of contemporary Kilalaky through musicians including Barinjaka and Tsiliva."
+        },
+        {
+          text:
+            "Rakotonavory, J. H. and Randrianary, V. (2023). Une voix, une esthétique créole : ethnographie du parcours de Mily Clément. Akofena, No. 7, Volume 2, pp. 301–312.",
+
+          url:
+            "https://www.revue-akofena.com/wp-content/uploads/2023/02/25-T07v03-42-Jimmy-Hilarion-RAKOTONAVORY-Victor-RANDRIANARY_301-312.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic ethnomusicological research by scholars affiliated with the University of Toliara. Includes a geographical classification of Malagasy musical genres identifying Kilalaky with the Sakalava communities of Menabe in southwestern Madagascar."
+        },
+        {
+          text:
+            "Seck, N. (2008, updated 2020). Kilalaky. Afrisson.",
+
+          url:
+            "https://www.afrisson.com/kilalaky-12720/",
+
+          kind: "credible_music_research",
+          verified: true,
+
+          note:
+            "Music-industry documentation identifying Kilalaky as a traditional music and dance style originating in Morondava, Menabe, southwestern Madagascar. Describes its association with Sakalava culture, traditional ceremonies, kabosy, djembé, electric guitars, bass, keyboards and drums. Also identifies several groups and musicians involved in popularising the modern style."
+        },
+        {
+          text:
+            "Maminirina Rado. (2023). Bagzana et son kilalaky à la Teinturerie. Midi Madagasikara, 15 March 2023.",
+
+          url:
+            "https://midi-madagasikara.mg/wp-content/uploads/2023/06/15MAR2023.pdf",
+
+          kind: "national_cultural_journalism",
+          verified: true,
+
+          note:
+            "Malagasy newspaper article describing Kilalaky as a regional musical and dance tradition of Menabe. Discusses Bagzana, Jiromanga, Rojovola and other performers, its relationship with Sakalava cultural history and its development into a nationally recognised musical style."
+        },
+        {
+          text:
+            "Prime Media International. (2017). Interview with Bagzana: Kilalaky and the cultural heritage of Menabe. Prime Magazine, August 2017.",
+
+          url:
+            "https://www.primemedia.international/pdf/Prime-Magazine-August.pdf",
+
+          kind: "cultural_journalism",
+          verified: true,
+
+          note:
+            "Interview with Bagzana discussing the development of his musical group in Morondava in 2002, the relationship between Kilalaky and Menabe cultural identity, and the role of contemporary performers in promoting the regional tradition."
+        }
+      ]
+    },
+     // 6. Banaike
+
+    {
+      name: "Banaike",
+      type: "traditional",
+      classification: "traditional_regional_rhythm_and_dance",
+      originStatus: "moderate",
+
+      description:
+        "Banaike, also written Banaïke, is a traditional musical rhythm and dance associated with the Antandroy communities of the Androy region in southern Madagascar. It forms part of the traditional musical heritage of the Malagasy Great South and is particularly associated with village celebrations, family gatherings and traditional havôria festivities. Its musical characteristics include a relatively slow and rhythmic pulse compared with other southern Malagasy dance and ceremonial styles. Banaike is also associated with traditional dancing and collective musical performances. It is performed as part of a wider regional musical tradition that includes Beko, Ara-dringana and Tsikidola. Contemporary musicians have incorporated Banaike rhythms into their compositions while maintaining connections with traditional southern Malagasy musical practices. The group Nainako has performed Banaike as part of its presentation of Androy music and dance. Other musicians, including Tovondrafidra Tsimihole, have incorporated Banaike into modern compositions inspired by the musical heritage of southern Madagascar. Its continued performance by different musicians and cultural groups demonstrates that it is not exclusively associated with one performer.",
+
+      origin:
+        "Banaike originated within the traditional musical and dance practices of the Antandroy communities of the Androy region in extreme southern Madagascar. It is associated with the cultural traditions of rural communities, particularly celebrations known as havôria, which are village festivities involving collective social and cultural activities. An interview published in the Malagasy cultural magazine no comment in October 2018 identifies Banaike as a traditional rhythm of the Androy region and describes it as a relatively slow rhythm performed during havôria celebrations. Earlier documentation published by Madagascar-Tribune in 2008 identifies Tsinjake Banaike as a traditional dance performed during family and popular celebrations. The musical tradition was also presented internationally by the Malagasy group Nainako at the 2018 Marché des Arts du Spectacle d'Abidjan, where Banaïka was identified as part of the traditional musical and dance heritage of the Androy. Although these sources establish its regional cultural association, detailed academic research into its precise historical development, earliest performers and musical structure remains limited. Its origin assessment is therefore moderate rather than strong.",
+
+      classificationDescription:
+        "Traditional southern Malagasy regional rhythm and dance associated with the Antandroy communities of Androy, characterised by a relatively slow rhythmic pulse and performances during village festivities, family celebrations and traditional community gatherings.",
+
+      references: [
+        {
+          text:
+            "Rananjarison, P. (2018). Tsimihole : Fier d’être du Sud. no comment, No. 105, October 2018, pp. 40–41.",
+
+          url:
+            "https://www.nocomment.mg/storage/app/public/edito/VY3j43e78543d83e19d3febc57063b3b972f32.pdf",
+
+          kind: "national_cultural_journalism",
+          verified: true,
+
+          note:
+            "Malagasy cultural magazine interview with musician Tovondrafidra Tsimihole. Specifically identifies Banaike as a traditional rhythm of the Androy region and explains that its relatively slow rhythmic pattern is performed during havôria village celebrations. Also documents its use by contemporary musicians incorporating traditional southern Malagasy rhythms into their compositions."
+        },
+        {
+          text:
+            "Madagascar-Tribune. (2008). Honneur à l’Androy ce week-end à l’Aft. 28 August 2008.",
+
+          url:
+            "https://madagascar-tribune.com/Honneur-a-l-Androy-ce-week-end-a-l,8564.html",
+
+          kind: "national_cultural_journalism",
+          verified: true,
+
+          note:
+            "Article documenting a cultural presentation by the Malagasy group Nainako and the Saïry association of Androy artists. Identifies Tsinjake Banaike as a traditional dance performed during family and popular celebrations and places it within the wider musical and cultural traditions of the Antandroy."
+        },
+        {
+          text:
+            "Dedegnonhou, R. (2018). Festivalier à la confluence de la musique malgache ! Le Journal du MASA, No. 2, 12 March 2018, p. 7.",
+
+          url:
+            "https://masa-ci.org/wp-content/uploads/2025/06/Journal-Masa-2018-2.pdf",
+
+          kind: "international_cultural_documentation",
+          verified: true,
+
+          note:
+            "Official festival newspaper documentation of the Malagasy traditional music group Nainako at the 2018 Marché des Arts du Spectacle d'Abidjan. Identifies Banaïka as a musical genre presented by the group and associates it with the traditional songs, dances, rhythms and cultural heritage of the Androy region."
+        },
+        {
+          text:
+            "no comment. (2011). Compositions acoustiques et chants polyphoniques, le nouvel album de Hanta. no comment magazine.",
+
+          url:
+            "https://www.nocomment.mg/storage/app/public/edito/Z8mVnecd78ac798785f5a38e38b2b46eadf447.pdf",
+
+          kind: "national_cultural_journalism",
+          verified: true,
+
+          note:
+            "Cultural documentation identifying Banaike alongside Tsapiky, Jihé and Beko as part of the traditional musical heritage of southern Madagascar. Discusses its continued use by contemporary Malagasy musicians performing traditional regional rhythms."
+        }
+      ]
+    },
+
+    // 7. Malesa
+
+    {
+      name: "Malesa",
+      type: "traditional",
+      classification: "traditional_regional_dance_music",
+      originStatus: "strong",
+
+      description:
+        "Malesa is a traditional Malagasy dance and musical style originating among the Tsimihety communities of northern Madagascar, particularly in the Sofia region. It is associated with the traditional cultural practices of communities around Bealanana and Antsohihy. The dance is characterised by coordinated movements performed by couples arranged in lines, with partners following rhythmic steps and exchanging positions through movements such as the Ahilahila. Its musical character is generally softer and more relaxed than the energetic Salegy rhythm. Traditional Malesa is associated with accordion accompaniment and other locally used musical instruments. It is performed during social celebrations, weddings, family gatherings and traditional Malagasy festivities. Malesa has also influenced contemporary Malagasy popular music, with musicians incorporating its rhythmic patterns into modern tropical arrangements. Important musicians associated with its development and popularisation include Tilahifotsy, the accordionist credited with creating the traditional dance, and Grand Maître Tianjama, who helped popularise northern Malagasy musical traditions. Contemporary performers, including Jirah, have continued incorporating Malesa rhythms into their recordings and performances. Its continued practice by different Tsimihety communities and dance associations demonstrates that it is a shared regional tradition rather than the musical style of one individual.",
+
+      origin:
+        "Malesa originated in Bealanana, in the Sofia region of northern Madagascar, among the Tsimihety communities. According to cultural documentation published by the Malagasy magazine no comment in April 2026, the dance emerged in 1975 through the work of the accordionist Tilahifotsy. Its development established a distinctive northern Malagasy dance tradition, characterised by coordinated couple movements and rhythmic exchanges between partners. Malesa subsequently became part of the wider traditional dance culture of the Tsimihety communities and spread through neighbouring areas, including Antsohihy. Academic research by Rakotonavory and Randrianary published in 2023 identifies Malesa as originating among the Tsimihety of northern Madagascar, providing additional geographical evidence of its Malagasy identity. The tradition has subsequently been maintained by different dancers, musicians and cultural associations. Contemporary groups such as Drakabe in Antsohihy work to preserve and transmit Malesa alongside other Tsimihety dances, including Bahoejy and Antosy. Its documented origin in Bealanana, its connection with Tsimihety communities and its continued practice by multiple performers provide strong evidence of its Malagasy origin.",
+
+      classificationDescription:
+        "Traditional northern Malagasy dance and musical style originating among the Tsimihety communities of Bealanana and the Sofia region, characterised by coordinated couple dancing, rhythmic partner exchanges and traditional accordion-influenced musical accompaniment.",
+
+      references: [
+        {
+          text:
+            "Rakotonavory, J. H. and Randrianary, V. (2023). Une voix, une esthétique créole : ethnographie du parcours de Mily Clément. Akofena, No. 7, Volume 2, pp. 301–312.",
+
+          url:
+            "https://www.revue-akofena.com/wp-content/uploads/2023/02/25-T07v03-42-Jimmy-Hilarion-RAKOTONAVORY-Victor-RANDRIANARY_301-312.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic ethnomusicological research by researchers affiliated with the University of Toliara. Includes a geographical classification of Malagasy musical genres identifying Malesa as originating among the Tsimihety communities of northern Madagascar. Provides important scholarly support for its regional origin."
+        },
+        {
+          text:
+            "Andriantsileferintsoa, R. (2026). Drakabe : Des pas perdus. no comment, 18 April 2026.",
+
+          url:
+            "https://www.nocomment.mg/drakabe-des-pas-perdus",
+
+          kind: "national_cultural_journalism",
+          verified: true,
+
+          note:
+            "Detailed cultural reporting on the Drakabe association in Antsohihy, which preserves traditional Tsimihety dances. Specifically identifies Malesa as originating in Bealanana in 1975 through the work of accordionist Tilahifotsy. Describes its characteristic Ahilahila dance movement, in which partners exchange positions, and documents its continued transmission by a community dance association."
+        },
+        {
+          text:
+            "Studio Sifaka. (2020). Jirah, la spécialiste du mix de rythmes tropicaux. 18 October 2020.",
+
+          url:
+            "https://www.studiosifaka.org/magazines/culture/item/2215-jirah-la-specialiste-du-mix-de-rythmes-tropicaux.html",
+
+          kind: "credible_cultural_journalism",
+          verified: true,
+
+          note:
+            "Interview and cultural profile of Malagasy musician Jirah, who comes from Antsohihy in the Sofia region. Documents her use of Malesa and Antosy rhythms in contemporary musical recordings and demonstrates that Malesa continues to be performed and adapted by musicians beyond its original creator."
+        },
+        {
+          text:
+            "Tourismer. (2022). Danses traditionnelles de Madagascar. Voyage responsable Madagascar.",
+
+          url:
+            "https://www.tourismer.org/voyage-responsable-madagascar/",
+
+          kind: "cultural_documentation",
+          verified: true,
+
+          note:
+            "Cultural documentation identifying Malesa as a traditional Malagasy dance created by the accordionist Tilahifotsy of Bealanana. Also distinguishes Malesa from Bahoejy, a related traditional dance originating in Antsohihy."
+        }
+      ]
+    },
+  ]
+},
+
 ];
