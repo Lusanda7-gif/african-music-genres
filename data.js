@@ -6831,4 +6831,117 @@ const countries = [
   ]
 },
 
+{
+  name: "Guinea-Bissau",
+  genres: [
+
+    // 1. Gumbe
+
+    {
+      name: "Gumbe (Guinea-Bissau)",
+      type: "modern",
+      classification: "urban_popular",
+      originStatus: "strong",
+
+      description:
+        "Gumbe is a modern Guinea-Bissau popular music style that combines traditional local rhythms with contemporary popular music. It is characterised by polyrhythmic percussion, repetitive rhythmic patterns, call-and-response singing, dance-oriented arrangements and lyrics frequently addressing social, political and everyday experiences. Songs are commonly performed in Guinea-Bissau Kriol. Traditional percussion instruments, particularly the calabash and tina water drum, are combined with electric guitars, bass guitar and modern drum arrangements. The style incorporates musical influences from several ethnic communities and has become an important expression of Guinea-Bissau's national and Creole identity.",
+
+      origin:
+        "The Guinea-Bissau form of Gumbe developed through the interaction of traditional local musical styles and Creole urban culture, particularly in Bissau. It became prominent in popular music during the 1970s when groups such as Cobiana Djazz and Super Mama Djombo combined traditional rhythms with electric guitars and modern ensemble arrangements. Its development was influenced by Guinea-Bissau's diverse musical traditions and the use of Kriol as a shared language of popular expression. The historical origin of the wider Gumbe drum and musical tradition is transnational, with documented connections to Jamaica and Sierra Leone. Therefore, the strong origin assessment refers specifically to the distinctive Guinea-Bissau popular music form, not the invention of Gumbe as a whole.",
+
+      classificationDescription:
+        "Modern Guinea-Bissau urban popular music style developed through the fusion of local traditional rhythms, Creole musical culture, electric instrumentation and contemporary popular music.",
+
+      references: [
+        {
+          text:
+            "Jackson, R. (2012). The Trans-Atlantic Journey of Gumbé: Where and Why Has It Survived? African Music: Journal of the International Library of African Music, 9(2), 128-153.",
+
+          url:
+            "https://doi.org/10.21504/amj.v9i2.1807",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Peer-reviewed ethnographic research tracing Gumbe's historical development and transatlantic movement. Specifically documents its establishment in Guinea-Bissau, its importance in Creole identity and its development in popular music through Cobiana Djazz and Super Mama Djombo."
+        },
+        {
+          text:
+            "Eyre, B. (2022). Francisco 'Fininho' Sousa on Bandé Gamboa. Afropop Worldwide, January 27, 2022.",
+
+          url:
+            "https://old.afropop.org/articles/francisco-fininho-sousa-on-band%C3%A9-gamboa",
+
+          kind: "credible_music_journalism",
+          verified: true,
+
+          note:
+            "Interview discussing Guinea-Bissau and Cape Verdean musical traditions, Gumbe's historical influences and the development of modern musical collaborations."
+        }
+      ]
+    },
+
+    // 2. Tina music
+
+    {
+      name: "Tina music",
+      type: "traditional",
+      classification: "traditional_popular_music",
+      originStatus: "moderate",
+
+      description:
+        "Tina is a traditional Guinea-Bissau musical style strongly associated with women's musical groups and the Mandjuandadi tradition. It is characterised by fast rhythmic patterns, repetitive percussion, collective singing, call-and-response arrangements and lyrics addressing relationships, family life, social experiences and political issues. Its distinctive musical instrument is the tina water drum, consisting of a hollow calabash floating in a water-filled container. The calabash is struck with the hands to produce rhythmic sounds that accompany songs. The tradition is performed collectively and has been maintained by women's musical groups across different parts of Guinea-Bissau.",
+
+      origin:
+        "Tina developed within women's collective musical traditions in Guinea-Bissau. Historical accounts associate its creation with women from Cacheu, particularly through the Mandjuandadi tradition. These groups used collective singing and percussion to express their experiences, discuss social issues and preserve community relationships. The musical tradition subsequently spread to other areas, including Bolama, Bissau, Farim and Geba. However, its precise historical birthplace remains disputed. Research by Xavier Sanca Mendes associates its creation with women in Cacheu, while the 2023 Livro di Tina produced through the Bolama Ka Pudi Pirdi Tina cultural preservation project acknowledges uncertainty about its exact origins and identifies Bolama as an important centre of development. It is therefore classified as a Guinea-Bissau traditional music genre with a moderate origin assessment.",
+
+      classificationDescription:
+        "Traditional Guinea-Bissau women's musical style characterised by collective singing, fast rhythmic percussion, calabash water-drum accompaniment and socially meaningful lyrics associated with Mandjuandadi musical traditions.",
+
+      references: [
+        {
+          text:
+            "Gomes, P. M. (2024). Mandjuandadi: o tecido sociocultural e político de mulheres em Guiné-Bissau. Revista Wamon, 9(1), 153-168.",
+
+          url:
+            "https://www.periodicos.ufam.edu.br/index.php/wamon/article/download/13450/10363/44312",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Peer-reviewed anthropological research documenting women's Mandjuandadi groups, the musical identity of Tina, its association with women from Cacheu, its rhythmic characteristics and its importance in transmitting Guinea-Bissau's cultural heritage."
+        },
+        {
+          text:
+            "Mendes, X. S. (2017). A música (Tina) na formação da cultura guineense: os componentes e as interpretações da Tina. Universidade da Integração Internacional da Lusofonia Afro-Brasileira.",
+
+          url:
+            "https://repositorio.unilab.edu.br/jspui/handle/123456789/833",
+
+          kind: "university_research",
+          verified: true,
+
+          note:
+            "University research specifically investigating Tina as a Guinea-Bissau musical genre, including its origins, instruments, cultural significance and development. Discusses the reported association with women from Cacheu and the expansion of Tina to other locations."
+        },
+        {
+          text:
+            "Fundação AMI and Associação Pró-Bolama (2023). Livro di Tina: Bolama, Guiné-Bissau. Bolama Ka Pudi Pirdi Tina project.",
+
+          url:
+            "https://ami.org.pt/wp-content/uploads/2024/01/20231031_Manual_Tina_A5_crioulo.pdf",
+
+          kind: "institutional_cultural_research",
+          verified: true,
+
+          note:
+            "Cultural preservation publication documenting Tina's musical instrument, rhythmic characteristics, collective practice and historical development. Explicitly acknowledges uncertainty surrounding its precise origins and its importance in Bolama."
+        }
+      ]
+    },
+  ]
+},
+
 ];
