@@ -6128,4 +6128,448 @@ const countries = [
   ]
 },
 
+{
+  name: "Ghana",
+  genres: [
+
+    // 1. Highlife
+
+    {
+      name: "Highlife",
+      type: "modern",
+      classification: "urban_popular",
+      originStatus: "strong",
+
+      description:
+        "Highlife is a Ghanaian popular music genre that developed through the combination of indigenous Ghanaian musical traditions and European musical influences. It is characterised by syncopated rhythms, melodic guitar playing, dance-oriented arrangements, brass instruments and expressive vocals. Its musical forms include guitar-band highlife and dance-band highlife. Traditional African rhythms and melodies are combined with instruments such as guitars, trumpets, saxophones, bass and drums.",
+
+      origin:
+        "Highlife originated in Ghana during the colonial period, with its foundations developing between the late nineteenth and early twentieth centuries. Its development was influenced by coastal palm-wine guitar music, indigenous Ghanaian entertainment traditions, colonial military and police brass bands, church music and concert-party performances. By the 1920s, highlife had emerged as a recognisable Ghanaian popular music genre. The Kumasi Trio, led by Jacob Sam, was among the early musicians to record this music in 1928. Important figures in its development include Koo Nimo, E. T. Mensah, Kwaa Mensah and Ebo Taylor.",
+
+      classificationDescription:
+        "Modern Ghanaian urban popular music genre combining indigenous Ghanaian rhythms and melodies with Western instruments, brass-band arrangements, guitar playing and dance-oriented musical structures.",
+
+      references: [
+        {
+          text:
+            "Collins, J. (1989). The early history of West African highlife music. Popular Music, 8(3), 221-230.",
+
+          url:
+            "https://doi.org/10.1017/S0261143000003524",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic historical research examining the development of highlife and its musical influences in West Africa, including its Ghanaian foundations."
+        },
+        {
+          text:
+            "Owusu-Poku, E. (2021). Ghanaian highlife sound recordings of the 1970s: The legacy of Francis Kwakye and the Ghana Film Studio. Popular Music, 40(2), 245-262.",
+
+          url:
+            "https://doi.org/10.1017/S0261143021000143",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Cambridge University Press research documenting the development of Ghanaian highlife, its musical characteristics and the evolution of its recording industry."
+        }
+      ]
+    },
+
+    // 2. Hiplife
+
+    {
+      name: "Hiplife",
+      type: "modern",
+      classification: "urban_popular",
+      originStatus: "strong",
+
+      description:
+        "Hiplife is a Ghanaian popular music genre combining American hip-hop with Ghanaian highlife. It is characterised by rap vocals, electronic hip-hop beats, highlife-inspired rhythms, local-language lyrics, Ghanaian Pidgin, proverbs and storytelling. The genre incorporates modern digital production while retaining elements of Ghanaian musical and cultural expression.",
+
+      origin:
+        "Hiplife originated in Ghana during the 1990s, particularly within the urban music scene in Accra. It developed when Ghanaian musicians adapted American hip-hop to local musical traditions, languages and cultural experiences. Reggie Rockstone is widely recognised as one of the founding figures of the genre. His contribution helped establish a distinctive Ghanaian form of hip-hop that combined rap with highlife influences. Other important musicians associated with its development include Obrafour, Lord Kenya and VIP.",
+
+      classificationDescription:
+        "Modern Ghanaian urban popular music genre combining hip-hop, rap and electronic beat production with highlife rhythms, Ghanaian languages, storytelling and indigenous cultural influences.",
+
+      references: [
+        {
+          text:
+            "Osumare, H. (2012). The Hiplife in Ghana: West African Indigenization of Hip-Hop. Palgrave Macmillan.",
+
+          url:
+            "https://doi.org/10.1057/9781137021656",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic book specifically investigating the emergence of hiplife in Ghana, its relationship with American hip-hop, its highlife influences and its development as a distinct Ghanaian musical genre."
+        },
+        {
+          text:
+            "Shipley, J. W. (2013). Living the Hiplife: Celebrity and Entrepreneurship in Ghanaian Popular Music. Duke University Press.",
+
+          url:
+            "https://doi.org/10.2307/j.ctv111jh19",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Ethnographic research documenting hiplife's development in Ghana during the 1990s, its musical characteristics, artists and cultural significance."
+        },
+        {
+          text:
+            "Osumare, H. (2014). Becoming a Society of the Spectacle: Ghanaian Hiplife Music and Corporate Recolonization. Popular Music and Society, 37(2), 187-209.",
+
+          url:
+            "https://doi.org/10.1080/03007766.2012.747262",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Examines hiplife as a Ghanaian reinterpretation of hip-hop through the country's highlife traditions and popular music culture."
+        }
+      ]
+    },
+
+    // 3. Azonto music
+
+    {
+      name: "Azonto",
+      type: "modern",
+      classification: "urban_popular",
+      originStatus: "moderate",
+
+      description:
+        "Azonto is a Ghanaian urban music and dance style that became internationally recognised around 2011. Its musical characteristics include repetitive electronic dance beats, synthesised melodies, catchy rhythms, Ghanaian Pidgin and English lyrics, and arrangements designed to accompany energetic dance movements. Azonto music developed alongside the popularisation of the Azonto dance and became an important expression of contemporary Ghanaian youth culture.",
+
+      origin:
+        "Azonto developed in Ghana, particularly within the urban music and dance culture of Greater Accra. It gained widespread popularity around 2011 following the release of Sarkodie's song U Go Kill Me, associated with producers EL and Krynkman. The song helped popularise the dance and encouraged other Ghanaian musicians to create music incorporating Azonto-associated rhythms and dance elements. Its traditional dance influences are debated. Some accounts connect its movements to Apaa, a traditional Ga dance, and Kpanlogo-related movements. However, researchers have documented disagreements about the precise origins of the dance. Therefore, Ghanaian development and popularisation are well supported, but a single definitive traditional origin should not be claimed.",
+
+      classificationDescription:
+        "Modern Ghanaian urban popular music and dance style characterised by electronic dance production, repetitive rhythms, catchy melodies and strong connections to Ghanaian youth culture and dance traditions.",
+
+      references: [
+        {
+          text:
+            "Shipley, J. W. (2013). Transnational circulation and digital fatigue in Ghana's Azonto dance craze. American Ethnologist, 40(2), 362-381.",
+
+          url:
+            "https://doi.org/10.1111/amet.12027",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Peer-reviewed ethnographic research documenting Azonto's development in Accra, its musical and dance characteristics, the role of U Go Kill Me and debates concerning its traditional origins."
+        },
+        {
+          text:
+            "World Intellectual Property Organization (2019). WIPO/GRTKF/IC/40/13 Rev. Documentation concerning traditional cultural expressions and contemporary music genres.",
+
+          url:
+            "https://www.wipo.int/edocs/mdocs/tk/en/wipo_grtkf_ic_40/wipo_grtkf_ic_40_13_rev.pdf",
+
+          kind: "institutional",
+          verified: true,
+
+          note:
+            "Institutional documentation identifying Azonto as a Ghanaian music and dance genre, discussing its association with Sarkodie's 2011 song and acknowledging debates about its traditional influences."
+        }
+      ]
+    },
+    // 4. Kpanlogo
+
+    {
+      name: "Kpanlogo",
+      type: "traditional",
+      classification: "neo_traditional",
+      originStatus: "strong",
+
+      description:
+        "Kpanlogo is a Ghanaian neo-traditional music and dance form developed by Ga youth in Accra during the early 1960s. It combines traditional Ga percussion and dance practices with influences from Western popular music, particularly rock and roll. It is characterised by energetic dancing, syncopated drum rhythms, call-and-response singing and lyrics addressing everyday experiences, social issues and political events. Instruments include kpanlogo drums, iron bells, rattles and other percussion instruments.",
+
+      origin:
+        "Kpanlogo originated around 1962 among Ga youth in the Bukom area of Accra, Ghana. It was developed by Otoo Lincoln and other Ga musicians and performers who combined older Ga musical traditions, including Kolomashie, with influences from Oge, a percussion style associated with Liberian sailors, and Western rock and roll. Other individuals associated with its early development include drummers Okulay Foes and Ayitey Sugar and dancer Frank Lane. The tradition became an important expression of post-independence Ga youth identity and subsequently spread throughout Ghana.",
+
+      classificationDescription:
+        "Ghanaian neo-traditional music and dance form developed by the Ga community of Accra through the adaptation of indigenous percussion and dance traditions alongside foreign popular music influences.",
+
+      references: [
+        {
+          text:
+            "Collins, J. (2000). The Generation Factor in Ghanaian Music. Paper presented at the Nordic Africa Institute conference.",
+
+          url:
+            "https://bapmafafricanmusicinfo.page.tl/The-Generation-Factor-in-ghanaian-Music--k1-Nordic-Conf-2000-k2--.htm",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "John Collins documents the creation of Kpanlogo around 1962 in Accra's Bukom area and identifies Otoo Lincoln and other original contributors. He also explains the combination of Ga traditions and external musical influences."
+        },
+        {
+          text:
+            "Collins, J. (1992). The Kpanlogo: A Neo-Traditional Dance-Drumming of the Ga People of Ghana. Discussion in West African Popular Music research.",
+
+          url:
+            "https://languagelog.ldc.upenn.edu/myl/ldc/JohnCollinsGhana1.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Collins discusses the creation and attribution of Kpanlogo and its development as a neo-traditional Ga musical form. The document also references his earlier research on the genre."
+        }
+      ]
+    },
+
+    // 5. Adowa
+
+    {
+      name: "Adowa",
+      type: "traditional",
+      classification: "traditional_dance_music",
+      originStatus: "strong",
+
+      description:
+        "Adowa is a traditional Akan dance and music form strongly associated with Asante communities in Ghana. It is commonly performed at funerals, celebrations and other important social occasions. Its musical characteristics include complex percussion patterns, bell rhythms, hand-clapping, call-and-response singing and expressive dancing. Dancers use controlled movements of their hands, arms and bodies to communicate emotions and social messages. Instruments include atumpan talking drums, dawuro bells, mmerima drums, mprentia drums and donno tension drums.",
+
+      origin:
+        "Adowa is rooted in Akan cultural traditions, particularly those of the Asante people of Ghana. It developed within Akan communal and ceremonial life and became especially associated with funeral performances. During these occasions, music and dance provide a means of expressing grief, remembering the deceased and reinforcing community relationships and cultural identity. The tradition is also performed at other social and celebratory events. Its precise historical beginnings are difficult to establish, and related Akan communities extend beyond Ghana into neighbouring Côte d'Ivoire. It should therefore be understood as a Ghanaian-rooted Akan tradition rather than an exclusively modern national invention.",
+
+      classificationDescription:
+        "Traditional Akan dance-music form strongly associated with Asante cultural heritage in Ghana, characterised by ceremonial performance, expressive dancing, percussion ensembles and call-and-response singing.",
+
+      references: [
+        {
+          text:
+            "Moss, K. (1998). Adowa: Funeral Dance of Asante as a Vehicle to Express Ethnic Identity. School for International Training, African Diaspora Independent Study Project.",
+
+          url:
+            "https://digitalcollections.sit.edu/african_diaspora_isp/62/",
+
+          kind: "academic_research",
+          verified: true,
+
+          note:
+            "Research examining Adowa's history, origins, instruments, dance movements, funeral functions and relationship with Asante ethnic identity."
+        },
+        {
+          text:
+            "Johnston, A. (2023). Research on African dance rhythms and movement. IAWM Journal.",
+
+          url:
+            "https://journal.iftawm.org/previous/2023-volume-11-no-2/johnston/",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Provides musicological discussion of Adowa's Akan funeral-dance context, rhythmic structure and movement characteristics, with references to earlier ethnomusicological research."
+        },
+        {
+          text:
+            "Nketia, J. H. Kwabena (1974). The Music of Africa. W. W. Norton & Company.",
+
+          url:
+            "https://books.google.com/books?id=0mQJAQAAMAAJ",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Foundational ethnomusicological publication providing broader context for African musical traditions, including Ghanaian and Akan musical practices."
+        }
+      ]
+    },
+
+    // 6. Agbadza
+
+    {
+      name: "Agbadza",
+      type: "traditional",
+      classification: "traditional_dance_music",
+      originStatus: "shared",
+
+      description:
+        "Agbadza is a traditional Ewe music and dance form associated with communities in southeastern Ghana and neighbouring Togo. It is particularly important among the Anlo-Ewe. The tradition is characterised by interlocking percussion rhythms, complex rhythmic patterns, call-and-response singing, communal dancing and coordinated movements of the shoulders and torso. Its performances combine instrumental music, singing, dancing and social participation. Instruments include the atsimevu master drum, kagan, kidi, sogo, bells and rattles.",
+
+      origin:
+        "Agbadza originated within Ewe cultural traditions in the region encompassing present-day southeastern Ghana and neighbouring Togo. It is particularly associated with the Anlo-Ewe communities of Ghana's Volta Region. The tradition developed as part of Ewe communal, ceremonial and social life and became an important expression of cultural identity and collective history. Its musical structure involves interactions between lead and supporting drums, while songs use call-and-response arrangements involving song leaders and larger choruses. Because Ewe communities live across national borders, Agbadza should be classified as a shared Ghanaian-Togolese cultural tradition rather than a genre originating exclusively in Ghana.",
+
+      classificationDescription:
+        "Traditional Ewe music and dance form shared across Ghana and Togo, characterised by complex interlocking drumming, communal singing, call-and-response arrangements and coordinated traditional dance movements.",
+
+      references: [
+        {
+          text:
+            "Locke, D. (2020). The Musical Rhythm of Agbadza Songs. In The Cambridge Companion to Rhythm, pp. 217-240. Cambridge University Press.",
+
+          url:
+            "https://doi.org/10.1017/9781108631730.019",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic chapter directly identifying Agbadza as an Ewe performance tradition originating among communities in Ghana and Togo. Examines its drumming structures, vocal rhythms and call-and-response arrangements."
+        },
+        {
+          text:
+            "Pressing, J. (1983). Rhythmic Design in the Support Drums of Agbadza. African Music, 6(3), 4-15.",
+
+          url:
+            "https://doi.org/10.21504/amj.v6i3.1165",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Peer-reviewed ethnomusicological research analysing Agbadza's Ewe percussion patterns and the musical interactions between supporting drums. The study draws on practical work with Ewe master drummer C. K. Ladzekpo."
+        },
+        {
+          text:
+            "Kuwor, K. (2017). Understanding African Dance in Context: Agbadza Dance as Anlo-Ewe Tradition. Africology: The Journal of Pan African Studies, 10(4).",
+
+          url:
+            "https://www.jpanafrican.org/docs/vol10no4/10.4-6-Kuwor.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Examines Agbadza as an Anlo-Ewe cultural tradition, discussing its history, historical migration narratives, dance movements and cultural significance."
+        }
+      ]
+    },
+    // 7. Asakaa
+
+    {
+      name: "Asakaa",
+      type: "modern",
+      classification: "urban_popular",
+      originStatus: "strong",
+
+      description:
+        "Asakaa is a Ghanaian drill music genre developed in Kumasi, Ashanti Region. It combines American and British drill influences with Ghanaian musical identity, street culture and local languages. Its characteristics include heavy basslines, rapid hi-hat patterns, electronic percussion, melodic rap, repetitive drill rhythms and expressive vocal delivery. Lyrics frequently combine Twi, English and Ghanaian street slang and address everyday experiences, social challenges, identity and life in Kumasi. The genre is produced primarily using digital recording software, electronic drum programming, synthesizers and sampled sounds.",
+
+      origin:
+        "Asakaa originated in Kumasi, Ghana, around 2019-2020. Young Ghanaian musicians adapted American and British drill music to reflect their own experiences, language and cultural environment. The movement became increasingly visible through the Kumerica music scene and the collaborative mixtape Straight Outta Kumerica, released in 2020. Yaw Tog's song Sore, released in August 2020, helped popularise the movement nationally and internationally. Important artists associated with its development include Yaw Tog, O'Kenneth, Jay Bahd, Kwaku DMC and City Boy. Although the genre draws on foreign drill traditions, its distinct musical identity and development are rooted in Kumasi.",
+
+      classificationDescription:
+        "Modern Ghanaian urban popular music genre originating in Kumasi, combining international drill production with Twi-language rap, Ghanaian street culture and locally developed musical expression.",
+
+      references: [
+        {
+          text:
+            "Akinwotu, E. (2021, August 4). It has our energy, our story: asakaa, Ghana's vibrant drill rap scene. The Guardian.",
+
+          url:
+            "https://www.theguardian.com/music/2021/aug/04/it-has-our-energy-our-story-asakaa-ghanas-vibrant-drill-rap-scene",
+
+          kind: "credible_journalism",
+          verified: true,
+
+          note:
+            "Original reporting from Kumasi documenting Asakaa's local development, its musicians, international drill influences, musical characteristics and connection to Kumerica. Includes statements from participating artists about the genre's Kumasi identity."
+        },
+        {
+          text:
+            "Ghana Broadcasting Corporation (2022). Asakaa: How drill music found a new home in Ghana.",
+
+          url:
+            "https://www.gbcghanaonline.com/entertainment/asakaa/2022/2/",
+
+          kind: "institutional_media",
+          verified: true,
+
+          note:
+            "Ghanaian broadcasting coverage documenting Asakaa's emergence in Kumasi, its development among local musicians and its distinct use of Twi and English."
+        },
+        {
+          text:
+            "Amparbin, E. F., & Appiah, W.-A. (2024). Assessing the Influence of Modern Music on Ghanaian Lifestyles and Culture. E-Journal of Humanities, Arts and Social Sciences, 5(4), 554-563.",
+
+          url:
+            "https://doi.org/10.38159/ehass.20245416",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic research from scholars affiliated with KNUST discussing contemporary Ghanaian music, including drill, within the country's modern musical and cultural environment. It provides contextual support rather than definitive evidence of Asakaa's original creation."
+        }
+      ]
+    },
+
+    // 8. Afrobeats
+
+    {
+      name: "Afrobeats",
+      type: "modern",
+      classification: "pan_african_popular",
+      originStatus: "shared",
+
+      description:
+        "Afrobeats is a contemporary African popular music category associated particularly with Ghana, Nigeria and the wider West African diaspora. It encompasses diverse musical styles combining West African popular music traditions with international influences such as hip-hop, R&B, dancehall, electronic dance music and pop. Its musical characteristics include electronic percussion, synthesizers, melodic vocals, repetitive rhythms, catchy choruses and dance-oriented arrangements. Its production commonly uses digital recording software, electronic drum machines, keyboards, sampled percussion and bass.",
+
+      origin:
+        "Afrobeats developed through the interaction of contemporary West African popular music traditions, particularly in Ghana and Nigeria, alongside wider African diasporic music networks. It draws on Ghanaian highlife and hiplife, Nigerian popular music, hip-hop, R&B, dancehall and electronic music. The term Afrobeats became prominent during the early 2010s as a broad label for contemporary African popular music circulating internationally. Ghanaian-British radio presenter DJ Abrantee, whose real name is Abrantee Boateng, is widely credited with popularising the term. However, the naming of the musical category in Ghana does not establish Ghana as the exclusive country of origin of the music itself. Afrobeats is therefore best classified as a shared regional and transnational musical category. It must also be distinguished from Afrobeat, the separate genre associated with Nigerian musician Fela Kuti.",
+
+      classificationDescription:
+        "Modern pan-African and West African popular music category encompassing diverse contemporary styles developed through musical exchanges between Ghana, Nigeria and the wider African diaspora. It is not an exclusively Ghanaian genre.",
+
+      references: [
+        {
+          text:
+            "Allotey-Pappoe, G. (2024). Genre or Hypernym: Deconstructing Afrobeats in the Global Music Industry. Journal of Popular Music Studies, 36(4), 25-39.",
+
+          url:
+            "https://doi.org/10.1525/jpms.2024.36.4.25",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Peer-reviewed research examining the origins, definitions and global development of Afrobeats. Explains the distinction between Afrobeats as a broad musical category and as a commercially recognised genre."
+        },
+        {
+          text:
+            "Osiebe, G. (2022, April 6). From Nigeria to the world: Afrobeats is having a global moment. Africa at LSE, London School of Economics and Political Science.",
+
+          url:
+            "https://blogs.lse.ac.uk/africaatlse/2022/04/06/nigeria-to-the-world-afrobeats-having-a-global-moment-diaspora-media/",
+
+          kind: "university_publication",
+          verified: true,
+
+          note:
+            "University publication discussing the development, international circulation and cultural significance of Afrobeats, particularly its Nigerian and wider West African connections."
+        },
+        {
+          text:
+            "Introduction: Afrobeats' Lower Frequencies. (2024). The Black Scholar, 54(3). Taylor & Francis.",
+
+          url:
+            "https://doi.org/10.1080/00064246.2024.2370204",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic discussion distinguishing Afrobeat from Afrobeats and explaining the emergence of the Afrobeats label, including DJ Abrantee's Ghanaian connection and the transnational character of the music."
+        }
+      ]
+    },
+  ]
+},
 ];
