@@ -6944,4 +6944,678 @@ const countries = [
   ]
 },
 
+{
+  name: "Republic of the Congo",
+  genres: [
+
+    // 1. Congolese rumba
+
+    {
+      name: "Congolese rumba",
+      type: "modern",
+      classification: "urban_popular",
+      originStatus: "shared",
+
+      description:
+        "Congolese rumba is a modern Central African popular-music genre that developed through the interaction of Brazzaville and Léopoldville, now Kinshasa. It combines local Central African musical traditions with Cuban son and other Caribbean influences. Its musical characteristics include interlocking electric guitar arrangements, melodic bass lines, syncopated rhythms, vocal harmonies and extended instrumental sections. Common instruments include lead and rhythm electric guitars, bass guitar, drums, percussion and brass instruments. The genre became an important part of the cultural identity of both the Republic of the Congo and the Democratic Republic of the Congo. Brazzaville contributed significantly through early musicians and orchestras, including Paul Kamba, Victoria Brazza and Les Bantous de la Capitale.",
+
+      origin:
+        "Congolese rumba developed during the 1930s and 1940s in the urban centres of Brazzaville and Léopoldville, on opposite sides of the Congo River. Its development involved the adaptation of Cuban son and Caribbean dance music to local Central African musical traditions. Musicians incorporated local languages, melodies and rhythms into new electric and orchestral arrangements. Brazzaville played an important role in this development through musicians such as Paul Kamba, whose Victoria Brazza orchestra became one of the pioneering ensembles of modern Congolese popular music. Léopoldville also became a major centre of musical production and recording. The genre subsequently developed through continuous exchanges between musicians in both cities. Its origin is therefore shared between the Republic of the Congo and the Democratic Republic of the Congo.",
+
+      classificationDescription:
+        "Modern Central African urban popular music developed jointly in Brazzaville and Léopoldville, combining local musical traditions with Cuban and Caribbean influences, electric guitars, bass, percussion and orchestral arrangements.",
+
+      references: [
+        {
+          text:
+            "UNESCO. (2021). Congolese Rumba. Representative List of the Intangible Cultural Heritage of Humanity.",
+
+          url:
+            "https://ich.unesco.org/en/RL/congolese-rumba-01711",
+
+          kind: "international_institutional",
+          verified: true,
+
+          note:
+            "Official UNESCO documentation based on a joint nomination by the Republic of the Congo and the Democratic Republic of the Congo. Explicitly identifies rumba as a musical genre common to urban areas in both countries and documents its characteristics, historical development and cultural significance."
+        },
+        {
+          text:
+            "Stewart, G. (2000). Rumba on the River: A History of the Popular Music of the Two Congos. Verso.",
+
+          url:
+            "https://www.si.edu/object/rumba-river-history-popular-music-two-congos-gary-stewart%3Asiris_sil_719188",
+
+          kind: "scholarly_book",
+          verified: true,
+
+          note:
+            "Historical research documenting the development of popular music in Brazzaville and Kinshasa, including early orchestras, Paul Kamba, Victoria Brazza and the development of Congolese rumba."
+        },
+        {
+          text:
+            "Leisure and Society in Colonial Brazzaville. (2009). Research on colonial urban culture and popular music in Brazzaville.",
+
+          url:
+            "https://ndl.ethernet.edu.et/bitstream/123456789/18910/1/10.pdf.pdf",
+
+          kind: "academic_research",
+          verified: true,
+
+          note:
+            "Historical research documenting the development of modern dance music in colonial Brazzaville, the influence of Caribbean music and the establishment of early African-led orchestras."
+        },
+        {
+          text:
+            "Bouetoum-Kiyindou, C. (2023). Charles Bouetoum-Kiyindou parle des mutations et permanences de la rumba congolaise. Les Dépêches de Brazzaville.",
+
+          url:
+            "https://www.lesdepechesdebrazzaville.fr/_zbhfiles/download.php?doc=20230530_DBZ_DBZ_ALL2.pdf",
+
+          kind: "cultural_historical_research",
+          verified: true,
+
+          note:
+            "Interview with a Congolese music historian and member of the scientific committee for Congolese rumba. Explains the simultaneous emergence of the genre in Brazzaville and Léopoldville during the 1930s and its subsequent stylistic development."
+        }
+      ]
+    },
+
+    // 2. Soukous
+
+    {
+      name: "Soukous",
+      type: "modern",
+      classification: "urban_popular",
+      originStatus: "shared",
+
+      description:
+        "Soukous is a modern Central African popular-music style that developed from Congolese rumba. It is characterised by prominent electric-guitar melodies, interlocking rhythmic guitar patterns, strong bass lines, energetic percussion and dance-oriented arrangements. Its later developments introduced faster tempos, increasingly elaborate lead-guitar performances and extended instrumental dance sections. Instruments commonly include lead and rhythm electric guitars, bass guitar, drums, percussion and keyboards. The style became internationally popular through musicians and orchestras from both the Republic of the Congo and the Democratic Republic of the Congo, although Kinshasa became particularly influential in its international expansion.",
+
+      origin:
+        "Soukous developed from Congolese rumba and related urban popular-music traditions that emerged in Brazzaville and Léopoldville during the mid-twentieth century. The musical evolution involved faster dance rhythms, changes in electric-guitar arrangements and the development of increasingly prominent instrumental sections. Both cities contributed to the early musical environment in which the style developed. The term soukous is derived from the French word secouer, meaning to shake, and became associated with the evolving dance music of the Congos. While the Democratic Republic of the Congo later became particularly influential in the genre's international development, the Republic of the Congo also contributed through its orchestras, musicians and Brazzaville's established dance-music scene. It is therefore classified as shared regional musical heritage.",
+
+      classificationDescription:
+        "Modern Central African dance-oriented popular music developed from Congolese rumba, characterised by prominent electric guitars, energetic percussion, melodic bass lines and extended instrumental dance sections.",
+
+      references: [
+        {
+          text:
+            "Mukuna, K. wa. (2001). The Genesis of Urban Music in Zaïre. African Music: Journal of the International Library of African Music.",
+
+          url:
+            "https://journal.ru.ac.za/index.php/africanmusic/article/download/1945/1020/1027",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Ethnomusicological research examining the development of Congolese urban music and soukous, its rhythmic characteristics, guitar arrangements and relationship with earlier rumba traditions. Particularly useful for distinguishing the later DRC-centred development of soukous from the wider shared history of Congolese popular music."
+        },
+        {
+          text:
+            "Stewart, G. (2000). Rumba on the River: A History of the Popular Music of the Two Congos. Verso.",
+
+          url:
+            "https://www.si.edu/object/rumba-river-history-popular-music-two-congos-gary-stewart%3Asiris_sil_719188",
+
+          kind: "scholarly_book",
+          verified: true,
+
+          note:
+            "Historical account of popular music in both Congos, documenting the development of rumba, the evolution of dance styles and the contributions of musicians and orchestras from Brazzaville and Kinshasa."
+        },
+        {
+          text:
+            "Mukuna, K. wa. (2002). African Music: Journal of the International Library of African Music, 7(2). Research on Congolese urban music and the development of soukous.",
+
+          url:
+            "https://revistas.usp.br/africa/en/article/download/74592/78196/0",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Ethnomusicological discussion of soukous as an evolutionary phase of Central African urban music, its dance characteristics, guitar arrangements and relationship with Congolese rumba. The research also helps distinguish the DRC's particular musical developments from the wider shared history."
+        },
+        {
+          text:
+            "U.S. Defense Language Institute. Democratic Republic of the Congo: Culture and Country Information.",
+
+          url:
+            "https://fieldsupport.dliflc.edu/products/cip/DRCongo/congo.pdf",
+
+          kind: "institutional_reference",
+          verified: true,
+
+          note:
+            "Institutional country research describing the emergence of the soukous term in the late 1940s around Kinshasa and Brazzaville, and the subsequent development of Congolese rumba-based dance music."
+        }
+      ]
+    },
+  ]
+},
+
+{
+  name: "Morocco",
+  genres: [
+
+    // 1. Gnawa
+
+    {
+      name: "Gnawa",
+      type: "traditional",
+      classification: "traditional_spiritual_music",
+      originStatus: "strong",
+
+      description:
+        "Gnawa is a distinctive Moroccan musical tradition developed through the interaction of sub-Saharan African musical heritage and Moroccan Sufi and Islamic influences. Its musical characteristics include repetitive rhythmic patterns, call-and-response singing, chanting, modal melodies and trance-inducing rhythmic cycles. The guembri or sintir, a three-stringed bass lute, provides the central melodic and rhythmic foundation, while qraqeb, large metal castanets, create distinctive interlocking percussion patterns. Other instruments include the tbel drum. Gnawa music is performed by hereditary and initiated master musicians known as maalems and is associated with spiritual ceremonies, communal gatherings, festivals and contemporary musical collaborations.",
+
+      origin:
+        "Gnawa music developed in Morocco among communities descended largely from enslaved and displaced populations brought from sub-Saharan Africa through trans-Saharan trade and migration. From at least the sixteenth century, these communities developed distinctive musical and spiritual practices combining African musical heritage with Moroccan Sufi and Islamic influences. Gnawa traditions became established in Moroccan cities and communities, particularly Essaouira, Marrakech and other historic centres. Although its historical roots extend beyond Morocco, the distinctive Gnawa brotherhood music and its established musical identity developed within Moroccan society. It is therefore classified as a Moroccan-developed musical tradition with African diasporic origins.",
+
+      classificationDescription:
+        "Traditional Moroccan spiritual and popular music developed through African diasporic and Moroccan Sufi influences, characterised by guembri melodies, qraqeb percussion, repetitive rhythmic cycles and call-and-response singing.",
+
+      references: [
+        {
+          text:
+            "UNESCO. (2019). Gnawa. Representative List of the Intangible Cultural Heritage of Humanity.",
+
+          url:
+            "https://ich.unesco.org/en/RL/gnawa-01170",
+
+          kind: "international_institutional",
+          verified: true,
+
+          note:
+            "Official UNESCO documentation describing Gnawa as a Moroccan musical and spiritual tradition, its historical relationship with slavery and migration, its instruments, musical characteristics, ceremonial practices and community transmission."
+        },
+        {
+          text:
+            "El Hamel, C. (2008). Constructing a Diasporic Identity: Tracing the Origins of the Gnawa Spiritual Group in Morocco. Journal of African History.",
+
+          url:
+            "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/constructing-a-diasporic-identity-tracing-the-origins-of-the-gnawa-spiritual-group-in-morocco/9AD3E5781A340576CEE5B5E8C3677275",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Peer-reviewed historical research examining the African diasporic origins of Gnawa communities in Morocco and the development of their distinctive cultural and musical identity."
+        },
+        {
+          text:
+            "Vanelli, L. (2017). Interval Structures in Gnawa Music: Dynamics of Change and Identity. Proceedings of the Forum Acusticum Conference.",
+
+          url:
+            "https://fma2017.uma.es/docs/FMA2017_Proceedings.pdf",
+
+          kind: "academic_research",
+          verified: true,
+
+          note:
+            "Musicological research examining Gnawa modal structures, the guembri, the melodic techniques of maalems and the relationship between musical structures and the history of Gnawa brotherhoods."
+        }
+      ]
+    },
+
+    // 2. Moroccan Chaabi
+
+    {
+      name: "Moroccan Chaabi",
+      type: "modern",
+      classification: "urban_popular",
+      originStatus: "strong",
+
+      description:
+        "Moroccan Chaabi is a modern popular-music tradition developed from Moroccan rural and urban musical practices. It is characterised by dance-oriented rhythms, melodic vocal performances, repeated refrains and lyrics predominantly performed in Moroccan Darija. Its musical arrangements combine traditional Moroccan instruments with modern electric instrumentation. Common instruments include the violin, oud, qanun, bendir and darbuka, alongside electric guitars, keyboards and modern drum kits. The genre incorporates influences from Aita, Malhun, Gnawa and other Moroccan musical traditions, as well as Egyptian and wider Arab popular music. Chaabi became particularly prominent in Moroccan urban popular culture during the twentieth century.",
+
+      origin:
+        "Moroccan Chaabi developed within Morocco through the transformation of rural popular musical traditions and their adaptation to urban environments. Earlier forms were associated with rural musicians and popular Arabic-language singing, while twentieth-century urbanisation encouraged the incorporation of additional instruments and musical influences. Following Moroccan independence in 1956, popular music developed through changing social and cultural conditions. Groups such as Nass El Ghiwane, established in 1971, helped transform the aesthetics of contemporary Chaabi through the use of Moroccan Darija, popular poetry, storytelling and traditional musical influences. The genre developed through multiple musicians and communities rather than originating from one individual performer. Its musical identity and historical development are strongly associated with Morocco.",
+
+      classificationDescription:
+        "Modern Moroccan popular music developed through the adaptation of rural musical traditions to urban popular culture, characterised by Darija lyrics, dance rhythms, traditional Moroccan instruments and modern electric arrangements.",
+
+      references: [
+        {
+          text:
+            "Laachir, K. (2025). Morocco's Popular Culture Powerhouse: Darija and the Chaabi Music of Nas El Ghiwane. In Oral Literary Worlds: Location, Transmission and Circulation, pp. 281-300. Open Book Publishers.",
+
+          url:
+            "https://doi.org/10.11647/obp.0405.10",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Peer-reviewed academic book chapter examining contemporary Moroccan Chaabi, the role of Darija, the development of Nass El Ghiwane from 1971, popular storytelling and the incorporation of Gnawa musical influences. The publication is openly accessible."
+        },
+        {
+          text:
+            "Duncan, V. P. (2022). A Common Language: Popular Music in Morocco. In Jews and Muslims in Morocco: Their Intersecting Worlds. Lexington Books.",
+
+          url:
+            "https://www.repository.cam.ac.uk/items/1c76b4c4-7c22-4127-8bc9-720a84f39799",
+
+          kind: "university_research",
+          verified: true,
+
+          note:
+            "University of Cambridge repository record for a peer-reviewed academic chapter examining Moroccan Chaabi as popular music and its cultural and social importance in contemporary Morocco."
+        },
+        {
+          text:
+            "Across a Divide: Mediations of Contemporary Popular Music in Morocco and Spain. Academic research on Moroccan Shaabi and popular music.",
+
+          url:
+            "https://www.academia.edu/68420928/Across_a_Divide_Mediations_of_Contemporary_Popular_Music_in_Morocco_and_Spain",
+
+          kind: "academic_research",
+          verified: true,
+
+          note:
+            "Research discussing the historical development of Moroccan Shaabi, its rural musical antecedents, urbanisation, instrumentation and influences from Moroccan and international musical practices."
+        }
+      ]
+    },
+
+    // 3. Aita
+
+    {
+      name: "Aita",
+      type: "traditional",
+      classification: "traditional_vocal_music",
+      originStatus: "moderate",
+
+      description:
+        "Aita, also written Aïta, is a traditional Moroccan rural vocal-music genre whose name means call or cry in Arabic. It is characterised by powerful expressive singing, poetic verses, repeated refrains, call-and-response passages and rhythmic acceleration towards dance-oriented endings. Traditionally, professional female singers known as shikhāt perform the vocal parts, accompanied by male instrumentalists. Instrumentation varies according to regional style and may include the violin, ghaita, bendir, lute and other percussion instruments. Aita has several regional varieties, including Marsaouia, Hasbaouia, Zaëria, Gharbaouia and others. Its songs preserve local histories, social experiences, poetry and community identities. It also contributed significantly to the development of modern Moroccan Chaabi.",
+
+      origin:
+        "Aita developed within rural Moroccan communities, particularly across the Atlantic plains and regions including Chaouia, Abda, Doukkala and the Gharb. Its historical development is associated with rural popular poetry, regional oral traditions and professional female vocalists known as shikhāt. The tradition expanded through different regional communities, developing distinct musical varieties based on geographical and cultural differences. Although Aita is clearly established as a Moroccan musical tradition, its precise historical birthplace and earliest development remain uncertain. Some historical hypotheses associate its development with the Almohad period, but these dates are not conclusively established. Its regional varieties and long-standing musical presence in Morocco provide strong evidence of its Moroccan cultural identity, while the uncertainty surrounding its earliest origins justifies a moderate origin assessment.",
+
+      classificationDescription:
+        "Traditional Moroccan rural vocal music characterised by expressive female singing, poetic verses, repeated refrains, regional melodic styles and traditional instrumental accompaniment.",
+
+      references: [
+        {
+          text:
+            "Salois, K. R. (2013). The Networked Self: Hip Hop Musicking and Muslim Identities in Neoliberal Morocco. Doctoral dissertation, University of California, Berkeley.",
+
+          url:
+            "https://escholarship.org/content/qt3jm9z2n7/qt3jm9z2n7_noSplash_bd0b29fd974b52c0bb57e990a96a56c3.pdf",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "University doctoral research containing historical and musical documentation of Aita, including its poetic structure, female shikha singers, male instrumental accompaniment and relationship with Moroccan popular music."
+        },
+        {
+          text:
+            "Laachir, K. (2025). Morocco's Popular Culture Powerhouse: Darija and the Chaabi Music of Nas El Ghiwane. In Oral Literary Worlds: Location, Transmission and Circulation. Open Book Publishers.",
+
+          url:
+            "https://doi.org/10.11647/obp.0405.10",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Academic research discussing Aita as an established Moroccan popular musical tradition, its regional linguistic and cultural characteristics, female singers and relationship with modern Chaabi."
+        },
+        {
+          text:
+            "Llano, S. (2026). The Rise of the Moroccan Ear. In The Empire of the Ear: Music, Race, and the Sonic Architecture of Colonial Morocco. Oxford University Press.",
+
+          url:
+            "https://doi.org/10.1093/9780197628300.003.0003",
+
+          kind: "scholarly",
+          verified: true,
+
+          note:
+            "Historical research discussing Aita as a Moroccan rural vocal genre, its relationship with shikhat singers and its place within the wider history of Moroccan musical traditions."
+        }
+      ]
+    },
+{
+  name: "Ahidous",
+  type: "traditional",
+  classification: "traditional_community_music",
+  originStatus: "strong",
+
+  description:
+    "Ahidous is a traditional Amazigh communal music and dance tradition originating in the Middle Atlas region of Morocco. It combines collective singing, poetry, rhythmic percussion and coordinated dancing. Performers traditionally form a large circle or two facing lines, with men and women standing shoulder to shoulder. The principal instrument is the bendir, a large frame drum traditionally made with a wooden frame and animal skin. Songs, known as izlan (singular: izli), consist of short poetic verses addressing subjects such as love, social relationships, community life and local experiences. A lead singer introduces verses that are repeated or answered by the other participants. Performances often develop through different rhythmic stages, moving from slower passages to faster dance rhythms. Ahidous is performed during weddings, festivals and other community celebrations.",
+
+  origin:
+    "Ahidous originated among Amazigh communities of Morocco's Middle Atlas, subsequently becoming established in parts of the eastern High Atlas and surrounding regions. It is particularly associated with Tamazight-speaking communities. The tradition developed as a communal form of artistic expression combining poetry, singing, percussion and dance. Its performance practices reflect the social organisation and cultural identity of rural Amazigh communities. Rather than being associated with a single musician, Ahidous is maintained through collective participation and intergenerational transmission. Its geographical association with the Middle Atlas distinguishes it from Ahwash, a related but regionally distinct Amazigh tradition of southern Morocco.",
+
+  classificationDescription:
+    "Traditional Moroccan Amazigh communal music characterised by collective poetic singing, bendir percussion, coordinated circular or line dancing and community participation.",
+
+  references: [
+    {
+      text:
+        "Gintsburg, S. (2014). Formulaicity in Jbala Poetry (Northern Morocco). Doctoral research, Tilburg University.",
+
+      url:
+        "https://pure.uvt.nl/ws/files/2031534/Gintsburg_formulaicity_11_02_2014.pdf",
+
+      kind: "university_research",
+      verified: true,
+
+      note:
+        "Academic research distinguishing Ahidous as a characteristic collective singing and dancing tradition of Morocco's Middle Atlas Amazigh communities, and distinguishing it from Ahwash and other regional traditions."
+    },
+    {
+      text:
+        "Aydoun, A. (2011). Musique populaire. e-taqafa.ma.",
+
+      url:
+        "https://www.e-taqafa.ma/dossier/musique/musique-populaire-ahmed-aydoun",
+
+      kind: "cultural_research",
+      verified: true,
+
+      note:
+        "Moroccan cultural documentation describing Ahidous, its geographical distribution, mixed vocal choruses, bendir accompaniment, poetic structure and characteristic rhythmic development."
+    },
+    {
+      text:
+        "Oukhouya-Ali, M. (2017). Ahidous' Main Hidden Implications. The Amazigh Voice.",
+
+      url:
+        "https://www.tamazgha.org/wp-content/uploads/2020/01/Summer_2017.pdf",
+
+      kind: "cultural_research",
+      verified: true,
+
+      note:
+        "Research discussing Ahidous as an Amazigh artistic tradition of the Middle and High Atlas, including its communal dancing, traditional instruments, songs and social significance."
+    }
+  ]
+},
+{
+  name: "Ahwash",
+  type: "traditional",
+  classification: "traditional_community_music",
+  originStatus: "strong",
+
+  description:
+    "Ahwash, also written Ahwach or Ahouach, is a traditional Moroccan Amazigh communal music, poetry and dance tradition associated particularly with the Souss, Anti-Atlas and High Atlas regions. It combines collective singing, poetic exchanges, rhythmic drumming and coordinated group dancing. Performers traditionally arrange themselves in facing lines, semicircles or other organised formations, with men and women participating in the performance. The musical accompaniment is primarily percussion-based, using small frame drums and larger traditional drums made from wooden frames covered with animal skin. These instruments establish interlocking rhythmic patterns that accompany the singers and dancers. Performances feature repeated vocal phrases, collective responses, rhythmic chants and sometimes expressive ululations. Ahwash songs frequently communicate themes of love, community relationships, local history, social experiences and Amazigh cultural identity. The tradition is particularly associated with weddings, festivals and communal celebrations.",
+
+  origin:
+    "Ahwash developed among the Tashelhit-speaking Amazigh communities of southern Morocco, particularly in the Souss, Anti-Atlas and western and central High Atlas regions. It is a village-based communal tradition in which local participants contribute to collective singing, drumming, poetry and dance. Different communities have developed their own regional performance styles and repertoires. Ethnomusicological research by Philip D. Schuyler identifies Ahwash as a characteristic form of village music among the Amazigh communities of the High Atlas and Souss. Its communal organisation distinguishes it from Rwais, another southern Moroccan musical tradition performed by professional itinerant musicians. Ahwash is therefore a distinct Moroccan-developed musical tradition rather than simply a general category of Amazigh music.",
+
+  classificationDescription:
+    "Traditional southern Moroccan Amazigh communal music characterised by collective poetry, alternating vocal performances, percussion ensembles and coordinated group dancing.",
+
+  references: [
+    {
+      text:
+        "Schuyler, P. D. (1979). Rwais and Ahwash: Opposing Tendencies in Moroccan Berber Music and Society. The World of Music, 21(1), 65–80.",
+
+      url:
+        "https://www.jstor.org/stable/43560588",
+
+      kind: "scholarly",
+      verified: true,
+
+      note:
+        "Peer-reviewed ethnomusicological research examining Ahwash as a village-based musical tradition among Moroccan Amazigh communities, its social organisation and its distinction from the professional music of Rwais."
+    },
+    {
+      text:
+        "Cambridge University Press. (2023). Lyrical Opponency in Amazigh Music: The Racial and Gender Question in Tanddamt. Review of Middle East Studies.",
+
+      url:
+        "https://www.cambridge.org/core/journals/review-of-middle-east-studies/article/lyrical-opponency-in-amazigh-music-the-racial-and-gender-question-in-tanddamt/253C2C597700102FA6B2348ADB24B75B",
+
+      kind: "scholarly",
+      verified: true,
+
+      note:
+        "Academic discussion distinguishing Ahwash from Ahidous by geographical origin and performance practice. It documents Ahwash in the Souss and Draa regions and describes its traditional drum accompaniment and collective performance."
+    },
+    {
+      text:
+        "Centre de Recherche en Ethnomusicologie (CREM-CNRS). Berbères du Maroc 'Ahwach'. Field recordings by Bernard Lortat-Jacob and Hassan Jouad, 1972–1975; published in 1979.",
+
+      url:
+        "https://archives.crem-cnrs.fr/geo/collections/afrique/maroc/?page=3",
+
+      kind: "institutional_sound_archive",
+      verified: true,
+
+      note:
+        "Institutional ethnomusicological archive documenting actual Ahwach performances recorded in Morocco during fieldwork between 1972 and 1975. Provides primary audio documentation supporting the existence and regional practice of the tradition."
+    },
+    {
+      text:
+        "Schuyler, P. D. (1979). The Study of Folk Music in the Modern World. Indiana University Press.",
+
+      url:
+        "https://publish.iupress.indiana.edu/read/the-study-of-folk-music-in-the-modern-world/section/2ab77c17-a5eb-4b3e-bfff-fec6939c1efb",
+
+      kind: "academic_publication",
+      verified: true,
+
+      note:
+        "Academic discussion of Schuyler's research identifying Ahwash as locally rooted village music and a symbol of communal identity in Moroccan Amazigh society."
+    }
+  ]
+},
+{
+  name: "Reggada",
+  type: "traditional",
+  classification: "traditional_dance_music",
+  originStatus: "strong",
+
+  description:
+    "Reggada is a traditional Moroccan Amazigh music and dance tradition associated with northeastern Morocco, particularly the Rif and Oriental regions. It combines rhythmic instrumental music, traditional singing and energetic group dancing. Its distinctive dance movements include coordinated foot stamping, shoulder movements and rhythmic body gestures, traditionally performed by men standing in lines. The dance is accompanied by instruments including the bendir, a traditional frame drum; the zamar, a double-reed or double-pipe wind instrument; and the gasba, a traditional oblique flute. Traditional performances may include vocal cries and songs in local Amazigh languages, including Tarifit. The dance historically incorporated the use of rifles as symbols of warrior identity and victory, although sticks are also used in contemporary performances. Reggada is now performed at weddings, festivals and other celebrations, retaining its association with regional identity, bravery and communal pride.",
+
+  origin:
+    "Reggada developed in northeastern Morocco among Amazigh communities of the Rif and Oriental regions. Its historical background is associated with older regional warrior dances, particularly Imdiazen, practised among Zenata communities of eastern Morocco and the wider Rif cultural area. These dances included rhythmic foot stamping and movements associated with the celebration of military victories and warrior identity. Over time, the older dance practices developed into the musical and dance tradition now widely known as Reggada. The tradition became particularly associated with the Beni Snassen, eastern Rif and surrounding Oriental communities. Its popularity expanded beyond its original local communities, particularly during the late twentieth century. The development of Reggada is therefore associated with multiple Moroccan communities and regional performance practices rather than an individual musician. Its connection to the historical Imdiazen tradition provides evidence of its local Moroccan development.",
+
+  classificationDescription:
+    "Traditional northeastern Moroccan Amazigh music and dance developed from regional warrior-dance practices, characterised by rhythmic foot stamping, coordinated shoulder movements, bendir percussion and traditional wind instruments.",
+
+  references: [
+    {
+      text:
+        "Gintsburg, S. (2014). Formulaicity in Jbala Poetry (Northern Morocco). Doctoral research, Tilburg University.",
+
+      url:
+        "https://pure.uvt.nl/ws/files/2031534/Gintsburg_formulaicity_11_02_2014.pdf",
+
+      kind: "university_research",
+      verified: true,
+
+      note:
+        "Academic research identifying Reggada, also known as Aarfa, as a traditional militarised dance associated with singing, instruments and Amazigh poetic songs in northeastern Moroccan cultural traditions."
+    },
+    {
+      text:
+        "Oubenal, M. (2020). Les transformations de la musique amazighe d'expression rifaine. In Expressions musicales amazighes en mutation, pp. 125–151. Institut Royal de la Culture Amazighe.",
+
+      url:
+        "https://www.researchgate.net/publication/339508091_Les_transformations_de_la_musique_amazighe_d%27expression_rifaine",
+
+      kind: "academic_research",
+      verified: true,
+
+      note:
+        "Research examining the historical development of Rifian Amazigh music, including the older Imdyazen professional musical tradition and the transformations of regional musical practices."
+    },
+    {
+      text:
+        "Royaume du Maroc. (2023). Nador: Rapport de présentation du plan d'aménagement.",
+
+      url:
+        "https://www.aunador.ma/sites/default/files/Nador%20ph1_1.pdf",
+
+      kind: "governmental_research",
+      verified: true,
+
+      note:
+        "Moroccan regional planning documentation identifying Imdiazen as a warrior dance practised by Zenata tribes of eastern Morocco and explaining its relationship with the development of modern Reggada."
+    },
+    {
+      text:
+        "Baltica 2024. Folklore Group STARS REGGADA. International Folklore Festival Programme.",
+
+      url:
+        "https://lnkc.lt/baltica2024/files/BALTICA_2024_booklet.pdf",
+
+      kind: "cultural_institutional",
+      verified: true,
+
+      note:
+        "Festival documentation describing Reggada's Rif origins, warrior-dance background, traditional instruments, characteristic movements and contemporary performance during celebrations."
+    }
+  ]
+},
+{
+  name: "Dakka Marrakchia",
+  type: "traditional",
+  classification: "traditional_percussion_music",
+  originStatus: "strong",
+
+  description:
+    "Dakka Marrakchia, also written Daqqa Marrakshiya, is a traditional Moroccan collective percussion and vocal-music tradition originating in Marrakech. Its name derives from the Arabic word daqqa, meaning striking or beating, referring to its distinctive percussion-based musical structure. The tradition is characterised by powerful collective rhythms, male choral singing, repeated vocal passages and carefully coordinated percussion performances. Its traditional instruments include the taarija, a small goblet-shaped clay drum; the tara, a frame drum; lakrakach, a traditional percussion instrument; and the nfîr, a long straight trumpet. Performances traditionally progress through three main musical phases: al'ayt, a slower opening section featuring collective singing and praise; a middle section with a moderately accelerating rhythm; and afoûs, the final energetic section in which the percussion reaches its rhythmic climax. The songs traditionally include religious and ceremonial praises, particularly references to the Sabaatou Rijal, the seven patron saints of Marrakech. Dakka Marrakchia is especially associated with Ashura celebrations, weddings and other communal festivities.",
+
+  origin:
+    "Dakka Marrakchia developed in Marrakech, Morocco, where it became an established musical and ceremonial tradition associated with the city's neighbourhoods, artisan communities and religious celebrations. Moroccan ethnomusicologist Hassan Jouad documents the tradition as a collective form of polyphonic percussion and choral singing performed in Marrakech and its surrounding region, particularly during Ashura. Historical accounts associate its development with Marrakech's artisan and neighbourhood communities, whose collective performances became an important part of the city's ceremonial culture. The tradition is associated with the worship and commemoration of Marrakech's seven patron saints, known as Sabaatou Rijal. Over time, permanent percussion groups emerged, helping preserve and popularise the music beyond its original ceremonial setting. Although some accounts associate related percussion traditions with Taroudant, the distinctive Daqqa Marrakshiya is specifically identified with Marrakech. Its musical identity, performance structure and ceremonial history provide strong evidence of its Moroccan origin.",
+
+  classificationDescription:
+    "Traditional Moroccan urban ceremonial percussion music originating in Marrakech, characterised by collective male choral singing, layered rhythmic percussion, traditional clay drums and an accelerating three-stage performance structure.",
+
+  references: [
+    {
+      text:
+        "Jouad, H. (1997). Percussions du Maroc : la Daqqa, emblème musical de Marrakech. Horizons Maghrébins, 33–34, 86–89.",
+
+      url:
+        "https://www.persee.fr/doc/horma_0984-2616_1997_num_33_1_1600",
+
+      kind: "scholarly",
+      verified: true,
+
+      note:
+        "Ethnomusicological article by Moroccan researcher Hassan Jouad documenting Daqqa as a collective percussion and choral tradition of Marrakech. Examines its Ashura association, performance organisation, rhythmic discipline and development of permanent musical groups."
+    },
+    {
+      text:
+        "Aydoun, A. (2011). Musique populaire. e-taqafa.ma.",
+
+      url:
+        "https://www.e-taqafa.ma/dossier/musique/musique-populaire-ahmed-aydoun",
+
+      kind: "cultural_research",
+      verified: true,
+
+      note:
+        "Moroccan cultural research describing Daqqa of Marrakech, its three performance stages, rhythmic acceleration, choral singing, ceremonial characteristics and the role of the nfîr."
+    },
+    {
+      text:
+        "Gintsburg, S. (2014). Formulaicity in Jbala Poetry (Northern Morocco). Doctoral dissertation, Tilburg University.",
+
+      url:
+        "https://pure.uvt.nl/ws/files/2031534/Gintsburg_formulaicity_11_02_2014.pdf",
+
+      kind: "university_research",
+      verified: true,
+
+      note:
+        "Academic research explicitly distinguishes Daqqa Marrakshiya as a Moroccan musical tradition whose characteristic form is associated with the Marrakech region."
+    },
+    {
+      text:
+        "Agence Maghreb Arabe Presse (MAP). (2006, February 4). L'envol de l'esprit, l'éveil des sens. Le Matin.",
+
+      url:
+        "https://lematin.ma/journal/2006/Premiere-edition-du-festival-de-la-Dakka-Marrakchia_L-envol-de-l-esprit-l-eveil-des-sens/60145.html",
+
+      kind: "national_news_agency",
+      verified: true,
+
+      note:
+        "Contemporary historical reporting documenting the 2006 Marrakech Daqqa festival, the tradition's association with Ashura, its ceremonial history, instruments, choral structure and traditional performance stages."
+    }
+  ]
+},
+{
+  name: "Malhun",
+  type: "traditional",
+  classification: "traditional_poetic_vocal_music",
+  originStatus: "strong",
+
+  description:
+    "Malhun, also written Melhoun or Malhun, is a traditional Moroccan poetic and musical art based on sung poetry composed primarily in Moroccan Arabic (Darija). It combines elaborate poetic compositions, expressive vocal performance, instrumental accompaniment and theatrical elements. Its songs are generally structured around extended poems known as qasidas, which contain multiple verses addressing subjects such as love, morality, religion, social relationships, politics, historical events and everyday life. Musical performances commonly include a sung solo passage followed by a recurring chorus or refrain known as the harba. Traditional instruments include the oud or lute, violin, rebab and small percussion drums. Malhun developed through the interaction of poets, singers, musicians, copyists and traditional craftsmen, particularly within Morocco's artisan and urban working communities. Its repertoire includes both religious and secular compositions, and its performances take place at weddings, cultural celebrations, musical gatherings and dedicated festivals. Important performers and transmitters include Mohammed Bouzoubaa, Abdelkarim Guennoun and Mohammed Essoussi.",
+
+  origin:
+    "Malhun originated in Morocco, with its historical roots particularly associated with the Tafilalet region in southeastern Morocco. The earliest development of the tradition is connected to Moroccan Arabic poetic expression and the artistic practices of local communities, including craftsmen and artisans. Academic research identifies Tafilalet as an important historical birthplace of Malhun, from which the tradition subsequently spread to major Moroccan urban centres, including Fez, Meknes, Marrakech and Salé. Although Malhun shares certain poetic and musical characteristics with wider Andalusian and Arabic traditions, it developed its own distinctive Moroccan identity and should not be classified simply as an imported Andalusian genre. Its development involved generations of poets, singers, musicians and apprentices rather than one individual founder. The tradition has been transmitted through oral teaching, written poetic collections, musical associations and conservatories. Its longstanding connection to Moroccan Arabic poetry and its documented historical development in Tafilalet establish strong evidence of Moroccan origin.",
+
+  classificationDescription:
+    "Traditional Moroccan sung poetry and musical art originating in Tafilalet, characterised by Moroccan Arabic qasidas, expressive solo singing, recurring choruses, traditional instrumental accompaniment and socially reflective poetic compositions.",
+
+  references: [
+    {
+      text:
+        "UNESCO. (2023). Malhun, a popular poetic and musical art. Representative List of the Intangible Cultural Heritage of Humanity.",
+
+      url:
+        "https://ich.unesco.org/en/RL/malhun-a-popular-poetic-and-musical-art-01592",
+
+      kind: "international_institutional",
+      verified: true,
+
+      note:
+        "Official UNESCO documentation confirming Malhun as a Moroccan poetic and musical tradition. Describes its musical instruments, Moroccan Arabic lyrics, poetic themes, historical transmission, collective cultural importance and continuing practice. Inscribed in 2023."
+    },
+    {
+      text:
+        "Chami, H. (2018). The Road Less Travelled: The Moroccan Malḥūn and the Migration of the Andalusian Muwashshaḥ. Academic research paper.",
+
+      url:
+        "https://dspace.nplg.gov.ge/bitstream/1234/387904/1/Axlo_Agmosavleti_Da_Saqartvelo_2018_N11.pdf",
+
+      kind: "scholarly",
+      verified: true,
+
+      note:
+        "Academic research examining the indigenous Moroccan development of Malhun, its historical association with Tafilalet and its relationship with Andalusian poetic traditions. Particularly useful for distinguishing Moroccan origins from external musical influences."
+    },
+    {
+      text:
+        "Gintsburg, S. (2014). Formulaicity in Jbala Poetry (Northern Morocco). Doctoral dissertation, Tilburg University.",
+
+      url:
+        "https://pure.uvt.nl/ws/files/2031534/Gintsburg_formulaicity_11_02_2014.pdf",
+
+      kind: "university_research",
+      verified: true,
+
+      note:
+        "University research describing Malhun as a Moroccan poetic and musical genre, its Arabic-language compositions, characteristic musical sections and prominent Moroccan performers."
+    },
+    {
+      text:
+        "Across a Divide: Mediations of Contemporary Popular Music in Morocco and Spain. Academic research.",
+
+      url:
+        "https://www.academia.edu/68420928/Across_a_Divide_Mediations_of_Contemporary_Popular_Music_in_Morocco_and_Spain",
+
+      kind: "academic_research",
+      verified: true,
+
+      note:
+        "Research discussing the historical development of Moroccan Malhun from Tafilalet, its spread to urban centres, its relationship with Moroccan artisan communities and its distinction from Andalusian musical traditions."
+    }
+  ]
+},
+  ]
+},
 ];
